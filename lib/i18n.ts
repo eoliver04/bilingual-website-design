@@ -1,0 +1,109 @@
+export const translations = {
+  es: {
+    nav: {
+      home: "Inicio",
+      news: "Noticias",
+      events: "Eventos",
+      parishes: "Parroquias",
+      contact: "Contacto",
+    },
+    hero: {
+      title: "San Eugenio de la Palma",
+      subtitle: "Diócesis de Ciego de Ávila",
+      description:
+        "Bienvenido a la comunidad diocesana. Somos una familia unida en la fe, dedicada al servicio pastoral y espiritual.",
+      cta: "Conoce nuestra Diócesis",
+    },
+    news: {
+      title: "Noticias",
+      readMore: "Leer Más",
+    },
+    events: {
+      title: "Eventos Próximos",
+      details: "Detalles",
+    },
+    parishes: {
+      title: "Parroquias",
+      massSchedules: "Horarios de Misas",
+      otherServices: "Otras Celebraciones",
+      parishContact: "Contacto Parroquial",
+      address: "Dirección",
+      phone: "Teléfono",
+      schedule: "Horario",
+      tuesday: "Martes",
+      wednesday: "Miércoles",
+      thursday: "Jueves",
+      friday: "Viernes",
+      saturday: "Sábado",
+      sunday: "Domingo",
+      confessions: "Confesiones",
+      rosary: "Rosario",
+    },
+    contact: {
+      title: "Contacto",
+      name: "Nombre",
+      email: "Correo Electrónico",
+      message: "Mensaje",
+      send: "Enviar",
+    },
+    footer: {
+      copyright: "© 2025 Diócesis de Ciego de Ávila. Todos los derechos reservados.",
+      address: "Dirección: Ciego de Ávila, Cuba",
+    },
+  },
+  en: {
+    nav: {
+      home: "Home",
+      news: "News",
+      events: "Events",
+      parishes: "Parishes",
+      contact: "Contact",
+    },
+    hero: {
+      title: "San Eugenio de la Palma",
+      subtitle: "Diocese of Ciego de Ávila",
+      description:
+        "Welcome to our diocesan community. We are a family united in faith, dedicated to pastoral and spiritual service.",
+      cta: "Learn about our Diocese",
+    },
+    news: {
+      title: "News",
+      readMore: "Read More",
+    },
+    events: {
+      title: "Upcoming Events",
+      details: "Details",
+    },
+    parishes: {
+      title: "Parishes",
+      massSchedules: "Mass Schedules",
+      otherServices: "Other Services",
+      parishContact: "Parish Contact",
+      address: "Address",
+      phone: "Phone",
+      schedule: "Schedule",
+      tuesday: "Tuesday",
+      wednesday: "Wednesday",
+      thursday: "Thursday",
+      friday: "Friday",
+      saturday: "Saturday",
+      sunday: "Sunday",
+      confessions: "Confessions",
+      rosary: "Rosary",
+    },
+    contact: {
+      title: "Contact",
+      name: "Name",
+      email: "Email",
+      message: "Message",
+      send: "Send",
+    },
+    footer: {
+      copyright: "© 2025 Diocese of Ciego de Ávila. All rights reserved.",
+      address: "Address: Ciego de Ávila, Cuba",
+    },
+  },
+}
+
+export type Language = "es" | "en"
+export type TranslationKey = keyof typeof translations.es
