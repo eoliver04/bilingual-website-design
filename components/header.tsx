@@ -11,41 +11,77 @@ export function Header() {
   const t = translations[language]
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto px-4 py-4">
-        <div className="flex items-center justify-between">
-          {/* Logo/Title */}
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
-              <Cross2Icon className="w-6 h-6 text-primary-foreground" />
-            </div>
-            <div>
-              <h1 className="text-xl font-bold text-primary">San Eugenio</h1>
-              <p className="text-xs text-muted-foreground">Diócesis Ciego de Ávila</p>
+    <header className="sticky top-0 z-50 w-full">
+      {/* iOS-style liquid glass background with border */}
+      <div className="relative overflow-hidden">
+        {/* Border gradient wrapper */}
+        <div className="absolute inset-0 bg-gradient-to-r from-white/30 via-white/20 to-white/30" />
+        
+        {/* Main glass container */}
+        <div className="relative backdrop-blur-3xl bg-gradient-to-br from-background/60 via-background/40 to-background/50 border-b border-white/40 shadow-[0_12px_48px_rgba(0,0,0,0.18)]">
+          {/* Inner glow layer */}
+          <div className="absolute inset-0 bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-70" />
+          
+          {/* Noise texture for realism */}
+          <div className="absolute inset-0 opacity-[0.025] mix-blend-overlay pointer-events-none"
+            style={{
+              backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
+            }}
+          />
+          
+          <div className="container mx-auto px-4 py-4 relative z-10">
+            <div className="flex items-center justify-between">
+              {/* Logo/Title with glass effect */}
+              <Link href="/" className="flex items-center gap-3 group">
+                <div className="relative">
+                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary via-primary to-primary/80 flex items-center justify-center shadow-[0_4px_16px_rgba(0,0,0,0.15)] transition-all duration-300 group-hover:scale-110 group-hover:shadow-[0_6px_24px_rgba(0,0,0,0.2)]">
+                    <Cross2Icon className="w-6 h-6 text-primary-foreground" />
+                  </div>
+                </div>
+                <div>
+                  <h1 className="text-xl font-bold text-primary tracking-tight transition-colors duration-300 group-hover:text-primary/80">San Eugenio</h1>
+                  <p className="text-xs text-muted-foreground/90">Diócesis Ciego de Ávila</p>
+                </div>
+              </Link>
+
+              {/* Navigation with glass buttons */}
+              <nav className="hidden md:flex items-center gap-2">
+                <Link href="/" className="group relative px-4 py-2 text-sm font-medium rounded-2xl transition-all duration-300 hover:scale-[1.03]">
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/60 via-white/40 to-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 shadow-[0_8px_32px_rgba(255,255,255,0.1)]" />
+                  <div className="absolute inset-0 rounded-2xl backdrop-blur-2xl bg-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 border border-white/40" />
+                  <div className="absolute inset-0 rounded-2xl opacity-[0.02] mix-blend-overlay pointer-events-none" style={{backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`}} />
+                  <span className="relative z-10 group-hover:text-primary transition-colors font-medium">{t.nav.home}</span>
+                </Link>
+                <Link href="/news" className="group relative px-4 py-2 text-sm font-medium rounded-2xl transition-all duration-300 hover:scale-[1.03]">
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/60 via-white/40 to-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 shadow-[0_8px_32px_rgba(255,255,255,0.1)]" />
+                  <div className="absolute inset-0 rounded-2xl backdrop-blur-2xl bg-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 border border-white/40" />
+                  <div className="absolute inset-0 rounded-2xl opacity-[0.02] mix-blend-overlay pointer-events-none" style={{backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`}} />
+                  <span className="relative z-10 group-hover:text-primary transition-colors font-medium">{t.nav.news}</span>
+                </Link>
+                <Link href="/events" className="group relative px-4 py-2 text-sm font-medium rounded-2xl transition-all duration-300 hover:scale-[1.03]">
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/60 via-white/40 to-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 shadow-[0_8px_32px_rgba(255,255,255,0.1)]" />
+                  <div className="absolute inset-0 rounded-2xl backdrop-blur-2xl bg-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 border border-white/40" />
+                  <div className="absolute inset-0 rounded-2xl opacity-[0.02] mix-blend-overlay pointer-events-none" style={{backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`}} />
+                  <span className="relative z-10 group-hover:text-primary transition-colors font-medium">{t.nav.events}</span>
+                </Link>
+                <Link href="/parishes" className="group relative px-4 py-2 text-sm font-medium rounded-2xl transition-all duration-300 hover:scale-[1.03]">
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/60 via-white/40 to-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 shadow-[0_8px_32px_rgba(255,255,255,0.1)]" />
+                  <div className="absolute inset-0 rounded-2xl backdrop-blur-2xl bg-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 border border-white/40" />
+                  <div className="absolute inset-0 rounded-2xl opacity-[0.02] mix-blend-overlay pointer-events-none" style={{backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`}} />
+                  <span className="relative z-10 group-hover:text-primary transition-colors font-medium">{t.nav.parishes}</span>
+                </Link>
+                <Link href="/contact" className="group relative px-4 py-2 text-sm font-medium rounded-2xl transition-all duration-300 hover:scale-[1.03]">
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/60 via-white/40 to-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 shadow-[0_8px_32px_rgba(255,255,255,0.1)]" />
+                  <div className="absolute inset-0 rounded-2xl backdrop-blur-2xl bg-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 border border-white/40" />
+                  <div className="absolute inset-0 rounded-2xl opacity-[0.02] mix-blend-overlay pointer-events-none" style={{backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`}} />
+                  <span className="relative z-10 group-hover:text-primary transition-colors font-medium">{t.nav.contact}</span>
+                </Link>
+              </nav>
+
+              {/* Language Switcher */}
+              <LanguageSwitcher />
             </div>
           </div>
-
-          {/* Navigation */}
-          <nav className="hidden md:flex items-center gap-8">
-            <Link href="/" className="text-sm font-medium hover:text-primary transition-colors">
-              {t.nav.home}
-            </Link>
-            <Link href="/news" className="text-sm font-medium hover:text-primary transition-colors">
-              {t.nav.news}
-            </Link>
-            <Link href="/events" className="text-sm font-medium hover:text-primary transition-colors">
-              {t.nav.events}
-            </Link>
-            <Link href="/parishes" className="text-sm font-medium hover:text-primary transition-colors">
-              {t.nav.parishes}
-            </Link>
-            <Link href="/contact" className="text-sm font-medium hover:text-primary transition-colors">
-              {t.nav.contact}
-            </Link>
-          </nav>
-
-          {/* Language Switcher */}
-          <LanguageSwitcher />
         </div>
       </div>
     </header>

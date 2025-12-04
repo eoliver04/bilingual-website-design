@@ -5,11 +5,11 @@
 
 :root {
   /* <CHANGE> Updated color scheme for Diocese website - professional blues and grays */
-  --background: oklch(0.98 0 0);
+  --background: oklch(0.92 0 0);
   --foreground: oklch(0.15 0 0);
-  --card: oklch(1 0 0);
+  --card: oklch(0.95 0 0);
   --card-foreground: oklch(0.15 0 0);
-  --popover: oklch(1 0 0);
+  --popover: oklch(0.95 0 0);
   --popover-foreground: oklch(0.15 0 0);
   --primary: oklch(0.35 0.15 254);
   --primary-foreground: oklch(0.98 0 0);
@@ -123,4 +123,42 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+/* Glassmorphism animations for communities */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
 }

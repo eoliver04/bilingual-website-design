@@ -44,7 +44,8 @@ const translations = {
             saturday: "Sábado",
             sunday: "Domingo",
             confessions: "Confesiones",
-            rosary: "Rosario"
+            rosary: "Rosario",
+            personInCharge: "Responsable"
         },
         contact: {
             title: "Contacto",
@@ -95,7 +96,8 @@ const translations = {
             saturday: "Saturday",
             sunday: "Sunday",
             confessions: "Confessions",
-            rosary: "Rosary"
+            rosary: "Rosary",
+            personInCharge: "Person in Charge"
         },
         contact: {
             title: "Contact",
@@ -1069,55 +1071,16 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$
 const events = [
     {
         es: {
-            title: "Misa Dominical",
-            description: "Misa principal con comunidad diocesana"
+            title: "No hay eventos disponibles",
+            description: ""
         },
         en: {
-            title: "Sunday Mass",
-            description: "Main mass with diocesan community"
+            title: "Not events avialable",
+            description: ""
         },
-        date: "22 Dic",
-        time: "10:00 AM",
-        location: "Catedral Principal"
-    },
-    {
-        es: {
-            title: "Vigilia Navideña",
-            description: "Celebración especial de Nochebuena"
-        },
-        en: {
-            title: "Christmas Vigil",
-            description: "Special Christmas Eve celebration"
-        },
-        date: "24 Dic",
-        time: "11:00 PM",
-        location: "Catedral Principal"
-    },
-    {
-        es: {
-            title: "Acción de Gracias",
-            description: "Misa de fin de año en gratitud"
-        },
-        en: {
-            title: "Thanksgiving Mass",
-            description: "Year-end gratitude mass"
-        },
-        date: "31 Dic",
-        time: "08:00 PM",
-        location: "Catedral Principal"
-    },
-    {
-        es: {
-            title: "Nuevas Vocaciones",
-            description: "Jornada de encuentro vocacional"
-        },
-        en: {
-            title: "Vocational Meeting",
-            description: "Vocational encounter day"
-        },
-        date: "15 Ene",
-        time: "06:00 PM",
-        location: "Centro Diocesano"
+        date: "Not Found",
+        time: "Not Found",
+        location: "Not Found"
     }
 ];
 function EventsSection() {
@@ -1136,7 +1099,7 @@ function EventsSection() {
                             children: t.events.title
                         }, void 0, false, {
                             fileName: "[project]/components/events-section.tsx",
-                            lineNumber: 72,
+                            lineNumber: 37,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1144,13 +1107,13 @@ function EventsSection() {
                             children: "Calendario de actividades diocesanas / Diocesan calendar"
                         }, void 0, false, {
                             fileName: "[project]/components/events-section.tsx",
-                            lineNumber: 73,
+                            lineNumber: 38,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/events-section.tsx",
-                    lineNumber: 71,
+                    lineNumber: 36,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1167,7 +1130,7 @@ function EventsSection() {
                                                 children: event[language].title
                                             }, void 0, false, {
                                                 fileName: "[project]/components/events-section.tsx",
-                                                lineNumber: 81,
+                                                lineNumber: 46,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1175,18 +1138,18 @@ function EventsSection() {
                                                 children: event[language].description
                                             }, void 0, false, {
                                                 fileName: "[project]/components/events-section.tsx",
-                                                lineNumber: 82,
+                                                lineNumber: 47,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/events-section.tsx",
-                                        lineNumber: 80,
+                                        lineNumber: 45,
                                         columnNumber: 17
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/events-section.tsx",
-                                    lineNumber: 79,
+                                    lineNumber: 44,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1199,7 +1162,7 @@ function EventsSection() {
                                                     className: "w-4 h-4 text-primary"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/events-section.tsx",
-                                                    lineNumber: 88,
+                                                    lineNumber: 53,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1210,13 +1173,13 @@ function EventsSection() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/events-section.tsx",
-                                                    lineNumber: 89,
+                                                    lineNumber: 54,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/events-section.tsx",
-                                            lineNumber: 87,
+                                            lineNumber: 52,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1232,31 +1195,31 @@ function EventsSection() {
                                                         clipRule: "evenodd"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/events-section.tsx",
-                                                        lineNumber: 95,
+                                                        lineNumber: 60,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/events-section.tsx",
-                                                    lineNumber: 94,
+                                                    lineNumber: 59,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     children: event.location
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/events-section.tsx",
-                                                    lineNumber: 101,
+                                                    lineNumber: 66,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/events-section.tsx",
-                                            lineNumber: 93,
+                                            lineNumber: 58,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/events-section.tsx",
-                                    lineNumber: 86,
+                                    lineNumber: 51,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
@@ -1265,29 +1228,29 @@ function EventsSection() {
                                     children: t.events.details
                                 }, void 0, false, {
                                     fileName: "[project]/components/events-section.tsx",
-                                    lineNumber: 105,
+                                    lineNumber: 70,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, index, true, {
                             fileName: "[project]/components/events-section.tsx",
-                            lineNumber: 78,
+                            lineNumber: 43,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/components/events-section.tsx",
-                    lineNumber: 76,
+                    lineNumber: 41,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/components/events-section.tsx",
-            lineNumber: 70,
+            lineNumber: 35,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/components/events-section.tsx",
-        lineNumber: 69,
+        lineNumber: 34,
         columnNumber: 5
     }, this);
 }
@@ -1315,51 +1278,120 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$ne
 const parishes = [
     {
         id: 1,
-        name: "San Eugenio",
+        name: "Parroquia San Eugenio de la Palma",
         es: {
-            description: "Catedral Metropolitana"
+            description: "Catedral"
         },
         en: {
-            description: "Metropolitan Cathedral"
+            description: "Metropolitan"
         },
-        address: "Calle Principal 100",
-        phone: "+53 33 20-1234"
+        address: "Independencia # 3, (Oeste). Apdo. 5",
+        phone: "33222372",
+        personInCharge: "P. Dariusz Józef Chalupczynski"
     },
     {
         id: 2,
-        name: "Nuestra Señora de la Caridad",
+        name: "Parroquia Nuestra Señora de la Candelaria(Morón)",
         es: {
             description: "Iglesia Parroquial"
         },
         en: {
             description: "Parish Church"
         },
-        address: "Avenida José Martí 250",
-        phone: "+53 33 20-5678"
+        address: "Calle Martí 16 e/ Gonzalo Marín y Pedro Medina",
+        phone: "33503634",
+        personInCharge: "P. Sylwestre Marek Wydra, SVD."
     },
     {
         id: 3,
-        name: "Cristo Redentor",
+        name: "Parroquia de San José Obrero (Arroyo Blanco y Jatibonico)",
         es: {
-            description: "Iglesia de Barrio"
+            description: "Iglesia Parroquial"
         },
         en: {
-            description: "Neighborhood Church"
+            description: "Parish Church"
         },
-        address: "Calle López Penha 75",
-        phone: "+53 33 20-9012"
+        address: "Céspedes # 80 e/ Maceo y Cisneros",
+        phone: "41883387",
+        personInCharge: "Rvdo. Andrés Ferrer Jiménez"
     },
     {
         id: 4,
-        name: "San Juan Bautista",
+        name: "Parroquia Nuestra Señora del Carmen (Gaspar)",
         es: {
-            description: "Iglesia Histórica"
+            description: "Iglesia Parroquial"
         },
         en: {
-            description: "Historic Church"
+            description: "Parish Church"
         },
-        address: "Plaza Central 1",
-        phone: "+53 33 20-3456"
+        address: "Calle Paseo, No. 44, e/ Segunda y Tercera, Gaspar.",
+        phone: "33 435120",
+        personInCharge: "Mons. José Manuel García Sardiñas (Administrador Parroquial)"
+    },
+    {
+        id: 5,
+        name: "Parroquia Nuestra Señora de la Merced (Violeta)",
+        es: {
+            description: "Iglesia Parroquial"
+        },
+        en: {
+            description: "Parish Church"
+        },
+        address: "",
+        phone: "(33) 622415/ (33) 622766",
+        personInCharge: "P. Peter Warui Gachoka, AJ"
+    },
+    {
+        id: 6,
+        name: "Zona Pastoral San José (Majagua)",
+        es: {
+            description: "Iglesia Parroquial"
+        },
+        en: {
+            description: "Parish Church"
+        },
+        address: "Antonio Maceo #64 e/ Paseo Martí y Justo Sánchez.",
+        phone: "(33) 399105",
+        personInCharge: "Rvdo. Jorge Krosvy González"
+    },
+    {
+        id: 7,
+        name: "Parroquia Nuestra Señora de la Caridad (Pina)",
+        es: {
+            description: "Iglesia Parroquial"
+        },
+        en: {
+            description: "Parish Church"
+        },
+        address: "Cándido González # 46",
+        phone: "63866824",
+        personInCharge: "P. Gerome Molina Tugadi, SVD"
+    },
+    {
+        id: 8,
+        name: "Zona Pastoral Sagrado Corazón (Venezuela)",
+        es: {
+            description: "Iglesia Parroquial"
+        },
+        en: {
+            description: "Parish Church"
+        },
+        address: "Ave. José Martí # 39",
+        phone: "33492315 / 5017 2480",
+        personInCharge: "Teresa Moreno Pujalte"
+    },
+    {
+        id: 9,
+        name: "Parroquia Inmaculada Concepción (Chambas)",
+        es: {
+            description: "Iglesia Parroquial"
+        },
+        en: {
+            description: "Parish Church"
+        },
+        address: "Agramonte # 25 e/ Las Palmas y Jesús Espinosa.",
+        phone: "53422125",
+        personInCharge: "Onesio Esteban de León Gutierrez."
     }
 ];
 function ParishesSection() {
@@ -1378,7 +1410,7 @@ function ParishesSection() {
                             children: t.parishes.title
                         }, void 0, false, {
                             fileName: "[project]/components/parishes-section.tsx",
-                            lineNumber: 52,
+                            lineNumber: 101,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1386,13 +1418,13 @@ function ParishesSection() {
                             children: "Nuestras comunidades parroquiales / Our parish communities"
                         }, void 0, false, {
                             fileName: "[project]/components/parishes-section.tsx",
-                            lineNumber: 53,
+                            lineNumber: 104,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/parishes-section.tsx",
-                    lineNumber: 51,
+                    lineNumber: 100,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1408,7 +1440,7 @@ function ParishesSection() {
                                             children: parish.name
                                         }, void 0, false, {
                                             fileName: "[project]/components/parishes-section.tsx",
-                                            lineNumber: 60,
+                                            lineNumber: 116,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1416,13 +1448,13 @@ function ParishesSection() {
                                             children: parish[language].description
                                         }, void 0, false, {
                                             fileName: "[project]/components/parishes-section.tsx",
-                                            lineNumber: 61,
+                                            lineNumber: 119,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/parishes-section.tsx",
-                                    lineNumber: 59,
+                                    lineNumber: 115,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1435,7 +1467,7 @@ function ParishesSection() {
                                                     children: t.parishes.address
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/parishes-section.tsx",
-                                                    lineNumber: 66,
+                                                    lineNumber: 126,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1443,13 +1475,13 @@ function ParishesSection() {
                                                     children: parish.address
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/parishes-section.tsx",
-                                                    lineNumber: 67,
+                                                    lineNumber: 129,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/parishes-section.tsx",
-                                            lineNumber: 65,
+                                            lineNumber: 125,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1459,7 +1491,7 @@ function ParishesSection() {
                                                     children: t.parishes.phone
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/parishes-section.tsx",
-                                                    lineNumber: 70,
+                                                    lineNumber: 132,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1467,19 +1499,43 @@ function ParishesSection() {
                                                     children: parish.phone
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/parishes-section.tsx",
-                                                    lineNumber: 71,
+                                                    lineNumber: 135,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/parishes-section.tsx",
-                                            lineNumber: 69,
+                                            lineNumber: 131,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "font-semibold text-foreground",
+                                                    children: t.parishes.personInCharge
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/parishes-section.tsx",
+                                                    lineNumber: 138,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-muted-foreground",
+                                                    children: parish.personInCharge
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/parishes-section.tsx",
+                                                    lineNumber: 141,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/components/parishes-section.tsx",
+                                            lineNumber: 137,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/parishes-section.tsx",
-                                    lineNumber: 64,
+                                    lineNumber: 124,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -1489,34 +1545,34 @@ function ParishesSection() {
                                         children: "Ver Detalles / View Details"
                                     }, void 0, false, {
                                         fileName: "[project]/components/parishes-section.tsx",
-                                        lineNumber: 76,
+                                        lineNumber: 146,
                                         columnNumber: 17
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/parishes-section.tsx",
-                                    lineNumber: 75,
+                                    lineNumber: 145,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, parish.id, true, {
                             fileName: "[project]/components/parishes-section.tsx",
-                            lineNumber: 58,
+                            lineNumber: 111,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/components/parishes-section.tsx",
-                    lineNumber: 56,
+                    lineNumber: 109,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/components/parishes-section.tsx",
-            lineNumber: 50,
+            lineNumber: 99,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/components/parishes-section.tsx",
-        lineNumber: 49,
+        lineNumber: 98,
         columnNumber: 5
     }, this);
 }

@@ -1,84 +1,180 @@
-"use client"
+"use client";
 
-import { useLanguage } from "@/contexts/language-context"
-import { translations } from "@/lib/i18n"
-import { Button } from "@/components/ui/button"
-import { Card } from "@/components/ui/card"
-import Link from "next/link"
+import { useLanguage } from "@/contexts/language-context";
+import { translations } from "@/lib/i18n";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import Link from "next/link";
 
 const parishes = [
   {
     id: 1,
-    name: "San Eugenio",
-    es: { description: "Catedral Metropolitana" },
-    en: { description: "Metropolitan Cathedral" },
-    address: "Calle Principal 100",
-    phone: "+53 33 20-1234",
+    name: "Parroquia San Eugenio de la Palma",
+    es: { description: "Catedral" },
+    en: { description: "Metropolitan" },
+    address: "Independencia # 3, (Oeste). Apdo. 5",
+    phone: "33222372",
+    personInCharge: "P. Dariusz Józef Chalupczynski",
   },
   {
     id: 2,
-    name: "Nuestra Señora de la Caridad",
+    name: "Parroquia Nuestra Señora de la Candelaria(Morón)",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
-    address: "Avenida José Martí 250",
-    phone: "+53 33 20-5678",
+    address: "Calle Martí 16 e/ Gonzalo Marín y Pedro Medina",
+    phone: "33503634",
+    personInCharge: "P. Sylwestre Marek Wydra, SVD.",
   },
   {
     id: 3,
-    name: "Cristo Redentor",
-    es: { description: "Iglesia de Barrio" },
-    en: { description: "Neighborhood Church" },
-    address: "Calle López Penha 75",
-    phone: "+53 33 20-9012",
+    name: "Parroquia de San José Obrero (Arroyo Blanco y Jatibonico)",
+    es: { description: "Iglesia Parroquial" },
+    en: { description: "Parish Church" },
+    address: "Céspedes # 80 e/ Maceo y Cisneros",
+    phone: "41883387",
+    personInCharge: "Rvdo. Andrés Ferrer Jiménez",
   },
   {
     id: 4,
-    name: "San Juan Bautista",
-    es: { description: "Iglesia Histórica" },
-    en: { description: "Historic Church" },
-    address: "Plaza Central 1",
-    phone: "+53 33 20-3456",
+    name: "Parroquia Nuestra Señora del Carmen (Gaspar)",
+    es: { description: "Iglesia Parroquial" },
+    en: { description: "Parish Church" },
+    address: "Calle Paseo, No. 44, e/ Segunda y Tercera, Gaspar.",
+    phone: "33 435120",
+    personInCharge: "Mons. José Manuel García Sardiñas (Administrador Parroquial)",
   },
-]
+  {
+    id: 5,
+    name: "Parroquia Nuestra Señora de la Merced (Violeta)",
+    es: { description: "Iglesia Parroquial" },
+    en: { description: "Parish Church" },
+    address: "",
+    phone: "(33) 622415/ (33) 622766",
+    personInCharge: "P. Peter Warui Gachoka, AJ",
+  },
+  {
+    id: 6,
+    name: "Zona Pastoral San José (Majagua)",
+    es: { description: "Iglesia Parroquial" },
+    en: { description: "Parish Church" },
+    address: "Antonio Maceo #64 e/ Paseo Martí y Justo Sánchez.",
+    phone: "(33) 399105",
+    personInCharge: "Rvdo. Jorge Krosvy González",
+  },
+  {
+    id: 7,
+    name: "Parroquia Nuestra Señora de la Caridad (Pina)",
+    es: { description: "Iglesia Parroquial" },
+    en: { description: "Parish Church" },
+    address: "Cándido González # 46",
+    phone: "63866824",
+    personInCharge: "P. Gerome Molina Tugadi, SVD",
+  },
+  {
+    id: 8,
+    name: "Zona Pastoral Sagrado Corazón (Venezuela)",
+    es: { description: "Iglesia Parroquial" },
+    en: { description: "Parish Church" },
+    address: "Ave. José Martí # 39",
+    phone: "33492315 / 5017 2480",
+    personInCharge: "Teresa Moreno Pujalte",
+  },
+  {
+    id: 9,
+    name: "Parroquia Inmaculada Concepción (Chambas)",
+    es: { description: "Iglesia Parroquial" },
+    en: { description: "Parish Church" },
+    address: "Agramonte # 25 e/ Las Palmas y Jesús Espinosa.",
+    phone: "53422125",
+    personInCharge: "Onesio Esteban de León Gutierrez.",
+  }
+];
 
 export function ParishesSection() {
-  const { language } = useLanguage()
-  const t = translations[language]
+  const { language } = useLanguage();
+  const t = translations[language];
 
   return (
-    <section className="py-16 md:py-24 bg-muted/30">
-      <div className="container mx-auto px-4">
+    <section className="py-16 md:py-24 relative overflow-hidden bg-gradient-to-br from-background via-background to-accent/5">
+      {/* iOS-style background mesh */}
+      <div className="absolute inset-0 -z-10 opacity-30">
+        <div className="absolute top-[15%] right-[20%] w-[420px] h-[420px] bg-gradient-to-br from-secondary/25 to-transparent rounded-full blur-[90px] animate-float" style={{ animationDelay: '2s', animationDuration: '11s' }} />
+        <div className="absolute bottom-[25%] left-[10%] w-[480px] h-[480px] bg-gradient-to-tr from-primary/20 to-transparent rounded-full blur-[95px] animate-float" style={{ animationDelay: '4s' }} />
+      </div>
+
+      <div className="container mx-auto px-4 relative">
         <div className="mb-12">
-          <h2 className="text-4xl font-bold text-foreground mb-2">{t.parishes.title}</h2>
-          <p className="text-muted-foreground">Nuestras comunidades parroquiales / Our parish communities</p>
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-3 tracking-tight">
+            {t.parishes.title}
+          </h2>
+          <p className="text-lg text-muted-foreground/90">
+            Nuestras comunidades parroquiales / Our parish communities
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {parishes.map((parish) => (
-            <Card key={parish.id} className="p-6 hover:shadow-lg transition-shadow">
-              <div className="mb-4">
-                <h3 className="text-2xl font-bold text-primary mb-1">{parish.name}</h3>
-                <p className="text-sm text-muted-foreground">{parish[language].description}</p>
-              </div>
+            <div
+              key={parish.id}
+              className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]"
+            >
+              {/* iOS-style border gradient */}
+              <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
+              
+              {/* Main glass card */}
+              <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 p-6 shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
+                {/* Subtle inner glow */}
+                <div className="absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
+                
+                {/* Noise texture */}
+                <div className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
+                  style={{
+                    backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
+                  }}
+                />
 
-              <div className="space-y-2 text-sm mb-4 pb-4 border-b border-border">
-                <div>
-                  <p className="font-semibold text-foreground">{t.parishes.address}</p>
-                  <p className="text-muted-foreground">{parish.address}</p>
-                </div>
-                <div>
-                  <p className="font-semibold text-foreground">{t.parishes.phone}</p>
-                  <p className="text-muted-foreground">{parish.phone}</p>
+                <div className="relative z-10">
+                  <div className="mb-4">
+                    <h3 className="text-2xl font-bold text-primary mb-1 tracking-tight">
+                      {parish.name}
+                    </h3>
+                    <p className="text-sm text-muted-foreground/80">
+                      {parish[language].description}
+                    </p>
+                  </div>
+
+                  <div className="space-y-3 text-sm mb-4 pb-4 border-b border-white/10">
+                    <div className="p-2 rounded-xl hover:bg-white/5 transition-colors -mx-2">
+                      <p className="font-medium text-foreground/90 mb-1 text-xs tracking-wide uppercase">
+                        {t.parishes.address}
+                      </p>
+                      <p className="text-muted-foreground leading-relaxed">{parish.address}</p>
+                    </div>
+                    <div className="p-2 rounded-xl hover:bg-white/5 transition-colors -mx-2">
+                      <p className="font-medium text-foreground/90 mb-1 text-xs tracking-wide uppercase">
+                        {t.parishes.phone}
+                      </p>
+                      <p className="text-muted-foreground">{parish.phone}</p>
+                    </div>
+                    <div className="p-2 rounded-xl hover:bg-white/5 transition-colors -mx-2">
+                      <p className="font-medium text-foreground/90 mb-1 text-xs tracking-wide uppercase">
+                        {t.parishes.personInCharge}
+                      </p>
+                      <p className="text-muted-foreground">{parish.personInCharge}</p>
+                    </div>
+                  </div>
+
+                  <Link href={`/parishes/${parish.id}`}>
+                    <Button className="w-full bg-primary/90 hover:bg-primary backdrop-blur-sm shadow-lg transition-all duration-200 hover:scale-[1.02]">
+                      Ver Detalles / View Details
+                    </Button>
+                  </Link>
                 </div>
               </div>
-
-              <Link href={`/parishes/${parish.id}`}>
-                <Button className="w-full bg-primary hover:bg-primary/90">Ver Detalles / View Details</Button>
-              </Link>
-            </Card>
+            </div>
           ))}
         </div>
       </div>
     </section>
-  )
+  );
 }

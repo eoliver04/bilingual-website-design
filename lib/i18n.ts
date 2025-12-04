@@ -38,6 +38,7 @@ export const translations = {
       sunday: "Domingo",
       confessions: "Confesiones",
       rosary: "Rosario",
+      personInCharge: "Responsable",
     },
     contact: {
       title: "Contacto",
@@ -90,6 +91,7 @@ export const translations = {
       sunday: "Sunday",
       confessions: "Confessions",
       rosary: "Rosary",
+      personInCharge:"Person in Charge"
     },
     contact: {
       title: "Contact",

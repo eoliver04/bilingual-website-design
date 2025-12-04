@@ -44,7 +44,8 @@ const translations = {
             saturday: "Sábado",
             sunday: "Domingo",
             confessions: "Confesiones",
-            rosary: "Rosario"
+            rosary: "Rosario",
+            personInCharge: "Responsable"
         },
         contact: {
             title: "Contacto",
@@ -95,7 +96,8 @@ const translations = {
             saturday: "Saturday",
             sunday: "Sunday",
             confessions: "Confessions",
-            rosary: "Rosary"
+            rosary: "Rosary",
+            personInCharge: "Person in Charge"
         },
         contact: {
             title: "Contact",
@@ -783,51 +785,120 @@ var _s = __turbopack_context__.k.signature();
 const parishes = [
     {
         id: 1,
-        name: "San Eugenio",
+        name: "Parroquia San Eugenio de la Palma",
         es: {
-            description: "Catedral Metropolitana"
+            description: "Catedral"
         },
         en: {
-            description: "Metropolitan Cathedral"
+            description: "Metropolitan"
         },
-        address: "Calle Principal 100",
-        phone: "+53 33 20-1234"
+        address: "Independencia # 3, (Oeste). Apdo. 5",
+        phone: "33222372",
+        personInCharge: "P. Dariusz Józef Chalupczynski"
     },
     {
         id: 2,
-        name: "Nuestra Señora de la Caridad",
+        name: "Parroquia Nuestra Señora de la Candelaria(Morón)",
         es: {
             description: "Iglesia Parroquial"
         },
         en: {
             description: "Parish Church"
         },
-        address: "Avenida José Martí 250",
-        phone: "+53 33 20-5678"
+        address: "Calle Martí 16 e/ Gonzalo Marín y Pedro Medina",
+        phone: "33503634",
+        personInCharge: "P. Sylwestre Marek Wydra, SVD."
     },
     {
         id: 3,
-        name: "Cristo Redentor",
+        name: "Parroquia de San José Obrero (Arroyo Blanco y Jatibonico)",
         es: {
-            description: "Iglesia de Barrio"
+            description: "Iglesia Parroquial"
         },
         en: {
-            description: "Neighborhood Church"
+            description: "Parish Church"
         },
-        address: "Calle López Penha 75",
-        phone: "+53 33 20-9012"
+        address: "Céspedes # 80 e/ Maceo y Cisneros",
+        phone: "41883387",
+        personInCharge: "Rvdo. Andrés Ferrer Jiménez"
     },
     {
         id: 4,
-        name: "San Juan Bautista",
+        name: "Parroquia Nuestra Señora del Carmen (Gaspar)",
         es: {
-            description: "Iglesia Histórica"
+            description: "Iglesia Parroquial"
         },
         en: {
-            description: "Historic Church"
+            description: "Parish Church"
         },
-        address: "Plaza Central 1",
-        phone: "+53 33 20-3456"
+        address: "Calle Paseo, No. 44, e/ Segunda y Tercera, Gaspar.",
+        phone: "33 435120",
+        personInCharge: "Mons. José Manuel García Sardiñas (Administrador Parroquial)"
+    },
+    {
+        id: 5,
+        name: "Parroquia Nuestra Señora de la Merced (Violeta)",
+        es: {
+            description: "Iglesia Parroquial"
+        },
+        en: {
+            description: "Parish Church"
+        },
+        address: "",
+        phone: "(33) 622415/ (33) 622766",
+        personInCharge: "P. Peter Warui Gachoka, AJ"
+    },
+    {
+        id: 6,
+        name: "Zona Pastoral San José (Majagua)",
+        es: {
+            description: "Iglesia Parroquial"
+        },
+        en: {
+            description: "Parish Church"
+        },
+        address: "Antonio Maceo #64 e/ Paseo Martí y Justo Sánchez.",
+        phone: "(33) 399105",
+        personInCharge: "Rvdo. Jorge Krosvy González"
+    },
+    {
+        id: 7,
+        name: "Parroquia Nuestra Señora de la Caridad (Pina)",
+        es: {
+            description: "Iglesia Parroquial"
+        },
+        en: {
+            description: "Parish Church"
+        },
+        address: "Cándido González # 46",
+        phone: "63866824",
+        personInCharge: "P. Gerome Molina Tugadi, SVD"
+    },
+    {
+        id: 8,
+        name: "Zona Pastoral Sagrado Corazón (Venezuela)",
+        es: {
+            description: "Iglesia Parroquial"
+        },
+        en: {
+            description: "Parish Church"
+        },
+        address: "Ave. José Martí # 39",
+        phone: "33492315 / 5017 2480",
+        personInCharge: "Teresa Moreno Pujalte"
+    },
+    {
+        id: 9,
+        name: "Parroquia Inmaculada Concepción (Chambas)",
+        es: {
+            description: "Iglesia Parroquial"
+        },
+        en: {
+            description: "Parish Church"
+        },
+        address: "Agramonte # 25 e/ Las Palmas y Jesús Espinosa.",
+        phone: "53422125",
+        personInCharge: "Onesio Esteban de León Gutierrez."
     }
 ];
 function ParishesSection() {
@@ -847,7 +918,7 @@ function ParishesSection() {
                             children: t.parishes.title
                         }, void 0, false, {
                             fileName: "[project]/components/parishes-section.tsx",
-                            lineNumber: 52,
+                            lineNumber: 101,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -855,13 +926,13 @@ function ParishesSection() {
                             children: "Nuestras comunidades parroquiales / Our parish communities"
                         }, void 0, false, {
                             fileName: "[project]/components/parishes-section.tsx",
-                            lineNumber: 53,
+                            lineNumber: 104,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/parishes-section.tsx",
-                    lineNumber: 51,
+                    lineNumber: 100,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -877,7 +948,7 @@ function ParishesSection() {
                                             children: parish.name
                                         }, void 0, false, {
                                             fileName: "[project]/components/parishes-section.tsx",
-                                            lineNumber: 60,
+                                            lineNumber: 116,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -885,13 +956,13 @@ function ParishesSection() {
                                             children: parish[language].description
                                         }, void 0, false, {
                                             fileName: "[project]/components/parishes-section.tsx",
-                                            lineNumber: 61,
+                                            lineNumber: 119,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/parishes-section.tsx",
-                                    lineNumber: 59,
+                                    lineNumber: 115,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -904,7 +975,7 @@ function ParishesSection() {
                                                     children: t.parishes.address
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/parishes-section.tsx",
-                                                    lineNumber: 66,
+                                                    lineNumber: 126,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -912,13 +983,13 @@ function ParishesSection() {
                                                     children: parish.address
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/parishes-section.tsx",
-                                                    lineNumber: 67,
+                                                    lineNumber: 129,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/parishes-section.tsx",
-                                            lineNumber: 65,
+                                            lineNumber: 125,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -928,7 +999,7 @@ function ParishesSection() {
                                                     children: t.parishes.phone
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/parishes-section.tsx",
-                                                    lineNumber: 70,
+                                                    lineNumber: 132,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -936,19 +1007,43 @@ function ParishesSection() {
                                                     children: parish.phone
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/parishes-section.tsx",
-                                                    lineNumber: 71,
+                                                    lineNumber: 135,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/parishes-section.tsx",
-                                            lineNumber: 69,
+                                            lineNumber: 131,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "font-semibold text-foreground",
+                                                    children: t.parishes.personInCharge
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/parishes-section.tsx",
+                                                    lineNumber: 138,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-muted-foreground",
+                                                    children: parish.personInCharge
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/parishes-section.tsx",
+                                                    lineNumber: 141,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/components/parishes-section.tsx",
+                                            lineNumber: 137,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/parishes-section.tsx",
-                                    lineNumber: 64,
+                                    lineNumber: 124,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$3_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -958,34 +1053,34 @@ function ParishesSection() {
                                         children: "Ver Detalles / View Details"
                                     }, void 0, false, {
                                         fileName: "[project]/components/parishes-section.tsx",
-                                        lineNumber: 76,
+                                        lineNumber: 146,
                                         columnNumber: 17
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/parishes-section.tsx",
-                                    lineNumber: 75,
+                                    lineNumber: 145,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, parish.id, true, {
                             fileName: "[project]/components/parishes-section.tsx",
-                            lineNumber: 58,
+                            lineNumber: 111,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/components/parishes-section.tsx",
-                    lineNumber: 56,
+                    lineNumber: 109,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/components/parishes-section.tsx",
-            lineNumber: 50,
+            lineNumber: 99,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/components/parishes-section.tsx",
-        lineNumber: 49,
+        lineNumber: 98,
         columnNumber: 5
     }, this);
 }

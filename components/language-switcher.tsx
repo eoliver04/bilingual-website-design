@@ -12,16 +12,24 @@ export function LanguageSwitcher() {
         variant={language === "es" ? "default" : "outline"}
         size="sm"
         onClick={() => setLanguage("es")}
-        className="min-w-12"
+        className={`min-w-12 transition-all duration-300 ${
+          language === "es" 
+            ? "bg-primary/90 hover:bg-primary shadow-lg" 
+            : "bg-white/5 hover:bg-white/10 backdrop-blur-sm border-white/20"
+        }`}
       >
         ES
       </Button>
-      <span className="text-muted-foreground">/</span>
+      <span className="text-muted-foreground/60">/</span>
       <Button
         variant={language === "en" ? "default" : "outline"}
         size="sm"
         onClick={() => setLanguage("en")}
-        className="min-w-12"
+        className={`min-w-12 transition-all duration-300 ${
+          language === "en" 
+            ? "bg-primary/90 hover:bg-primary shadow-lg" 
+            : "bg-white/5 hover:bg-white/10 backdrop-blur-sm border-white/20"
+        }`}
       >
         EN
       </Button>

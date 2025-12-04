@@ -41,22 +41,16 @@ export function HeroSection() {
         </div>
       </div>
 
-      <div className="relative container mx-auto px-4 py-24 md:py-40">
-        <div className="max-w-2xl mx-auto text-center">
-          <div className="mb-6 animate-fade-in">
-            <h2 className="text-5xl md:text-6xl font-bold text-foreground mb-2 text-balance drop-shadow-sm">
+      <div className="relative container mx-auto px-4 py-32 md:py-48">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="animate-fadeInUp">
+            <h2 className="text-6xl md:text-8xl font-bold text-white mb-4 text-balance tracking-tight drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)]">
               {t.hero.title}
             </h2>
-            <p className="text-2xl text-primary font-semibold drop-shadow-sm">{t.hero.subtitle}</p>
+            <p className="text-3xl md:text-4xl text-white font-semibold tracking-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+              {t.hero.subtitle}
+            </p>
           </div>
-
-          <p className="text-lg text-muted-foreground mb-8 text-balance leading-relaxed drop-shadow-sm">
-            {t.hero.description}
-          </p>
-
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg">
-            {t.hero.cta}
-          </Button>
         </div>
       </div>
     </section>
