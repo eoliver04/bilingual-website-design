@@ -4,11 +4,13 @@ import { useLanguage } from "@/contexts/language-context"
 import { translations } from "@/lib/i18n"
 import { LanguageSwitcher } from "@/components/language-switcher"
 import Link from "next/link"
-import { Cross2Icon } from "@radix-ui/react-icons"
+import { Cross2Icon, HamburgerMenuIcon } from "@radix-ui/react-icons"
+import { useState } from "react"
 
 export function Header() {
   const { language } = useLanguage()
   const t = translations[language]
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 
   return (
     <header className="sticky top-0 z-50 w-full">
@@ -78,12 +80,88 @@ export function Header() {
                 </Link>
               </nav>
 
-              {/* Language Switcher */}
-              <LanguageSwitcher />
+              {/* Mobile Menu Button */}
+              <button
+                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                className="md:hidden relative p-2 rounded-xl backdrop-blur-xl bg-white/20 border border-white/40 hover:bg-white/30 transition-all duration-300"
+                aria-label="Toggle menu"
+              >
+                <HamburgerMenuIcon className="w-6 h-6 text-foreground" />
+              </button>
+
+              {/* Language Switcher - Desktop */}
+              <div className="hidden md:block">
+                <LanguageSwitcher />
+              </div>
             </div>
           </div>
         </div>
       </div>
+
+      {/* Mobile Menu with Liquid Glass */}
+      {mobileMenuOpen && (
+        <div className="md:hidden fixed inset-0 z-40 top-[72px]" onClick={() => setMobileMenuOpen(false)}>
+          {/* Backdrop */}
+          <div className="absolute inset-0 bg-black/50 backdrop-blur-sm" />
+          
+          {/* Menu Panel */}
+          <div className="relative m-4" onClick={(e) => e.stopPropagation()}>
+            <div className="relative overflow-hidden rounded-[28px] p-[2px]">
+              <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
+              
+              <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/90 via-background/80 to-background/70 shadow-[0_12px_48px_rgba(0,0,0,0.3)] border border-white/40">
+                <div className="absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
+                <div className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
+                  style={{backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulance type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`}}
+                />
+                
+                <nav className="relative z-10 p-4 space-y-2">
+                  <Link
+                    href="/"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block px-4 py-3 rounded-2xl text-base font-medium hover:bg-white/10 transition-all duration-300 backdrop-blur-sm"
+                  >
+                    {t.nav.home}
+                  </Link>
+                  <Link
+                    href="/news"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block px-4 py-3 rounded-2xl text-base font-medium hover:bg-white/10 transition-all duration-300 backdrop-blur-sm"
+                  >
+                    {t.nav.news}
+                  </Link>
+                  <Link
+                    href="/events"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block px-4 py-3 rounded-2xl text-base font-medium hover:bg-white/10 transition-all duration-300 backdrop-blur-sm"
+                  >
+                    {t.nav.events}
+                  </Link>
+                  <Link
+                    href="/parishes"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block px-4 py-3 rounded-2xl text-base font-medium hover:bg-white/10 transition-all duration-300 backdrop-blur-sm"
+                  >
+                    {t.nav.parishes}
+                  </Link>
+                  <Link
+                    href="/contact"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block px-4 py-3 rounded-2xl text-base font-medium hover:bg-white/10 transition-all duration-300 backdrop-blur-sm"
+                  >
+                    {t.nav.contact}
+                  </Link>
+                  
+                  {/* Language Switcher in Mobile Menu */}
+                  <div className="pt-4 border-t border-white/20 mt-4">
+                    <LanguageSwitcher />
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </header>
   )
 }

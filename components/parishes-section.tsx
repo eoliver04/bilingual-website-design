@@ -165,9 +165,16 @@ export function ParishesSection() {
                   </div>
 
                   <Link href={`/parishes/${parish.id}`}>
-                    <Button className="w-full bg-primary/90 hover:bg-primary backdrop-blur-sm shadow-lg transition-all duration-200 hover:scale-[1.02]">
-                      Ver Detalles / View Details
-                    </Button>
+                    <div className="group/btn relative overflow-hidden rounded-2xl p-[1px] transition-all duration-300 hover:scale-[1.02]">
+                      <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/60 via-white/40 to-white/30" />
+                      <button className="relative w-full rounded-[15px] backdrop-blur-2xl bg-white/30 px-4 py-3 font-medium transition-all duration-300 hover:bg-white/40 shadow-[0_8px_32px_rgba(0,0,0,0.1)] border border-white/50">
+                        <div className="absolute inset-0 rounded-[15px] bg-gradient-to-br from-white/20 via-transparent to-transparent opacity-60" />
+                        <div className="absolute inset-0 rounded-[15px] opacity-[0.02] mix-blend-overlay pointer-events-none"
+                          style={{backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`}}
+                        />
+                        <span className="relative z-10 text-foreground font-semibold">Ver Detalles / View Details</span>
+                      </button>
+                    </div>
                   </Link>
                 </div>
               </div>

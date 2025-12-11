@@ -35,55 +35,55 @@ const parishDetails = {
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Hna. Irma Flores MSC y Roberto Velázquez",
-        phone: "50980444 / 54239934",
+        phone: "Not Found",
       },
       {
         name: "Nuestra Señora de Lourdes",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Hna. Lilia Sigüenza MSC, Laritza Fernández y Adriana Fernández",
-        phone: "59124991 / 56509761",
+        phone: "Not Found",
       },
       {
         name: "San Juan Bosco",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Hna. Lilia Sigüenza MSC e Idania Machado",
-        phone: "59124991 / 58016263",
+        phone: "Not Found",
       },
       {
         name: "Espíritu Santo",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Rvdo. Julio Rodríguez y Sonia Baños",
-        phone: "53136245",
+        phone: "Not Found",
       },
       {
         name: "Divina Misericordia",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Rvdo. Julio Rodríguez y Silvio García",
-        phone: "53136245",
+        phone: "Not Found",
       },
       {
         name: "San José",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Rvdo. Julio Rodríguez y Estela Marrero",
-        phone: "53136245",
+        phone: "Not Found",
       },
       {
         name: "San Francisco",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Anahis Sanabria y Humberto Ramos",
-        phone: "54518429",
+        phone: "Not Found",
       },{
         name: "Jicotea",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Rvdo. Julio Rodríguez",
-        phone: "53136245"
+        phone: "Not Found"
       },
       {
         name: "El Cedro",
@@ -149,41 +149,41 @@ const parishDetails = {
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Jiordanys Ríos Pulido",
-        phone: "55478047",
+        phone: "Not Found",
       },
       {
         name: "Ranchuelos. Capilla San Antonio de Padua",
         description: "Comunidad Parroquial",
         location: "Circuito norte, carretera central Chambas",
         personInCharge: "Pedro Santiago Pérez",
-        phone: "50983948",
+        phone: "Not Found",
       },{
         name: "Patria. Santa Rita de Casia",
         description: "Comunidad Parroquial",
         location: "Calle 4ta. 15 pasaje 2, barrio Catalina, Central Patria",
         personInCharge: "Hna. Jocerlane Silveira Dos Santos ",
-        phone: "56438991",
+        phone: "Not Found",
       },
       {
         name: "Saladrigas",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Hna. Rosalina Menegheti",
-        phone: "53409859",
+        phone: "Not Found",
       },
       {
         name: "Divina Misericordia",
         description: "Comunidad Parroquial",
         location: "Calle Padre Cano 76",
         personInCharge: "Marta Robinson",
-        phone: "59924444",
+        phone: "Not Found",
       },
       {
         name: "Sagrada Familia",
         description: "Comunidad Parroquial",
         location: "Calle Martí 45 e/ Salomé Machado y Cisneros",
         personInCharge: "María de los Dolores Mendez López",
-        phone: "58164139",
+        phone: "Not Found",
       },
       {
         name: "Espíritu Santo",
@@ -197,7 +197,7 @@ const parishDetails = {
         description: "Comunidad Parroquial",
         location: "Calle Narciso López 305 e/ Callejas y Serafín Sánchez",
         personInCharge: "Ismavys Jiménez Menéndez",
-        phone: "51634930",
+        phone: "Not Found",
       }
     ],
   },
@@ -224,7 +224,7 @@ const parishDetails = {
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Narmi Aragón Pérez",
-        phone: "52331751",
+        phone: "Not Found",
       },
       {
         name: "El Majá. Beato José López Piteira",
@@ -244,14 +244,14 @@ const parishDetails = {
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Yanet Almenares Almenares",
-        phone: "63872179",
+        phone: "Not Found",
       },
       {
         name: "Melones. Nuestra Señora de la Caridad",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Marelvis Betancourt Torres",
-        phone: "59063488",
+        phone: "Not Found",
       }
     ],
   },
@@ -520,21 +520,21 @@ const parishDetails = {
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Dorellis Cruz García",
-        phone: "54064851",
+        phone: "Not Found",
       },
       {
         name: "Guanito",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Grexi Hernández Alonso",
-        phone: "59936245",
+        phone: "Not Found",
       },
       {
         name: "Naranjo",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Liuba Gandarela",
-        phone: "52451949",
+        phone: "Not Found",
       }
     ],
   },
@@ -559,35 +559,35 @@ const parishDetails = {
         description: "Comunidad Parroquial",
         location: "Calle 4 # 32. Palmarito",
         personInCharge: "Mayra Hernández Hernández y Manuel Pérez Fidalgo",
-        phone: "3349 8290 / 5692 1710",
+        phone: "3349 8290",
       },
       {
         name: "Macizo. Nuestra Señora de Fátima",
         description: "Comunidad Parroquial",
         location: "Edificio 5 Apto 9",
         personInCharge: "Zoraida Baños y Faustino Zamora Sardinas",
-        phone: "5689 0062/ 63865122",
+        phone: "Not Found",
       },
       {
         name: "La Eduviges. Madre Teresa de Calcuta",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "María Rosa Torres Milián",
-        phone: "5692 1705",
+        phone: "Not Found",
       },
       {
         name: "La Ofelia.  Santa Teresita del  Niño Jesús",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Rafaela (Lunga) Ramírez Méndez y Carlos Luis López Arias",
-        phone: "52309602  / 50406663",
+        phone: "Not Found",
       },
       {
         name: "La Isidora.  San Isidro Labrador",
         description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Freddy Cisneros",
-        phone: "55248071",
+        phone: "Not Found",
       }
     ],
   },
@@ -619,63 +619,63 @@ const parishDetails = {
         description: "Comunidad Parroquial",
         location: "C/  Indalecio Borroto 6",
         personInCharge: "Ramona Medina Valdivia",
-        phone: "56504554",
+        phone: "Not Found",
       },
       {
         name: "Florencia. Capilla Nuestra Señora de la Caridad",
         description: "Comunidad Parroquial",
         location: "C/ Martí 169",
         personInCharge: "Ruth Félida Oquendo Jiménez",
-        phone: "52054338",
+        phone: "Not Found",
       },
       {
         name: "Piedra. Capilla Nuestra Señora de la Caridad",
         description: "Comunidad Parroquial",
         location: "La Gallería. Chambas",
         personInCharge: "Mariela Urquijo  Rodríguez",
-        phone: "56440445",
+        phone: "Not Found",
       },
       {
         name: "Mabuya. Capilla María Milagrosa",
         description: "Comunidad Parroquial",
         location: "Callejón antes de la Capilla, tercera casa",
         personInCharge: "Xiomara Pérez",
-        phone: "52251854",
+        phone: "Not Found",
       },
       {
         name: "Biscusia. Capilla Santa Mónica",
         description: "Comunidad Parroquial",
         location: "Calle tercera, paralela a la de la Capilla",
         personInCharge: "Alicia Pérez Orisondo",
-        phone: "52252455",
+        phone: "Not Found",
       },
       {
         name: "El Asiento. Capilla San Agustín",
         description: "Comunidad Parroquial",
         location: "Al otro lado del puente, segunda calle, izquierda",
         personInCharge: "Yumisleidy Imbert",
-        phone: "51924693",
+        phone: "Not Found",
       },
       {
         name: "Los Perros. Casa de Misión",
         description: "Comunidad Parroquial",
         location: "Primer callejón de tierra pasado la curva, a la derecha",
         personInCharge: "Ericelia Fuentes Jiménez",
-        phone: "53381267",
+        phone: "Not Found",
       },
       {
         name: "Punta Alegre. Capilla Nuestra Señora de la Caridad",
         description: "Comunidad Parroquial",
         location: "C/ Martí 2",
         personInCharge: "María Eugenia Hernández Aja",
-        phone: "58623226",
+        phone: "Not Found",
       },
       {
         name: "Nelly. Oratorio Nuestra Señora de la Caridad",
         description: "Comunidad Parroquial",
         location: "Finca Quiñones, Chambas",
         personInCharge: "Omaida Estévez Solí",
-        phone: "53621936",
+        phone: "Not Found",
       }
     ],
   },
@@ -906,14 +906,10 @@ export default function ParishPage() {
                     >
                       {/* Glassmorphism Card */}
                       <div className="relative h-full p-8 backdrop-blur-3xl bg-gradient-to-br from-primary/15 via-background/40 to-secondary/15 border border-white/40 shadow-[0_12px_48px_rgba(0,0,0,0.18)] hover:shadow-[0_16px_64px_rgba(0,0,0,0.24)] transition-all duration-500 hover:scale-[1.02] hover:border-primary/50">
-                        {/* Animated gradient background */}
-                        <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-secondary/10 animate-pulse" />
-                        </div>
-
-                        {/* Liquid glass effect */}
-                        <div className="absolute -top-24 -right-24 w-48 h-48 bg-primary/30 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700" />
-                        <div className="absolute -bottom-24 -left-24 w-48 h-48 bg-secondary/30 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700" />
+                        {/* Liquid glass effect - Lava Lamp Animation - Positioned INSIDE visible area */}
+                        <div className="absolute top-4 right-4 w-32 h-32 bg-primary/70 blur-[80px] animate-lava rounded-full" style={{ animationDelay: '0s', animationDuration: '6s' }} />
+                        <div className="absolute bottom-4 left-4 w-32 h-32 bg-secondary/70 blur-[80px] animate-lava rounded-full" style={{ animationDelay: '2s', animationDuration: '7s' }} />
+                        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-40 h-40 bg-accent/60 blur-[90px] animate-lava rounded-full" style={{ animationDelay: '3s', animationDuration: '8s' }} />
 
                         {/* Content */}
                         <div className="relative z-10">

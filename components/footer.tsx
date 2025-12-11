@@ -11,7 +11,7 @@ export function Footer() {
   return (
     <footer className="bg-foreground text-background py-12">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 max-w-4xl mx-auto">
           {/* About */}
           <div>
             <h3 className="text-lg font-bold mb-4">San Eugenio de la Palma</h3>
@@ -20,25 +20,6 @@ export function Footer() {
                 ? "Diócesis de Ciego de Ávila, dedicada al servicio pastoral y espiritual de nuestra comunidad."
                 : "Diocese of Ciego de Ávila, dedicated to the pastoral and spiritual service of our community."}
             </p>
-          </div>
-
-          {/* Quick Links */}
-          <div>
-            <h4 className="text-lg font-semibold mb-4">{language === "es" ? "Enlaces Rápidos" : "Quick Links"}</h4>
-            <nav className="space-y-2 text-sm">
-              <Link href="/" className="block hover:text-background/60 transition-colors">
-                {t.nav.home}
-              </Link>
-              <Link href="/news" className="block hover:text-background/60 transition-colors">
-                {t.nav.news}
-              </Link>
-              <Link href="/parishes" className="block hover:text-background/60 transition-colors">
-                {t.nav.parishes}
-              </Link>
-              <Link href="/contact" className="block hover:text-background/60 transition-colors">
-                {t.nav.contact}
-              </Link>
-            </nav>
           </div>
 
           {/* Contact Info */}

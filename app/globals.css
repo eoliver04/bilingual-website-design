@@ -155,10 +155,42 @@
   }
 }
 
+@keyframes lavaLamp {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    opacity: 1;
+  }
+  20% {
+    transform: translate(30px, -25px) scale(1.2);
+    border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+    opacity: 0.9;
+  }
+  40% {
+    transform: translate(-20px, 35px) scale(0.85);
+    border-radius: 50% 60% 30% 60% / 30% 60% 70% 40%;
+    opacity: 1;
+  }
+  60% {
+    transform: translate(-35px, -15px) scale(1.15);
+    border-radius: 60% 40% 60% 40% / 70% 30% 50% 60%;
+    opacity: 0.95;
+  }
+  80% {
+    transform: translate(25px, 20px) scale(0.9);
+    border-radius: 40% 60% 50% 60% / 60% 40% 60% 40%;
+    opacity: 1;
+  }
+}
+
 .animate-shimmer {
   animation: shimmer 2s infinite;
 }
 
 .animate-float {
   animation: float 3s ease-in-out infinite;
+}
+
+.animate-lava {
+  animation: lavaLamp 8s ease-in-out infinite;
 }
