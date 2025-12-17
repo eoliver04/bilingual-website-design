@@ -3,70 +3,139 @@
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { useLanguage } from "@/contexts/language-context"
+import { useState } from "react"
+import { ChevronDownIcon } from "@radix-ui/react-icons"
 
 export default function HistoryPage() {
   const { language } = useLanguage()
+  const [openBishop, setOpenBishop] = useState<number | null>(null)
 
   const historyContent = {
     es: {
       title: "Historia de la Diócesis",
-      subtitle: "Un legado de fe y servicio en Ciego de Ávila",
-      sections: [
+      subtitle: "Sucesión Episcopal: Un legado de fe y servicio",
+      mainTitle: "Sucesión Episcopal: Diócesis de Ciego de Ávila",
+      bishops: [
         {
-          year: "1996",
-          title: "Fundación de la Diócesis",
-          content: "La Diócesis de Ciego de Ávila fue erigida canónicamente el 24 de febrero de 1996 por el Papa Juan Pablo II, mediante la Bula Pontificia 'Christi Fidelium'. Este acontecimiento histórico marcó el inicio de una nueva etapa en la vida pastoral de la región central de Cuba."
+          id: 1,
+          name: "Mons. Adolfo Casildo de la Caridad Rodríguez Herrera",
+          role: "Ordinario de Camagüey (Signo de Continuidad)",
+          period: "1963 - 1996",
+          highlights: [
+            "10/09/1963: Nombrado Obispo Titular de Camagüey",
+            "04/08/1963: Ordenó al futuro 1er obispo (Mario Mestril)",
+            "05/08/1989: Ordenó al futuro 2do obispo (Juan Gabriel Díaz)",
+            "30/12/1989: Bendición del templo de Guayacanes",
+            "09/02/1992: Consagración episcopal de Mario Mestril",
+            "28/04/1996: Entrega la sede tras elevación a Diócesis"
+          ]
         },
         {
-          year: "1996-2000",
-          title: "Primeros Años",
-          content: "Los primeros años de la diócesis estuvieron marcados por la organización pastoral, el establecimiento de las estructuras diocesanas y el fortalecimiento de las comunidades parroquiales. Se inició un proceso de renovación espiritual y evangelización en toda la región."
+          id: 2,
+          name: "Mons. Mario Eusebio Mestril Vega",
+          role: "Primer Obispo de Ciego de Ávila",
+          period: "1996 - 2017",
+          birth: "Nacido en Nuevitas (06/03/1940)",
+          appointment: "02/02/1996 por Juan Pablo II",
+          possession: "28/04/1996",
+          mission: "Establecer estructuras canónicas diocesanas",
+          highlights: [
+            "15/03/1997: Llegada del Instituto del Verbo Encarnado (Chambas)",
+            "03/01/1999: Primera Celebración Ecuménica",
+            "07/09/1999: Primera procesión pública de la Virgen de la Caridad",
+            "01/02/2014: Creación de la Casa Diocesana",
+            "2017: Erección de 3 parroquias (Violeta, Gaspar y Pina)",
+            "30/09/2017: Entrega de sede"
+          ]
         },
         {
-          year: "2000-2010",
-          title: "Consolidación y Crecimiento",
-          content: "Durante esta década, la diócesis experimentó un crecimiento significativo en sus actividades pastorales, educativas y sociales. Se establecieron nuevas parroquias y se fortaleció la presencia de la Iglesia en las comunidades más alejadas."
+          id: 3,
+          name: "Mons. Juan Gabriel Díaz Ruiz",
+          role: "Segundo Obispo de Ciego de Ávila",
+          period: "2017 - 2022",
+          birth: "Nacido en Céspedes (14/11/1960)",
+          background: "Vicario en Morón (1991) y misionero en Chambas (2002)",
+          appointment: "08/07/2017",
+          possession: "30/09/2017",
+          highlights: [
+            "06/03/2018: Llegada de la Orden de los Siervos de María a Morón",
+            "07/04/2022: Nombrado Obispo de Matanzas",
+            "14/05/2022: Sede vacante"
+          ]
         },
         {
-          year: "2010-Presente",
-          title: "Época Actual",
-          content: "Hoy en día, la Diócesis de Ciego de Ávila continúa su misión evangelizadora con 9 parroquias activas, numerosas comunidades parroquiales y un compromiso renovado con el servicio a los más necesitados, manteniendo viva la fe católica en el corazón de Cuba."
+          id: 4,
+          name: "Sede Vacante",
+          role: "Administrador Diocesano",
+          period: "2022 - Actualidad",
+          administrator: "Rvdo. P. Dariusz Josef Chalupczynski",
+          start: "14 de mayo de 2022",
+          highlights: []
         }
-      ],
-      patronInfo: {
-        title: "San Eugenio de la Palma",
-        content: "San Eugenio de la Palma es el santo patrono de nuestra diócesis. Su ejemplo de vida dedicada al servicio de Dios y al prójimo inspira nuestra misión pastoral y nos recuerda la importancia de vivir el Evangelio con autenticidad y amor."
-      }
+      ]
     },
     en: {
       title: "History of the Diocese",
-      subtitle: "A legacy of faith and service in Ciego de Ávila",
-      sections: [
+      subtitle: "Episcopal Succession: A legacy of faith and service",
+      mainTitle: "Episcopal Succession: Diocese of Ciego de Ávila",
+      bishops: [
         {
-          year: "1996",
-          title: "Foundation of the Diocese",
-          content: "The Diocese of Ciego de Ávila was canonically erected on February 24, 1996, by Pope John Paul II, through the Pontifical Bull 'Christi Fidelium'. This historic event marked the beginning of a new stage in the pastoral life of the central region of Cuba."
+          id: 1,
+          name: "Most Rev. Adolfo Casildo de la Caridad Rodríguez Herrera",
+          role: "Ordinary of Camagüey (Sign of Continuity)",
+          period: "1963 - 1996",
+          highlights: [
+            "10/09/1963: Appointed Titular Bishop of Camagüey",
+            "04/08/1963: Ordained the future 1st bishop (Mario Mestril)",
+            "05/08/1989: Ordained the future 2nd bishop (Juan Gabriel Díaz)",
+            "30/12/1989: Blessing of the Guayacanes temple",
+            "09/02/1992: Episcopal consecration of Mario Mestril",
+            "28/04/1996: Transferred the see after elevation to Diocese"
+          ]
         },
         {
-          year: "1996-2000",
-          title: "Early Years",
-          content: "The first years of the diocese were marked by pastoral organization, the establishment of diocesan structures, and the strengthening of parish communities. A process of spiritual renewal and evangelization began throughout the region."
+          id: 2,
+          name: "Most Rev. Mario Eusebio Mestril Vega",
+          role: "First Bishop of Ciego de Ávila",
+          period: "1996 - 2017",
+          birth: "Born in Nuevitas (06/03/1940)",
+          appointment: "02/02/1996 by John Paul II",
+          possession: "04/28/1996",
+          mission: "Establish canonical diocesan structures",
+          highlights: [
+            "15/03/1997: Arrival of the Institute of the Incarnate Word (Chambas)",
+            "03/01/1999: First Ecumenical Celebration",
+            "07/09/1999: First public procession of Our Lady of Charity",
+            "01/02/2014: Creation of the Diocesan House",
+            "2017: Erection of 3 parishes (Violeta, Gaspar and Pina)",
+            "30/09/2017: Transfer of see"
+          ]
         },
         {
-          year: "2000-2010",
-          title: "Consolidation and Growth",
-          content: "During this decade, the diocese experienced significant growth in its pastoral, educational, and social activities. New parishes were established and the Church's presence in the most remote communities was strengthened."
+          id: 3,
+          name: "Most Rev. Juan Gabriel Díaz Ruiz",
+          role: "Second Bishop of Ciego de Ávila",
+          period: "2017 - 2022",
+          birth: "Born in Céspedes (14/11/1960)",
+          background: "Vicar in Morón (1991) and missionary in Chambas (2002)",
+          appointment: "08/07/2017",
+          possession: "30/09/2017",
+          highlights: [
+            "06/03/2018: Arrival of the Order of the Servants of Mary in Morón",
+            "07/04/2022: Appointed Bishop of Matanzas",
+            "14/05/2022: See vacant"
+          ]
         },
         {
-          year: "2010-Present",
-          title: "Current Era",
-          content: "Today, the Diocese of Ciego de Ávila continues its evangelizing mission with 9 active parishes, numerous parish communities, and a renewed commitment to serving those most in need, keeping the Catholic faith alive in the heart of Cuba."
+          id: 4,
+          name: "Vacant See",
+          role: "Diocesan Administrator",
+          period: "2022 - Present",
+          administrator: "Rev. Fr. Dariusz Josef Chalupczynski",
+          start: "May 14, 2022",
+          highlights: []
         }
-      ],
-      patronInfo: {
-        title: "Saint Eugene of the Palm",
-        content: "Saint Eugene of the Palm is the patron saint of our diocese. His example of a life dedicated to the service of God and neighbor inspires our pastoral mission and reminds us of the importance of living the Gospel with authenticity and love."
-      }
+      ]
     }
   }
 
@@ -101,76 +170,220 @@ export default function HistoryPage() {
           </div>
         </div>
 
-        {/* Timeline Section */}
+        {/* Mind Map Section */}
         <div className="container mx-auto px-4 py-16 relative">
-          <div className="max-w-4xl mx-auto space-y-8">
-            {content.sections.map((section, index) => (
-              <div
-                key={index}
-                className="relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.01]"
-                style={{ animation: `fadeInUp 0.6s ease-out ${index * 0.15}s both` }}
-              >
-                <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
-                
-                <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 p-8 md:p-10 shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
-                  <div className="absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
-                  <div className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
-                    style={{
-                      backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
-                    }}
-                  />
+          <div className="max-w-6xl mx-auto">
+            {/* Central Title */}
+            <div className="text-center mb-16">
+              <div className="relative overflow-hidden rounded-[32px] p-[2px] inline-block">
+                <div className="absolute inset-0 rounded-[32px] bg-gradient-to-br from-primary/70 via-primary/50 to-secondary/40" />
+                <div className="relative rounded-[30px] backdrop-blur-3xl bg-gradient-to-br from-primary/20 via-background/60 to-secondary/20 px-8 py-4 border border-white/40">
+                  <h2 className="text-2xl md:text-3xl font-bold text-foreground tracking-tight">
+                    {content.mainTitle}
+                  </h2>
+                </div>
+              </div>
+            </div>
 
-                  <div className="relative z-10">
-                    <div className="flex items-start gap-6 md:gap-8">
-                      {/* Year Badge */}
-                      <div className="flex-shrink-0">
-                        <div className="relative overflow-hidden rounded-2xl p-[1px]">
-                          <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/60 via-primary/40 to-primary/30" />
-                          <div className="relative rounded-[15px] backdrop-blur-xl bg-primary/20 px-4 py-2 border border-white/40">
-                            <span className="text-lg font-bold text-primary">{section.year}</span>
+            {/* Mind Map Tree */}
+            <div className="space-y-6">
+              {content.bishops.map((bishop: any, index: number) => (
+                <div key={bishop.id} className="relative" style={{ animation: `fadeInUp 0.6s ease-out ${index * 0.15}s both` }}>
+                  {/* Connection Line */}
+                  {index > 0 && (
+                    <div className="absolute -top-6 left-1/2 w-1 h-6 bg-gradient-to-b from-primary/40 to-transparent" />
+                  )}
+                  
+                  <div className="relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.01]">
+                    <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
+                    
+                    <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/80 via-background/70 to-background/60 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
+                      {/* Lava lamp animated blobs */}
+                      {bishop.id !== 4 && (
+                        <>
+                          <div className="absolute top-4 right-4 w-28 h-28 bg-primary/40 blur-[70px] animate-lava rounded-full" style={{ animationDelay: `${index * 0.5}s`, animationDuration: '7s' }} />
+                          <div className="absolute bottom-4 left-4 w-28 h-28 bg-secondary/40 blur-[70px] animate-lava rounded-full" style={{ animationDelay: `${index * 0.5 + 2}s`, animationDuration: '8s' }} />
+                        </>
+                      )}
+                      
+                      <div className="absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
+                      <div className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
+                        style={{
+                          backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
+                        }}
+                      />
+
+                      <button
+                        onClick={() => setOpenBishop(openBishop === bishop.id ? null : bishop.id)}
+                        className="w-full text-left p-6 md:p-8 relative z-10 group"
+                      >
+                        <div className="flex items-start gap-4 md:gap-6">
+                          {/* Icon Badge */}
+                          <div className="flex-shrink-0">
+                            <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-gradient-to-br from-primary/30 to-secondary/30 flex items-center justify-center backdrop-blur-xl border-2 border-white/50 shadow-xl group-hover:scale-110 transition-transform duration-300">
+                              <span className="text-3xl md:text-4xl">{bishop.id === 4 ? '⏳' : bishop.id === 1 ? '⛪' : '👤'}</span>
+                            </div>
+                          </div>
+
+                          {/* Content */}
+                          <div className="flex-1 min-w-0">
+                            <div className="flex items-start justify-between gap-4">
+                              <div className="flex-1">
+                                <h3 className="text-xl md:text-2xl lg:text-3xl font-bold text-foreground group-hover:text-primary transition-colors mb-2 tracking-tight">
+                                  {bishop.name}
+                                </h3>
+                                <p className="text-base md:text-lg text-muted-foreground/80 mb-3">
+                                  {bishop.role}
+                                </p>
+                                <div className="inline-block px-4 py-1.5 rounded-full bg-primary/20 border border-primary/30 text-primary text-sm md:text-base font-semibold">
+                                  {bishop.period}
+                                </div>
+                              </div>
+                              <ChevronDownIcon 
+                                className={`w-6 h-6 md:w-7 md:h-7 text-foreground/60 transition-transform duration-300 flex-shrink-0 mt-2 ${
+                                  openBishop === bishop.id ? 'rotate-180' : ''
+                                }`}
+                              />
+                            </div>
                           </div>
                         </div>
-                      </div>
+                      </button>
 
-                      {/* Content */}
-                      <div className="flex-1">
-                        <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-4 tracking-tight">
-                          {section.title}
-                        </h3>
-                        <p className="text-muted-foreground/90 leading-relaxed text-base md:text-lg">
-                          {section.content}
-                        </p>
+                      {/* Expandable Content - Mind Map Branches */}
+                      <div 
+                        className={`relative z-10 overflow-hidden transition-all duration-500 ${
+                          openBishop === bishop.id ? 'max-h-[2000px] opacity-100' : 'max-h-0 opacity-0'
+                        }`}
+                      >
+                        <div className="px-6 md:px-8 pb-6 md:pb-8">
+                          <div className="grid md:grid-cols-2 gap-6 mt-4">
+                            {/* Left Column - Details */}
+                            <div className="space-y-4">
+                              {bishop.birth && (
+                                <div className="relative overflow-hidden rounded-2xl p-[1px]">
+                                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/40 to-primary/20" />
+                                  <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-4 border border-white/30">
+                                    <div className="flex items-start gap-3">
+                                      <span className="text-2xl">📍</span>
+                                      <p className="text-muted-foreground/90 flex-1">{bishop.birth}</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              )}
+                              {bishop.appointment && (
+                                <div className="relative overflow-hidden rounded-2xl p-[1px]">
+                                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-secondary/40 to-secondary/20" />
+                                  <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-4 border border-white/30">
+                                    <div className="flex items-start gap-3">
+                                      <span className="text-2xl">📅</span>
+                                      <div className="flex-1">
+                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Nombramiento" : "Appointment"}</p>
+                                        <p className="text-muted-foreground/90">{bishop.appointment}</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              )}
+                              {bishop.possession && (
+                                <div className="relative overflow-hidden rounded-2xl p-[1px]">
+                                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/40 to-accent/20" />
+                                  <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-4 border border-white/30">
+                                    <div className="flex items-start gap-3">
+                                      <span className="text-2xl">✨</span>
+                                      <div className="flex-1">
+                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Posesión" : "Possession"}</p>
+                                        <p className="text-muted-foreground/90">{bishop.possession}</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              )}
+                              {bishop.mission && (
+                                <div className="relative overflow-hidden rounded-2xl p-[1px]">
+                                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/40 to-secondary/30" />
+                                  <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-4 border border-white/30">
+                                    <div className="flex items-start gap-3">
+                                      <span className="text-2xl">🎯</span>
+                                      <div className="flex-1">
+                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Misión" : "Mission"}</p>
+                                        <p className="text-muted-foreground/90">{bishop.mission}</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              )}
+                              {bishop.background && (
+                                <div className="relative overflow-hidden rounded-2xl p-[1px]">
+                                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/40 to-primary/20" />
+                                  <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-4 border border-white/30">
+                                    <div className="flex items-start gap-3">
+                                      <span className="text-2xl">📖</span>
+                                      <div className="flex-1">
+                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Antecedentes" : "Background"}</p>
+                                        <p className="text-muted-foreground/90">{bishop.background}</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              )}
+                              {bishop.administrator && (
+                                <div className="relative overflow-hidden rounded-2xl p-[1px]">
+                                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-secondary/40 to-secondary/20" />
+                                  <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-4 border border-white/30">
+                                    <div className="flex items-start gap-3">
+                                      <span className="text-2xl">👨‍💼</span>
+                                      <div className="flex-1">
+                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Administrador" : "Administrator"}</p>
+                                        <p className="text-muted-foreground/90">{bishop.administrator}</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              )}
+                              {bishop.start && (
+                                <div className="relative overflow-hidden rounded-2xl p-[1px]">
+                                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/40 to-accent/20" />
+                                  <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-4 border border-white/30">
+                                    <div className="flex items-start gap-3">
+                                      <span className="text-2xl">🕐</span>
+                                      <div className="flex-1">
+                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Inicio" : "Start"}</p>
+                                        <p className="text-muted-foreground/90">{bishop.start}</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              )}
+                            </div>
+
+                            {/* Right Column - Highlights */}
+                            {bishop.highlights.length > 0 && (
+                              <div>
+                                <h4 className="text-xl md:text-2xl font-bold text-foreground mb-4">
+                                  {language === "es" ? "Hitos Pastorales" : "Pastoral Milestones"}
+                                </h4>
+                                <div className="space-y-3">
+                                  {bishop.highlights.map((highlight: string, idx: number) => (
+                                    <div key={idx} className="relative overflow-hidden rounded-2xl p-[1px]">
+                                      <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/50 to-white/20" />
+                                      <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-3 border border-white/30">
+                                        <div className="flex items-start gap-3">
+                                          <span className="text-primary mt-1 font-bold">•</span>
+                                          <span className="text-muted-foreground/90 flex-1 text-sm md:text-base">{highlight}</span>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  ))}
+                                </div>
+                              </div>
+                            )}
+                          </div>
+                        </div>
                       </div>
                     </div>
                   </div>
                 </div>
-              </div>
-            ))}
-
-            {/* Patron Saint Section */}
-            <div className="relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 mt-12">
-              <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-primary/70 via-primary/50 to-secondary/40" />
-              
-              <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-primary/20 via-background/50 to-secondary/20 p-10 md:p-12 shadow-[0_12px_48px_rgba(0,0,0,0.24)] border border-white/40">
-                <div className="absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/20 via-white/5 to-transparent opacity-80" />
-                <div className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
-                  style={{
-                    backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
-                  }}
-                />
-
-                <div className="relative z-10 text-center">
-                  <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-gradient-to-br from-primary/40 to-secondary/40 flex items-center justify-center backdrop-blur-xl border border-white/50 shadow-xl">
-                    <span className="text-4xl">✝️</span>
-                  </div>
-                  <h3 className="text-3xl md:text-4xl font-bold text-foreground mb-4 tracking-tight">
-                    {content.patronInfo.title}
-                  </h3>
-                  <p className="text-lg text-muted-foreground/90 leading-relaxed max-w-3xl mx-auto">
-                    {content.patronInfo.content}
-                  </p>
-                </div>
-              </div>
+              ))}
             </div>
           </div>
         </div>
