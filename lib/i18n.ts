@@ -8,8 +8,8 @@ export const translations = {
       contact: "Contacto",
     },
     hero: {
-      title: "San Eugenio de la Palma",
-      subtitle: "Diócesis de Ciego de Ávila",
+      title: "Diócesis de Ciego de Ávila",
+      subtitle: "San Eugenio de la Palma",
       description:
         "Bienvenido a la comunidad diocesana. Somos una familia unida en la fe, dedicada al servicio pastoral y espiritual.",
       cta: "Conoce nuestra Diócesis",
@@ -61,8 +61,8 @@ export const translations = {
       contact: "Contact",
     },
     hero: {
-      title: "San Eugenio de la Palma",
-      subtitle: "Diocese of Ciego de Ávila",
+      title: "Diocese of Ciego de Ávila",
+      subtitle: "San Eugenio de la Palma",
       description:
         "Welcome to our diocesan community. We are a family united in faith, dedicated to pastoral and spiritual service.",
       cta: "Learn about our Diocese",

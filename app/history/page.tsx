@@ -9,6 +9,7 @@ import { ChevronDownIcon } from "@radix-ui/react-icons"
 export default function HistoryPage() {
   const { language } = useLanguage()
   const [openBishop, setOpenBishop] = useState<number | null>(null)
+  const [showPatronModal, setShowPatronModal] = useState(false)
 
   const historyContent = {
     es: {
@@ -72,7 +73,19 @@ export default function HistoryPage() {
           start: "14 de mayo de 2022",
           highlights: []
         }
-      ]
+      ],
+      patron: {
+        name: "San Eugenio de la Palma",
+        title: "Santo Patrono de la Diócesis",
+        biography: "San Eugenio de la Palma fue un mártir cristiano cuya vida ejemplar de fe y dedicación al servicio de Dios lo convirtió en el patrono de nuestra diócesis. Su testimonio de amor y entrega continúa inspirando a los fieles de Ciego de Ávila.",
+        feast: "Fiesta Patronal: Se celebra anualmente",
+        virtues: [
+          "Fe inquebrantable en tiempos de persecución",
+          "Dedicación al servicio de los más necesitados",
+          "Ejemplo de humildad y caridad cristiana",
+          "Compromiso con la evangelización"
+        ]
+      }
     },
     en: {
       title: "History of the Diocese",
@@ -135,7 +148,19 @@ export default function HistoryPage() {
           start: "May 14, 2022",
           highlights: []
         }
-      ]
+      ],
+      patron: {
+        name: "Saint Eugene of the Palm",
+        title: "Patron Saint of the Diocese",
+        biography: "Saint Eugene of the Palm was a Christian martyr whose exemplary life of faith and dedication to the service of God made him the patron of our diocese. His testimony of love and dedication continues to inspire the faithful of Ciego de Ávila.",
+        feast: "Patron Feast: Celebrated annually",
+        virtues: [
+          "Unwavering faith in times of persecution",
+          "Dedication to serving those most in need",
+          "Example of humility and Christian charity",
+          "Commitment to evangelization"
+        ]
+      }
     }
   }
 
@@ -385,6 +410,165 @@ export default function HistoryPage() {
                 </div>
               ))}
             </div>
+
+            {/* Patron Saint Card */}
+            <div className="mt-16">
+              <div className="text-center mb-8">
+                <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-2 tracking-tight">
+                  {content.patron.title}
+                </h2>
+              </div>
+
+              <button
+                onClick={() => setShowPatronModal(true)}
+                className="w-full group"
+                style={{ animation: 'fadeInUp 0.6s ease-out 0.6s both' }}
+              >
+                <div className="relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]">
+                  <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
+                  
+                  <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/90 via-background/80 to-background/70 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
+                    {/* Lava lamp animated blobs */}
+                    <div className="absolute top-4 right-4 w-32 h-32 bg-accent/40 blur-[70px] animate-lava rounded-full" style={{ animationDelay: '0s', animationDuration: '8s' }} />
+                    <div className="absolute bottom-4 left-4 w-32 h-32 bg-primary/40 blur-[70px] animate-lava rounded-full" style={{ animationDelay: '2s', animationDuration: '9s' }} />
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-36 h-36 bg-secondary/30 blur-[80px] animate-lava rounded-full" style={{ animationDelay: '4s', animationDuration: '10s' }} />
+                    
+                    <div className="absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
+                    <div className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
+                      style={{
+                        backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
+                      }}
+                    />
+
+                    <div className="relative z-10 p-8 md:p-10">
+                      <div className="flex flex-col md:flex-row items-center gap-6 text-center md:text-left">
+                        {/* Icon */}
+                        <div className="flex-shrink-0">
+                          <div className="w-24 h-24 md:w-28 md:h-28 rounded-full bg-gradient-to-br from-accent/40 to-primary/40 flex items-center justify-center backdrop-blur-xl border-2 border-white/50 shadow-2xl group-hover:scale-110 transition-transform duration-300">
+                            <span className="text-5xl md:text-6xl">✝️</span>
+                          </div>
+                        </div>
+
+                        {/* Content */}
+                        <div className="flex-1">
+                          <h3 className="text-3xl md:text-4xl font-bold text-foreground group-hover:text-accent transition-colors mb-3 tracking-tight">
+                            {content.patron.name}
+                          </h3>
+                          <p className="text-lg md:text-xl text-muted-foreground/90 mb-4 leading-relaxed">
+                            {content.patron.biography.substring(0, 150)}...
+                          </p>
+                          <div className="inline-flex items-center gap-2 text-accent font-semibold text-lg group-hover:gap-4 transition-all duration-300">
+                            <span>{language === "es" ? "Ver biografía completa" : "View full biography"}</span>
+                            <svg className="w-6 h-6 group-hover:translate-x-2 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </button>
+            </div>
+
+            {/* Patron Saint Modal/Overlay */}
+            {showPatronModal && (
+              <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+                {/* Backdrop */}
+                <div 
+                  className="absolute inset-0 bg-black/60 backdrop-blur-md"
+                  onClick={() => setShowPatronModal(false)}
+                />
+                
+                {/* Modal Content */}
+                <div className="relative w-full max-w-4xl max-h-[90vh] overflow-hidden rounded-[32px] p-[2px] animate-in fade-in zoom-in duration-300">
+                  <div className="absolute inset-0 rounded-[32px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
+                  
+                  <div className="relative rounded-[30px] backdrop-blur-3xl bg-gradient-to-br from-background/95 via-background/90 to-background/85 overflow-y-auto max-h-[90vh] shadow-[0_20px_70px_rgba(0,0,0,0.3)] border border-white/40">
+                    {/* Lava lamp animated blobs */}
+                    <div className="absolute top-4 right-4 w-40 h-40 bg-accent/30 blur-[80px] animate-lava rounded-full" style={{ animationDelay: '0s', animationDuration: '8s' }} />
+                    <div className="absolute bottom-4 left-4 w-40 h-40 bg-primary/30 blur-[80px] animate-lava rounded-full" style={{ animationDelay: '2s', animationDuration: '9s' }} />
+                    
+                    <div className="absolute inset-0 rounded-[30px] bg-gradient-to-br from-white/10 via-white/5 to-transparent opacity-80" />
+                    <div className="absolute inset-0 rounded-[30px] opacity-[0.03] mix-blend-overlay pointer-events-none"
+                      style={{
+                        backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
+                      }}
+                    />
+
+                    {/* Close Button */}
+                    <button
+                      onClick={() => setShowPatronModal(false)}
+                      className="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-foreground/10 backdrop-blur-xl border border-white/30 flex items-center justify-center hover:bg-foreground/20 transition-colors"
+                    >
+                      <svg className="w-6 h-6 text-foreground" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                      </svg>
+                    </button>
+
+                    <div className="relative z-10 p-8 md:p-12">
+                      {/* Header */}
+                      <div className="text-center mb-8">
+                        <div className="w-24 h-24 mx-auto mb-6 rounded-full bg-gradient-to-br from-accent/40 to-primary/40 flex items-center justify-center backdrop-blur-xl border-2 border-white/50 shadow-xl">
+                          <span className="text-5xl">✝️</span>
+                        </div>
+                        <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-3 tracking-tight">
+                          {content.patron.name}
+                        </h2>
+                        <p className="text-xl md:text-2xl text-muted-foreground/90 mb-4">
+                          {content.patron.title}
+                        </p>
+                        <div className="inline-block px-6 py-2 rounded-xl bg-accent/10 border border-accent/20">
+                          <p className="text-base md:text-lg text-foreground/90 font-medium">
+                            {content.patron.feast}
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* Biography Section */}
+                      <div className="mb-8">
+                        <div className="relative overflow-hidden rounded-2xl p-[1px]">
+                          <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/40 to-primary/30" />
+                          <div className="relative rounded-[15px] backdrop-blur-xl bg-background/60 p-6 md:p-8 border border-white/30">
+                            <div className="flex items-start gap-4">
+                              <span className="text-4xl">📖</span>
+                              <div className="flex-1">
+                                <h3 className="text-2xl font-bold text-foreground mb-4">
+                                  {language === "es" ? "Biografía" : "Biography"}
+                                </h3>
+                                <p className="text-muted-foreground/90 leading-relaxed text-base md:text-lg">
+                                  {content.patron.biography}
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Virtues Section */}
+                      <div>
+                        <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-6">
+                          {language === "es" ? "Virtudes y Legado" : "Virtues and Legacy"}
+                        </h3>
+                        <div className="grid md:grid-cols-2 gap-4">
+                          {content.patron.virtues.map((virtue: string, idx: number) => (
+                            <div key={idx} className="relative overflow-hidden rounded-2xl p-[1px]">
+                              <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/40 to-accent/20" />
+                              <div className="relative rounded-[15px] backdrop-blur-xl bg-background/60 p-5 border border-white/30">
+                                <div className="flex items-start gap-3">
+                                  <span className="text-accent mt-1 font-bold text-2xl">✨</span>
+                                  <span className="text-muted-foreground/90 flex-1 text-base md:text-lg leading-relaxed">{virtue}</span>
+                                </div>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </main>
