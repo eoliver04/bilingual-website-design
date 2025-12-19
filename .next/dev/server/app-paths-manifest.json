@@ -1,4 +1,7 @@
 {
-  "/history/page": "app/history/page.js",
-  "/page": "app/page.js"
+  "/contact/page": "app/contact/page.js",
+  "/events/page": "app/events/page.js",
+  "/news/page": "app/news/page.js",
+  "/page": "app/page.js",
+  "/parishes/page": "app/parishes/page.js"
 }

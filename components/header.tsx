@@ -4,6 +4,7 @@ import { useLanguage } from "@/contexts/language-context"
 import { translations } from "@/lib/i18n"
 import { LanguageSwitcher } from "@/components/language-switcher"
 import Link from "next/link"
+import Image from "next/image"
 import { Cross2Icon, HamburgerMenuIcon } from "@radix-ui/react-icons"
 import { useState } from "react"
 
@@ -36,13 +37,19 @@ export function Header() {
               {/* Logo/Title with glass effect */}
               <Link href="/" className="flex items-center gap-3 group">
                 <div className="relative">
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary via-primary to-primary/80 flex items-center justify-center shadow-[0_4px_16px_rgba(0,0,0,0.15)] transition-all duration-300 group-hover:scale-110 group-hover:shadow-[0_6px_24px_rgba(0,0,0,0.2)]">
-                    <Cross2Icon className="w-6 h-6 text-primary-foreground" />
+                  <div className="w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center shadow-[0_4px_16px_rgba(0,0,0,0.15)] transition-all duration-300 group-hover:scale-110 group-hover:shadow-[0_6px_24px_rgba(0,0,0,0.2)] overflow-hidden">
+                    <Image 
+                      src="/escudo.png" 
+                      alt="Logo Diócesis" 
+                      width={40} 
+                      height={40}
+                      className="object-contain"
+                    />
                   </div>
                 </div>
                 <div>
-                  <h1 className="text-xl font-bold text-primary tracking-tight transition-colors duration-300 group-hover:text-primary/80">San Eugenio</h1>
-                  <p className="text-xs text-muted-foreground/90">Diócesis Ciego de Ávila</p>
+                  <h1 className="text-xl font-bold text-primary tracking-tight transition-colors duration-300 group-hover:text-primary/80">Diócesis de Ciego de Ávila</h1>
+                  <p className="text-xs text-muted-foreground/90">San Eugenio de la Palma</p>
                 </div>
               </Link>
 
