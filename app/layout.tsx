@@ -68,8 +68,7 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    // Agrega aquí tu código de Google Search Console cuando lo tengas
-    // google: 'tu-codigo-de-verificacion',
+    google: '3mJq7AUiCR8JABSduRPGAZB566K-uKNJemt9FWzX95U',
   },
 }
 
