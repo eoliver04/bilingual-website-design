@@ -110,8 +110,48 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$providers$2e$t
 ;
 ;
 const metadata = {
-    title: "San Eugenio de la Palma - Diócesis de Ciego de Ávila",
-    description: "Sitio oficial de la Diócesis de Ciego de Ávila - Official Diocese of Ciego de Ávila Website",
+    metadataBase: new URL('https://diocesisciego.vercel.app'),
+    title: {
+        default: "San Eugenio de la Palma - Diócesis de Ciego de Ávila",
+        template: "%s | Diócesis de Ciego de Ávila"
+    },
+    description: "Sitio oficial de la Diócesis de Ciego de Ávila, Cuba. Noticias, eventos, historia y parroquias de nuestra diócesis. Official Diocese of Ciego de Ávila Website - News, events, history and parishes.",
+    keywords: [
+        "Diócesis Ciego de Ávila",
+        "Iglesia Católica Cuba",
+        "San Eugenio de la Palma",
+        "Catholic Church Cuba",
+        "Diocese Ciego de Avila",
+        "parroquias Cuba",
+        "noticias católicas",
+        "eventos religiosos"
+    ],
+    authors: [
+        {
+            name: "Diócesis de Ciego de Ávila"
+        }
+    ],
+    creator: "Diócesis de Ciego de Ávila",
+    publisher: "Diócesis de Ciego de Ávila",
+    formatDetection: {
+        email: false,
+        address: false,
+        telephone: false
+    },
+    openGraph: {
+        title: "San Eugenio de la Palma - Diócesis de Ciego de Ávila",
+        description: "Sitio oficial de la Diócesis de Ciego de Ávila, Cuba. Noticias, eventos, historia y parroquias.",
+        url: "https://diocesisciego.vercel.app",
+        siteName: "Diócesis de Ciego de Ávila",
+        locale: "es_ES",
+        alternateLocale: "en_US",
+        type: "website"
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "San Eugenio de la Palma - Diócesis de Ciego de Ávila",
+        description: "Sitio oficial de la Diócesis de Ciego de Ávila, Cuba."
+    },
     generator: "v0.app",
     icons: {
         icon: [
@@ -129,6 +169,19 @@ const metadata = {
             }
         ],
         apple: "/apple-icon.png"
+    },
+    robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+            index: true,
+            follow: true,
+            'max-video-preview': -1,
+            'max-image-preview': 'large',
+            'max-snippet': -1
+        }
+    },
+    verification: {
     }
 };
 function RootLayout({ children }) {
@@ -142,23 +195,23 @@ function RootLayout({ children }) {
                     children,
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$vercel$2b$analytics$40$1$2e$6$2e$1_nex_5756638e8748006f02bbed78e4c02804$2f$node_modules$2f40$vercel$2f$analytics$2f$dist$2f$next$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Analytics"], {}, void 0, false, {
                         fileName: "[project]/app/layout.tsx",
-                        lineNumber: 44,
+                        lineNumber: 86,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/layout.tsx",
-                lineNumber: 42,
+                lineNumber: 84,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/app/layout.tsx",
-            lineNumber: 41,
+            lineNumber: 83,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/app/layout.tsx",
-        lineNumber: 40,
+        lineNumber: 82,
         columnNumber: 5
     }, this);
 }

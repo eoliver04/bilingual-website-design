@@ -6,6 +6,7 @@ export const translations = {
       events: "Eventos",
       parishes: "Parroquias",
       contact: "Contacto",
+      document: "Documentos",
     },
     hero: {
       title: "Diócesis de Ciego de Ávila",
@@ -47,6 +48,12 @@ export const translations = {
       message: "Mensaje",
       send: "Enviar",
     },
+    documents:{
+      title:"Documentos",
+      vida_cristiana: "Vida Cristiana",
+      programa_radio: "Programa de Radio",
+      revista_imago: "Revista Imago",
+    },
     footer: {
       copyright: "© 2025 Diócesis de Ciego de Ávila. Todos los derechos reservados.",
       address: "Dirección: Ciego de Ávila, Cuba",
@@ -59,6 +66,7 @@ export const translations = {
       events: "Events",
       parishes: "Parishes",
       contact: "Contact",
+      document: "Documents",
     },
     hero: {
       title: "Diocese of Ciego de Ávila",
@@ -99,6 +107,12 @@ export const translations = {
       email: "Email",
       message: "Message",
       send: "Send",
+    },
+     documents:{
+      title:"Documents",
+      vida_cristiana: "Christian Life",
+      programa_radio: "Radio Program",
+      revista_imago: "Imago Magazine",
     },
     footer: {
       copyright: "© 2025 Diocese of Ciego de Ávila. All rights reserved.",

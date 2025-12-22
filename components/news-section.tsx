@@ -2,8 +2,7 @@
 
 import { useLanguage } from "@/contexts/language-context"
 import { translations } from "@/lib/i18n"
-import { Button } from "@/components/ui/button"
-import { Card } from "@/components/ui/card"
+
 
 const newsItems = [
   {
