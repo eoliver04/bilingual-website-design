@@ -194,3 +194,16 @@
 .animate-lava {
   animation: lavaLamp 8s ease-in-out infinite;
 }
+
+@keyframes wave {
+  0%, 100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-wave {
+  animation: wave 1s ease-in-out infinite;
+}

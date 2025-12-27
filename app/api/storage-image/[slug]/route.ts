@@ -9,38 +9,75 @@ export async function GET(
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://asetvvqjmkeecezqzydn.supabase.co'
   const serviceKey = process.env.NEXT_PUBLIC_SUPABASE_SERVICE_KEY
   
-  const imageUrl = `${supabaseUrl}/functions/v1/Conten-Redirect/${slug}`
+  const edgeFunctionUrl = `${supabaseUrl}/functions/v1/Conten-Redirect/${slug}`
   
-  console.log('Fetching image from:', imageUrl)
-  console.log('Using auth:', serviceKey ? 'Yes' : 'No')
+  console.log('Fetching from Edge Function:', edgeFunctionUrl)
   
   try {
-    const response = await fetch(imageUrl, {
-      headers: {
-        'Authorization': `Bearer ${serviceKey}`,
-      },
+    // Obtener headers del request original (incluyendo Range para streaming)
+    const rangeHeader = request.headers.get('range')
+    const headers: HeadersInit = {
+      'Authorization': `Bearer ${serviceKey}`,
+    }
+    
+    if (rangeHeader) {
+      headers['Range'] = rangeHeader
+    }
+    
+    // Llamar a la Edge Function
+    const response = await fetch(edgeFunctionUrl, {
+      headers,
+      redirect: 'follow'
     })
     
     console.log('Response status:', response.status)
+    console.log('Final URL:', response.url)
     
-    if (!response.ok) {
+    if (!response.ok && response.status !== 206) { // 206 = Partial Content (streaming)
       const errorText = await response.text()
       console.error('Error response:', errorText)
-      return new NextResponse('Image not found', { status: 404 })
+      return new NextResponse('File not found', { status: 404 })
     }
     
-    // Obtener la imagen y reenviarla
-    const imageBuffer = await response.arrayBuffer()
-    const contentType = response.headers.get('content-type') || 'image/jpeg'
+    // Para archivos de audio, hacer streaming directo sin cargar todo en memoria
+    const contentType = response.headers.get('content-type') || 'application/octet-stream'
     
-    return new NextResponse(imageBuffer, {
-      headers: {
-        'Content-Type': contentType,
-        'Cache-Control': 'public, max-age=31536000, immutable',
-      },
+    // Asegurar Content-Type correcto para archivos de audio
+    let finalContentType = contentType
+    if (slug.endsWith('.mp3')) {
+      finalContentType = 'audio/mpeg'
+    } else if (slug.endsWith('.wav')) {
+      finalContentType = 'audio/wav'
+    } else if (slug.endsWith('.ogg')) {
+      finalContentType = 'audio/ogg'
+    } else if (slug.endsWith('.m4a')) {
+      finalContentType = 'audio/mp4'
+    }
+    
+    console.log('Content-Type:', finalContentType)
+    console.log('Streaming:', rangeHeader ? 'Yes (Range request)' : 'Full file')
+    
+    // Crear headers de respuesta
+    const responseHeaders = new Headers({
+      'Content-Type': finalContentType,
+      'Accept-Ranges': 'bytes',
+      'Cache-Control': 'public, max-age=31536000, immutable',
+    })
+    
+    // Copiar headers importantes del response original
+    const contentLength = response.headers.get('content-length')
+    const contentRange = response.headers.get('content-range')
+    
+    if (contentLength) responseHeaders.set('Content-Length', contentLength)
+    if (contentRange) responseHeaders.set('Content-Range', contentRange)
+    
+    // Devolver el stream directamente (sin cargar en memoria)
+    return new NextResponse(response.body, {
+      status: response.status,
+      headers: responseHeaders,
     })
   } catch (error) {
-    console.error('Error fetching image:', error)
-    return new NextResponse('Error fetching image', { status: 500 })
+    console.error('Error fetching file:', error)
+    return new NextResponse('Error fetching file', { status: 500 })
   }
 }

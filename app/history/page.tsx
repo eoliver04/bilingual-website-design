@@ -1,15 +1,15 @@
-"use client"
+"use client";
 
-import { Header } from "@/components/header"
-import { Footer } from "@/components/footer"
-import { useLanguage } from "@/contexts/language-context"
-import { useState } from "react"
-import { ChevronDownIcon } from "@radix-ui/react-icons"
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
+import { useLanguage } from "@/contexts/language-context";
+import { useState } from "react";
+import { ChevronDownIcon } from "@radix-ui/react-icons";
 
 export default function HistoryPage() {
-  const { language } = useLanguage()
-  const [openBishop, setOpenBishop] = useState<number | null>(null)
-  const [showPatronModal, setShowPatronModal] = useState(false)
+  const { language } = useLanguage();
+  const [openBishop, setOpenBishop] = useState<number | null>(null);
+  const [showPatronModal, setShowPatronModal] = useState(false);
 
   const historyContent = {
     es: {
@@ -28,8 +28,8 @@ export default function HistoryPage() {
             "05/08/1989: Ordenó al futuro 2do obispo (Juan Gabriel Díaz)",
             "30/12/1989: Bendición del templo de Guayacanes",
             "09/02/1992: Consagración episcopal de Mario Mestril",
-            "28/04/1996: Entrega la sede tras elevación a Diócesis"
-          ]
+            "28/04/1996: Entrega la sede tras elevación a Diócesis",
+          ],
         },
         {
           id: 2,
@@ -46,8 +46,8 @@ export default function HistoryPage() {
             "07/09/1999: Primera procesión pública de la Virgen de la Caridad",
             "01/02/2014: Creación de la Casa Diocesana",
             "2017: Erección de 3 parroquias (Violeta, Gaspar y Pina)",
-            "30/09/2017: Entrega de sede"
-          ]
+            "30/09/2017: Entrega de sede",
+          ],
         },
         {
           id: 3,
@@ -61,8 +61,8 @@ export default function HistoryPage() {
           highlights: [
             "06/03/2018: Llegada de la Orden de los Siervos de María a Morón",
             "07/04/2022: Nombrado Obispo de Matanzas",
-            "14/05/2022: Sede vacante"
-          ]
+            "14/05/2022: Sede vacante",
+          ],
         },
         {
           id: 4,
@@ -71,21 +71,22 @@ export default function HistoryPage() {
           period: "2022 - Actualidad",
           administrator: "Rvdo. P. Dariusz Josef Chalupczynski",
           start: "14 de mayo de 2022",
-          highlights: []
-        }
+          highlights: [],
+        },
       ],
       patron: {
         name: "San Eugenio de la Palma",
         title: "Santo Patrono de la Diócesis",
-        biography: "San Eugenio de la Palma fue un mártir cristiano cuya vida ejemplar de fe y dedicación al servicio de Dios lo convirtió en el patrono de nuestra diócesis. Su testimonio de amor y entrega continúa inspirando a los fieles de Ciego de Ávila.",
-        feast: "Fiesta Patronal: Se celebra anualmente",
+        biography:
+          "San Eugenio de la Palma es el patrono de la ciudad y la diócesis de Ciego de Ávila. La parroquia fue fundada en 1688 y puesta bajo su protección en honor a San Eugenio de Toledo, arzobispo del siglo VII, reconocido por su profunda fe, vida de servicio y sabiduría teológica. Durante más de 300 años, el pueblo avileño ha mantenido viva su devoción, considerándolo parte esencial de su historia espiritual y cultural. Su fiesta se celebra el 15 de noviembre.",
+        feast: "15 de noviembre",
         virtues: [
           "Fe inquebrantable en tiempos de persecución",
           "Dedicación al servicio de los más necesitados",
           "Ejemplo de humildad y caridad cristiana",
-          "Compromiso con la evangelización"
-        ]
-      }
+          "Compromiso con la evangelización",
+        ],
+      },
     },
     en: {
       title: "History of the Diocese",
@@ -103,8 +104,8 @@ export default function HistoryPage() {
             "05/08/1989: Ordained the future 2nd bishop (Juan Gabriel Díaz)",
             "30/12/1989: Blessing of the Guayacanes temple",
             "09/02/1992: Episcopal consecration of Mario Mestril",
-            "28/04/1996: Transferred the see after elevation to Diocese"
-          ]
+            "28/04/1996: Transferred the see after elevation to Diocese",
+          ],
         },
         {
           id: 2,
@@ -121,8 +122,8 @@ export default function HistoryPage() {
             "07/09/1999: First public procession of Our Lady of Charity",
             "01/02/2014: Creation of the Diocesan House",
             "2017: Erection of 3 parishes (Violeta, Gaspar and Pina)",
-            "30/09/2017: Transfer of see"
-          ]
+            "30/09/2017: Transfer of see",
+          ],
         },
         {
           id: 3,
@@ -136,8 +137,8 @@ export default function HistoryPage() {
           highlights: [
             "06/03/2018: Arrival of the Order of the Servants of Mary in Morón",
             "07/04/2022: Appointed Bishop of Matanzas",
-            "14/05/2022: See vacant"
-          ]
+            "14/05/2022: See vacant",
+          ],
         },
         {
           id: 4,
@@ -146,25 +147,26 @@ export default function HistoryPage() {
           period: "2022 - Present",
           administrator: "Rev. Fr. Dariusz Josef Chalupczynski",
           start: "May 14, 2022",
-          highlights: []
-        }
+          highlights: [],
+        },
       ],
       patron: {
         name: "Saint Eugene of the Palm",
         title: "Patron Saint of the Diocese",
-        biography: "Saint Eugene of the Palm was a Christian martyr whose exemplary life of faith and dedication to the service of God made him the patron of our diocese. His testimony of love and dedication continues to inspire the faithful of Ciego de Ávila.",
-        feast: "Patron Feast: Celebrated annually",
+        biography:
+          "San Eugenio de la Palma is the patron saint of the city and diocese of Ciego de Ávila. The parish was founded in 1688 and dedicated to Saint Eugene of Toledo, a 7th-century archbishop known for his deep faith, service to the Church, and theological wisdom. For over 300 years, the people of Ciego de Ávila have honored him as a key figure in their spiritual and cultural heritage. His feast day is celebrated on November 15.",
+        feast: "November 15th",
         virtues: [
           "Unwavering faith in times of persecution",
           "Dedication to serving those most in need",
           "Example of humility and Christian charity",
-          "Commitment to evangelization"
-        ]
-      }
-    }
-  }
+          "Commitment to evangelization",
+        ],
+      },
+    },
+  };
 
-  const content = historyContent[language]
+  const content = historyContent[language];
 
   return (
     <>
@@ -172,9 +174,18 @@ export default function HistoryPage() {
       <main className="min-h-screen relative overflow-hidden bg-gradient-to-br from-background via-background to-primary/5">
         {/* iOS-style animated background mesh */}
         <div className="fixed inset-0 -z-10 overflow-hidden opacity-30">
-          <div className="absolute top-[10%] right-[15%] w-[500px] h-[500px] bg-gradient-to-br from-primary/25 to-transparent rounded-full blur-[100px] animate-float" style={{ animationDelay: '1s', animationDuration: '12s' }} />
-          <div className="absolute bottom-[20%] left-[10%] w-[550px] h-[550px] bg-gradient-to-tr from-secondary/20 to-transparent rounded-full blur-[110px] animate-float" style={{ animationDelay: '3s', animationDuration: '10s' }} />
-          <div className="absolute top-[50%] left-[50%] w-[450px] h-[450px] bg-gradient-to-bl from-accent/15 to-transparent rounded-full blur-[95px] animate-float" style={{ animationDelay: '2s', animationDuration: '14s' }} />
+          <div
+            className="absolute top-[10%] right-[15%] w-[500px] h-[500px] bg-gradient-to-br from-primary/25 to-transparent rounded-full blur-[100px] animate-float"
+            style={{ animationDelay: "1s", animationDuration: "12s" }}
+          />
+          <div
+            className="absolute bottom-[20%] left-[10%] w-[550px] h-[550px] bg-gradient-to-tr from-secondary/20 to-transparent rounded-full blur-[110px] animate-float"
+            style={{ animationDelay: "3s", animationDuration: "10s" }}
+          />
+          <div
+            className="absolute top-[50%] left-[50%] w-[450px] h-[450px] bg-gradient-to-bl from-accent/15 to-transparent rounded-full blur-[95px] animate-float"
+            style={{ animationDelay: "2s", animationDuration: "14s" }}
+          />
         </div>
 
         {/* Hero Section */}
@@ -213,40 +224,69 @@ export default function HistoryPage() {
             {/* Mind Map Tree */}
             <div className="space-y-6">
               {content.bishops.map((bishop: any, index: number) => (
-                <div key={bishop.id} className="relative" style={{ animation: `fadeInUp 0.6s ease-out ${index * 0.15}s both` }}>
+                <div
+                  key={bishop.id}
+                  className="relative"
+                  style={{
+                    animation: `fadeInUp 0.6s ease-out ${index * 0.15}s both`,
+                  }}
+                >
                   {/* Connection Line */}
                   {index > 0 && (
                     <div className="absolute -top-6 left-1/2 w-1 h-6 bg-gradient-to-b from-primary/40 to-transparent" />
                   )}
-                  
+
                   <div className="relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.01]">
                     <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
-                    
+
                     <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/80 via-background/70 to-background/60 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
                       {/* Lava lamp animated blobs */}
                       {bishop.id !== 4 && (
                         <>
-                          <div className="absolute top-4 right-4 w-28 h-28 bg-primary/40 blur-[70px] animate-lava rounded-full" style={{ animationDelay: `${index * 0.5}s`, animationDuration: '7s' }} />
-                          <div className="absolute bottom-4 left-4 w-28 h-28 bg-secondary/40 blur-[70px] animate-lava rounded-full" style={{ animationDelay: `${index * 0.5 + 2}s`, animationDuration: '8s' }} />
+                          <div
+                            className="absolute top-4 right-4 w-28 h-28 bg-primary/40 blur-[70px] animate-lava rounded-full"
+                            style={{
+                              animationDelay: `${index * 0.5}s`,
+                              animationDuration: "7s",
+                            }}
+                          />
+                          <div
+                            className="absolute bottom-4 left-4 w-28 h-28 bg-secondary/40 blur-[70px] animate-lava rounded-full"
+                            style={{
+                              animationDelay: `${index * 0.5 + 2}s`,
+                              animationDuration: "8s",
+                            }}
+                          />
                         </>
                       )}
-                      
+
                       <div className="absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
-                      <div className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
+                      <div
+                        className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
                         style={{
                           backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
                         }}
                       />
 
                       <button
-                        onClick={() => setOpenBishop(openBishop === bishop.id ? null : bishop.id)}
+                        onClick={() =>
+                          setOpenBishop(
+                            openBishop === bishop.id ? null : bishop.id
+                          )
+                        }
                         className="w-full text-left p-6 md:p-8 relative z-10 group"
                       >
                         <div className="flex items-start gap-4 md:gap-6">
                           {/* Icon Badge */}
                           <div className="flex-shrink-0">
                             <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-gradient-to-br from-primary/30 to-secondary/30 flex items-center justify-center backdrop-blur-xl border-2 border-white/50 shadow-xl group-hover:scale-110 transition-transform duration-300">
-                              <span className="text-3xl md:text-4xl">{bishop.id === 4 ? '⏳' : bishop.id === 1 ? '⛪' : '👤'}</span>
+                              <span className="text-3xl md:text-4xl">
+                                {bishop.id === 4
+                                  ? "⏳"
+                                  : bishop.id === 1
+                                  ? "⛪"
+                                  : "👤"}
+                              </span>
                             </div>
                           </div>
 
@@ -264,9 +304,9 @@ export default function HistoryPage() {
                                   {bishop.period}
                                 </div>
                               </div>
-                              <ChevronDownIcon 
+                              <ChevronDownIcon
                                 className={`w-6 h-6 md:w-7 md:h-7 text-foreground/60 transition-transform duration-300 flex-shrink-0 mt-2 ${
-                                  openBishop === bishop.id ? 'rotate-180' : ''
+                                  openBishop === bishop.id ? "rotate-180" : ""
                                 }`}
                               />
                             </div>
@@ -275,9 +315,11 @@ export default function HistoryPage() {
                       </button>
 
                       {/* Expandable Content - Mind Map Branches */}
-                      <div 
+                      <div
                         className={`relative z-10 overflow-hidden transition-all duration-500 ${
-                          openBishop === bishop.id ? 'max-h-[2000px] opacity-100' : 'max-h-0 opacity-0'
+                          openBishop === bishop.id
+                            ? "max-h-[2000px] opacity-100"
+                            : "max-h-0 opacity-0"
                         }`}
                       >
                         <div className="px-6 md:px-8 pb-6 md:pb-8">
@@ -290,7 +332,9 @@ export default function HistoryPage() {
                                   <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-4 border border-white/30">
                                     <div className="flex items-start gap-3">
                                       <span className="text-2xl">📍</span>
-                                      <p className="text-muted-foreground/90 flex-1">{bishop.birth}</p>
+                                      <p className="text-muted-foreground/90 flex-1">
+                                        {bishop.birth}
+                                      </p>
                                     </div>
                                   </div>
                                 </div>
@@ -302,8 +346,14 @@ export default function HistoryPage() {
                                     <div className="flex items-start gap-3">
                                       <span className="text-2xl">📅</span>
                                       <div className="flex-1">
-                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Nombramiento" : "Appointment"}</p>
-                                        <p className="text-muted-foreground/90">{bishop.appointment}</p>
+                                        <p className="font-semibold text-foreground mb-1">
+                                          {language === "es"
+                                            ? "Nombramiento"
+                                            : "Appointment"}
+                                        </p>
+                                        <p className="text-muted-foreground/90">
+                                          {bishop.appointment}
+                                        </p>
                                       </div>
                                     </div>
                                   </div>
@@ -316,8 +366,14 @@ export default function HistoryPage() {
                                     <div className="flex items-start gap-3">
                                       <span className="text-2xl">✨</span>
                                       <div className="flex-1">
-                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Posesión" : "Possession"}</p>
-                                        <p className="text-muted-foreground/90">{bishop.possession}</p>
+                                        <p className="font-semibold text-foreground mb-1">
+                                          {language === "es"
+                                            ? "Posesión"
+                                            : "Possession"}
+                                        </p>
+                                        <p className="text-muted-foreground/90">
+                                          {bishop.possession}
+                                        </p>
                                       </div>
                                     </div>
                                   </div>
@@ -330,8 +386,14 @@ export default function HistoryPage() {
                                     <div className="flex items-start gap-3">
                                       <span className="text-2xl">🎯</span>
                                       <div className="flex-1">
-                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Misión" : "Mission"}</p>
-                                        <p className="text-muted-foreground/90">{bishop.mission}</p>
+                                        <p className="font-semibold text-foreground mb-1">
+                                          {language === "es"
+                                            ? "Misión"
+                                            : "Mission"}
+                                        </p>
+                                        <p className="text-muted-foreground/90">
+                                          {bishop.mission}
+                                        </p>
                                       </div>
                                     </div>
                                   </div>
@@ -344,8 +406,14 @@ export default function HistoryPage() {
                                     <div className="flex items-start gap-3">
                                       <span className="text-2xl">📖</span>
                                       <div className="flex-1">
-                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Antecedentes" : "Background"}</p>
-                                        <p className="text-muted-foreground/90">{bishop.background}</p>
+                                        <p className="font-semibold text-foreground mb-1">
+                                          {language === "es"
+                                            ? "Antecedentes"
+                                            : "Background"}
+                                        </p>
+                                        <p className="text-muted-foreground/90">
+                                          {bishop.background}
+                                        </p>
                                       </div>
                                     </div>
                                   </div>
@@ -358,8 +426,14 @@ export default function HistoryPage() {
                                     <div className="flex items-start gap-3">
                                       <span className="text-2xl">👨‍💼</span>
                                       <div className="flex-1">
-                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Administrador" : "Administrator"}</p>
-                                        <p className="text-muted-foreground/90">{bishop.administrator}</p>
+                                        <p className="font-semibold text-foreground mb-1">
+                                          {language === "es"
+                                            ? "Administrador"
+                                            : "Administrator"}
+                                        </p>
+                                        <p className="text-muted-foreground/90">
+                                          {bishop.administrator}
+                                        </p>
                                       </div>
                                     </div>
                                   </div>
@@ -372,8 +446,14 @@ export default function HistoryPage() {
                                     <div className="flex items-start gap-3">
                                       <span className="text-2xl">🕐</span>
                                       <div className="flex-1">
-                                        <p className="font-semibold text-foreground mb-1">{language === "es" ? "Inicio" : "Start"}</p>
-                                        <p className="text-muted-foreground/90">{bishop.start}</p>
+                                        <p className="font-semibold text-foreground mb-1">
+                                          {language === "es"
+                                            ? "Inicio"
+                                            : "Start"}
+                                        </p>
+                                        <p className="text-muted-foreground/90">
+                                          {bishop.start}
+                                        </p>
                                       </div>
                                     </div>
                                   </div>
@@ -385,20 +465,31 @@ export default function HistoryPage() {
                             {bishop.highlights.length > 0 && (
                               <div>
                                 <h4 className="text-xl md:text-2xl font-bold text-foreground mb-4">
-                                  {language === "es" ? "Hitos Pastorales" : "Pastoral Milestones"}
+                                  {language === "es"
+                                    ? "Hitos Pastorales"
+                                    : "Pastoral Milestones"}
                                 </h4>
                                 <div className="space-y-3">
-                                  {bishop.highlights.map((highlight: string, idx: number) => (
-                                    <div key={idx} className="relative overflow-hidden rounded-2xl p-[1px]">
-                                      <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/50 to-white/20" />
-                                      <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-3 border border-white/30">
-                                        <div className="flex items-start gap-3">
-                                          <span className="text-primary mt-1 font-bold">•</span>
-                                          <span className="text-muted-foreground/90 flex-1 text-sm md:text-base">{highlight}</span>
+                                  {bishop.highlights.map(
+                                    (highlight: string, idx: number) => (
+                                      <div
+                                        key={idx}
+                                        className="relative overflow-hidden rounded-2xl p-[1px]"
+                                      >
+                                        <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/50 to-white/20" />
+                                        <div className="relative rounded-[15px] backdrop-blur-xl bg-background/50 p-3 border border-white/30">
+                                          <div className="flex items-start gap-3">
+                                            <span className="text-primary mt-1 font-bold">
+                                              •
+                                            </span>
+                                            <span className="text-muted-foreground/90 flex-1 text-sm md:text-base">
+                                              {highlight}
+                                            </span>
+                                          </div>
                                         </div>
                                       </div>
-                                    </div>
-                                  ))}
+                                    )
+                                  )}
                                 </div>
                               </div>
                             )}
@@ -422,19 +513,29 @@ export default function HistoryPage() {
               <button
                 onClick={() => setShowPatronModal(true)}
                 className="w-full group"
-                style={{ animation: 'fadeInUp 0.6s ease-out 0.6s both' }}
+                style={{ animation: "fadeInUp 0.6s ease-out 0.6s both" }}
               >
                 <div className="relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]">
                   <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
-                  
+
                   <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/90 via-background/80 to-background/70 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
                     {/* Lava lamp animated blobs */}
-                    <div className="absolute top-4 right-4 w-32 h-32 bg-accent/40 blur-[70px] animate-lava rounded-full" style={{ animationDelay: '0s', animationDuration: '8s' }} />
-                    <div className="absolute bottom-4 left-4 w-32 h-32 bg-primary/40 blur-[70px] animate-lava rounded-full" style={{ animationDelay: '2s', animationDuration: '9s' }} />
-                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-36 h-36 bg-secondary/30 blur-[80px] animate-lava rounded-full" style={{ animationDelay: '4s', animationDuration: '10s' }} />
-                    
+                    <div
+                      className="absolute top-4 right-4 w-32 h-32 bg-accent/40 blur-[70px] animate-lava rounded-full"
+                      style={{ animationDelay: "0s", animationDuration: "8s" }}
+                    />
+                    <div
+                      className="absolute bottom-4 left-4 w-32 h-32 bg-primary/40 blur-[70px] animate-lava rounded-full"
+                      style={{ animationDelay: "2s", animationDuration: "9s" }}
+                    />
+                    <div
+                      className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-36 h-36 bg-secondary/30 blur-[80px] animate-lava rounded-full"
+                      style={{ animationDelay: "4s", animationDuration: "10s" }}
+                    />
+
                     <div className="absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
-                    <div className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
+                    <div
+                      className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
                       style={{
                         backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
                       }}
@@ -458,9 +559,23 @@ export default function HistoryPage() {
                             {content.patron.biography.substring(0, 150)}...
                           </p>
                           <div className="inline-flex items-center gap-2 text-accent font-semibold text-lg group-hover:gap-4 transition-all duration-300">
-                            <span>{language === "es" ? "Ver biografía completa" : "View full biography"}</span>
-                            <svg className="w-6 h-6 group-hover:translate-x-2 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            <span>
+                              {language === "es"
+                                ? "Ver biografía completa"
+                                : "View full biography"}
+                            </span>
+                            <svg
+                              className="w-6 h-6 group-hover:translate-x-2 transition-transform duration-300"
+                              fill="none"
+                              stroke="currentColor"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                strokeWidth={2}
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                              />
                             </svg>
                           </div>
                         </div>
@@ -475,22 +590,29 @@ export default function HistoryPage() {
             {showPatronModal && (
               <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
                 {/* Backdrop */}
-                <div 
+                <div
                   className="absolute inset-0 bg-black/60 backdrop-blur-md"
                   onClick={() => setShowPatronModal(false)}
                 />
-                
+
                 {/* Modal Content */}
                 <div className="relative w-full max-w-4xl max-h-[90vh] overflow-hidden rounded-[32px] p-[2px] animate-in fade-in zoom-in duration-300">
                   <div className="absolute inset-0 rounded-[32px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
-                  
+
                   <div className="relative rounded-[30px] backdrop-blur-3xl bg-gradient-to-br from-background/95 via-background/90 to-background/85 overflow-y-auto max-h-[90vh] shadow-[0_20px_70px_rgba(0,0,0,0.3)] border border-white/40">
                     {/* Lava lamp animated blobs */}
-                    <div className="absolute top-4 right-4 w-40 h-40 bg-accent/30 blur-[80px] animate-lava rounded-full" style={{ animationDelay: '0s', animationDuration: '8s' }} />
-                    <div className="absolute bottom-4 left-4 w-40 h-40 bg-primary/30 blur-[80px] animate-lava rounded-full" style={{ animationDelay: '2s', animationDuration: '9s' }} />
-                    
+                    <div
+                      className="absolute top-4 right-4 w-40 h-40 bg-accent/30 blur-[80px] animate-lava rounded-full"
+                      style={{ animationDelay: "0s", animationDuration: "8s" }}
+                    />
+                    <div
+                      className="absolute bottom-4 left-4 w-40 h-40 bg-primary/30 blur-[80px] animate-lava rounded-full"
+                      style={{ animationDelay: "2s", animationDuration: "9s" }}
+                    />
+
                     <div className="absolute inset-0 rounded-[30px] bg-gradient-to-br from-white/10 via-white/5 to-transparent opacity-80" />
-                    <div className="absolute inset-0 rounded-[30px] opacity-[0.03] mix-blend-overlay pointer-events-none"
+                    <div
+                      className="absolute inset-0 rounded-[30px] opacity-[0.03] mix-blend-overlay pointer-events-none"
                       style={{
                         backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
                       }}
@@ -501,8 +623,18 @@ export default function HistoryPage() {
                       onClick={() => setShowPatronModal(false)}
                       className="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-foreground/10 backdrop-blur-xl border border-white/30 flex items-center justify-center hover:bg-foreground/20 transition-colors"
                     >
-                      <svg className="w-6 h-6 text-foreground" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                      <svg
+                        className="w-6 h-6 text-foreground"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2}
+                          d="M6 18L18 6M6 6l12 12"
+                        />
                       </svg>
                     </button>
 
@@ -534,7 +666,9 @@ export default function HistoryPage() {
                               <span className="text-4xl">📖</span>
                               <div className="flex-1">
                                 <h3 className="text-2xl font-bold text-foreground mb-4">
-                                  {language === "es" ? "Biografía" : "Biography"}
+                                  {language === "es"
+                                    ? "Biografía"
+                                    : "Biography"}
                                 </h3>
                                 <p className="text-muted-foreground/90 leading-relaxed text-base md:text-lg">
                                   {content.patron.biography}
@@ -548,20 +682,31 @@ export default function HistoryPage() {
                       {/* Virtues Section */}
                       <div>
                         <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-6">
-                          {language === "es" ? "Virtudes y Legado" : "Virtues and Legacy"}
+                          {language === "es"
+                            ? "Virtudes y Legado"
+                            : "Virtues and Legacy"}
                         </h3>
                         <div className="grid md:grid-cols-2 gap-4">
-                          {content.patron.virtues.map((virtue: string, idx: number) => (
-                            <div key={idx} className="relative overflow-hidden rounded-2xl p-[1px]">
-                              <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/40 to-accent/20" />
-                              <div className="relative rounded-[15px] backdrop-blur-xl bg-background/60 p-5 border border-white/30">
-                                <div className="flex items-start gap-3">
-                                  <span className="text-accent mt-1 font-bold text-2xl">✨</span>
-                                  <span className="text-muted-foreground/90 flex-1 text-base md:text-lg leading-relaxed">{virtue}</span>
+                          {content.patron.virtues.map(
+                            (virtue: string, idx: number) => (
+                              <div
+                                key={idx}
+                                className="relative overflow-hidden rounded-2xl p-[1px]"
+                              >
+                                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/40 to-accent/20" />
+                                <div className="relative rounded-[15px] backdrop-blur-xl bg-background/60 p-5 border border-white/30">
+                                  <div className="flex items-start gap-3">
+                                    <span className="text-accent mt-1 font-bold text-2xl">
+                                      ✨
+                                    </span>
+                                    <span className="text-muted-foreground/90 flex-1 text-base md:text-lg leading-relaxed">
+                                      {virtue}
+                                    </span>
+                                  </div>
                                 </div>
                               </div>
-                            </div>
-                          ))}
+                            )
+                          )}
                         </div>
                       </div>
                     </div>
@@ -574,5 +719,5 @@ export default function HistoryPage() {
       </main>
       <Footer />
     </>
-  )
+  );
 }

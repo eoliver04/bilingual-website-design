@@ -1,4 +1,5 @@
 {
+  "/api/storage-image/[slug]/route": "app/api/storage-image/[slug]/route.js",
   "/documents/page": "app/documents/page.js",
-  "/page": "app/page.js"
+  "/parishes/[id]/page": "app/parishes/[id]/page.js"
 }

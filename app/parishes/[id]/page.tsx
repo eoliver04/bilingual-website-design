@@ -329,63 +329,116 @@ const parishDetails = {
     address: "",
     phone: "(33) 622415 / (33) 622766",
     massSchedules: [
-      { day: "Domingo / Sunday", time: "10:00 AM" },
+      { day: "Lunes y Viernes / Monday and Friday", time: "07:00 AM", description: "📍 Violeta - Dos veces al mes / Twice a month" },
+      { day: "Domingo / Sunday", time: "09:00 AM", description: "📍 Violeta - Cada semana / Every week" },
+      { day: "Jueves / Thursday", time: "07:00 AM", description: "📍 Velasco - Una vez al mes / Once a month" },
+      { day: "Domingo / Sunday", time: "11:00 AM", description: "📍 Velasco - Cada semana / Every week" },
+      { day: "Miércoles / Wednesday", time: "07:00 AM", description: "📍 Cunagua - Una vez al mes / Once a month" },
+      { day: "Domingo / Sunday", time: "04:00 PM", description: "📍 Cunagua - Cada semana / Every week" },
+      { day: "Sábado / Saturday", time: "09:00 AM", description: "📍 El Mamey - Dos veces al mes / Twice a month" },
+      { day: "Sábado / Saturday", time: "08:00 AM", description: "📍 Miraflores Nuevo - Dos veces al mes / Twice a month" },
+      { day: "Sábado / Saturday", time: "08:00 AM", description: "📍 Miraflores Viejo - Dos veces al mes / Twice a month" },
+      { day: "Domingo / Sunday", time: "03:00 PM", description: "📍 San Antonio, Liborio - Celebración de la Palabra / Word Celebration - Una vez al mes / Once a month" },
+      { day: "Domingo / Sunday", time: "03:00 PM", description: "📍 La Loma 1, La Loma 2 - Una vez al mes / Once a month" },
     ],
     otherServices: [
       {
-        service: "Not Found",
-        time: "Not Found",
+        service: "Rezo del Rosario / Rosary Prayer",
+        time: "30 min antes de misas dominicales: Violeta 8:30am, Velasco 10:30am, Cunagua 3:30pm / 30 min before Sunday masses",
+      },
+      {
+        service: "Adoración al Santísimo / Adoration of the Blessed Sacrament",
+        time: "Jueves 8:00am - 11:00am / Thursdays 8:00am - 11:00am",
+      },
+      {
+        service: "Primer Viernes y Sábado del mes / First Friday and Saturday",
+        time: "Violeta y Cunagua - Reflexión al Sagrado Corazón de Jesús e Inmaculado Corazón de María / Reflection on Sacred Heart and Immaculate Heart",
+      },
+      {
+        service: "Sacramento del Bautismo / Baptism Sacrament",
+        time: "Último domingo de cada mes / Last Sunday of each month",
+      },
+      {
+        service: "Misa para los difuntos / Mass for the deceased",
+        time: "Violeta: Viernes 7:00am | Velasco: Jueves 7:00am | Cunagua: Miércoles 7:00am",
+      },
+      {
+        service: "Comedores / Dining Halls",
+        time: "Violeta: Desayuno Lun-Vie 7:00am, Almuerzo Jue 10:00am | Cunagua y El Mamey: Desayuno Lun-Vie / Breakfast Mon-Fri",
       },
     ],
     communities: [
       {
         name: "Miraflores Viejo",
-        description: "Not Found",
+        description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Not Found",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Sábado / Saturday", time: "08:00 AM", description: "Santa Misa - Dos veces al mes / Twice a month" },
+        ],
       },
       {
         name: "Miraflores Nuevo",
-        description: "Not Found",
+        description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Not Found",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Sábado / Saturday", time: "08:00 AM", description: "Santa Misa - Dos veces al mes / Twice a month" },
+        ],
       },
       {
         name: "El Mamey",
-        description: "Not Found",
+        description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Not Found",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Sábado / Saturday", time: "09:00 AM", description: "Santa Misa - Dos veces al mes / Twice a month" },
+        ],
       },
       {
         name: "Velazco",
-        description: "Not Found",
+        description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Not Found",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Jueves / Thursday", time: "07:00 AM", description: "Santa Misa - Una vez al mes / Once a month" },
+          { day: "Domingo / Sunday", time: "11:00 AM", description: "Santa Misa - Todas las semanas / Every week" },
+        ],
       },
       {
         name: "Liborio",
-        description: "Not Found",
+        description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Not Found",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Domingo / Sunday", time: "03:00 PM", description: "Celebración de la Palabra / Word Celebration - Una vez al mes / Once a month" },
+        ],
       },
       {
         name: "San Antonio",
-        description: "Not Found",
+        description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Not Found",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Domingo / Sunday", time: "03:00 PM", description: "Celebración de la Palabra / Word Celebration - Una vez al mes / Once a month" },
+        ],
       },
       {
         name: "Cunagua",
-        description: "Not Found",
+        description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Not Found",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Miércoles / Wednesday", time: "07:00 AM", description: "Santa Misa - Una vez al mes / Once a month" },
+          { day: "Domingo / Sunday", time: "04:00 PM", description: "Santa Misa - Toda semana / Every week" },
+        ],
       },
       {
         name: "La 28",
@@ -409,25 +462,34 @@ const parishDetails = {
         phone: "Not Found",
       },
       {
-        name: "Lac Loma 1",
-        description: "Not Found",
+        name: "La Loma 1",
+        description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Not Found",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Domingo / Sunday", time: "03:00 PM", description: "Santa Misa - Una vez al mes / Once a month" },
+        ],
       },
       {
-        name: "Lac Loma 2",
-        description: "Not Found",
+        name: "La Loma 2",
+        description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Not Found",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Domingo / Sunday", time: "03:00 PM", description: "Santa Misa - Una vez al mes / Once a month" },
+        ],
       },
       {
         name: "La 21",
-        description: "Not Found",
+        description: "Comunidad Parroquial",
         location: "Not Found",
         personInCharge: "Not Found",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Domingo / Sunday", time: "Por confirmar / To be confirmed", description: "Santa Misa" },
+        ],
       },
       {
         name: "La Victoria",
@@ -459,12 +521,19 @@ const parishDetails = {
     address: "Antonio Maceo #64 e/ Paseo Martí y Justo Sánchez",
     phone: "(33) 399105",
     massSchedules: [
-      { day: "Domingo / Sunday", time: "09:00 AM" },
+      { day: "Miércoles / Wednesday", time: "05:00 PM", description: "Misa de difuntos / Mass for the deceased" },
+      { day: "Sábado / Saturday", time: "03:00 PM", description: "Catequesis / Catechism" },
+      { day: "Domingo / Sunday", time: "03:00 PM", description: "Misa dominical / Sunday Mass" },
+      { day: "4to Domingo / 4th Sunday", time: "02:00 PM", description: "Bautizo / Baptism" },
     ],
     otherServices: [
       {
-        service: "Not Found",
-        time: "Not Found",
+        service: "Bautizos / Baptisms",
+        time: "4to domingo del mes 2:00 PM / 4th Sunday 2:00 PM",
+      },
+      {
+        service: "Catequesis / Catechism",
+        time: "Sábados 3:00 PM / Saturdays 3:00 PM",
       },
     ],
     communities: [
@@ -505,13 +574,20 @@ const parishDetails = {
     address: "Cándido González # 46",
     phone: "63866824",
     massSchedules: [
-      { day: "Sábado / Saturday", time: "06:00 PM" },
-      { day: "Domingo / Sunday", time: "08:00 AM" },
+      { day: "Viernes / Friday", time: "04:00 PM", description: "📍 Parroquia / Parish" },
+      { day: "Domingo / Sunday", time: "09:00 AM", description: "📍 Parroquia / Parish" },
+      { day: "Sábado / Saturday", time: "09:00 AM", description: "📍 Comunidad Ceballos" },
+      { day: "4to Domingo / 4th Sunday", time: "03:00 PM", description: "📍 Comunidad Naranjo" },
+      { day: "2do Domingo / 2nd Sunday", time: "03:00 PM", description: "📍 Comunidad Guanito" },
     ],
     otherServices: [
       {
-        service: "Not Found",
-        time: "Not Found",
+        service: "Catequesis niños / Children's Catechism",
+        time: "Domingos después de la misa / Sundays after Mass",
+      },
+      {
+        service: "Catecúmenos / Catechumens",
+        time: "1er y último domingo del mes después de la misa / 1st and last Sunday after Mass",
       },
     ],
     communities: [
@@ -521,6 +597,9 @@ const parishDetails = {
         location: "Not Found",
         personInCharge: "Dorellis Cruz García",
         phone: "Not Found",
+        massSchedules: [
+          { day: "Sábado / Saturday", time: "09:00 AM" },
+        ],
       },
       {
         name: "Guanito",
@@ -528,6 +607,9 @@ const parishDetails = {
         location: "Not Found",
         personInCharge: "Grexi Hernández Alonso",
         phone: "Not Found",
+        massSchedules: [
+          { day: "2do Domingo / 2nd Sunday", time: "03:00 PM" },
+        ],
       },
       {
         name: "Naranjo",
@@ -535,6 +617,9 @@ const parishDetails = {
         location: "Not Found",
         personInCharge: "Liuba Gandarela",
         phone: "Not Found",
+        massSchedules: [
+          { day: "4to Domingo / 4th Sunday", time: "03:00 PM" },
+        ],
       }
     ],
   },
@@ -545,12 +630,14 @@ const parishDetails = {
     address: "Ave. José Martí # 39",
     phone: "33492315 / 5017 2480",
     massSchedules: [
-      { day: "Domingo / Sunday", time: "10:00 AM" },
+      { day: "Miércoles / Wednesday", time: "04:30 PM", description: "📍 Venezuela" },
+      { day: "Domingo / Sunday", time: "09:00 AM", description: "📍 Venezuela" },
+      { day: "1er Domingo / 1st Sunday", time: "03:00 PM", description: "📍 La Ofelia, La Isidora y La Eduviges - Misa o Celebración de la Palabra / Mass or Word Celebration" },
     ],
     otherServices: [
       {
-        service: "Not Found",
-        time: "Not Found",
+        service: "Confesiones / Confessions",
+        time: "Miércoles después de la misa / Wednesdays after Mass",
       },
     ],
     communities: [
@@ -574,6 +661,9 @@ const parishDetails = {
         location: "Not Found",
         personInCharge: "María Rosa Torres Milián",
         phone: "Not Found",
+        massSchedules: [
+          { day: "1er Domingo / 1st Sunday", time: "03:00 PM", description: "Misa o Celebración de la Palabra / Mass or Word Celebration" },
+        ],
       },
       {
         name: "La Ofelia.  Santa Teresita del  Niño Jesús",
@@ -581,6 +671,9 @@ const parishDetails = {
         location: "Not Found",
         personInCharge: "Rafaela (Lunga) Ramírez Méndez y Carlos Luis López Arias",
         phone: "Not Found",
+        massSchedules: [
+          { day: "1er Domingo / 1st Sunday", time: "03:00 PM", description: "Misa o Celebración de la Palabra / Mass or Word Celebration" },
+        ],
       },
       {
         name: "La Isidora.  San Isidro Labrador",
@@ -588,6 +681,9 @@ const parishDetails = {
         location: "Not Found",
         personInCharge: "Freddy Cisneros",
         phone: "Not Found",
+        massSchedules: [
+          { day: "1er Domingo / 1st Sunday", time: "03:00 PM", description: "Misa o Celebración de la Palabra / Mass or Word Celebration" },
+        ],
       }
     ],
   },
@@ -822,6 +918,9 @@ export default function ParishPage() {
                           {language === "es" ? "Día / Day" : "Day / Día"}
                         </th>
                         <th className="text-left py-4 px-4 font-medium text-foreground/80 tracking-wide">{t.parishes.schedule}</th>
+                        <th className="text-left py-4 px-4 font-medium text-foreground/80 tracking-wide">
+                          {language === "es" ? "Lugar" : "Location"}
+                        </th>
                       </tr>
                     </thead>
                     <tbody>
@@ -832,6 +931,7 @@ export default function ParishPage() {
                         >
                           <td className="py-4 px-4 text-muted-foreground">{schedule.day}</td>
                           <td className="py-4 px-4 text-foreground font-medium">{schedule.time}</td>
+                          <td className="py-4 px-4 text-primary font-medium">{'description' in schedule ? schedule.description : ""}</td>
                         </tr>
                       ))}
                     </tbody>

@@ -4,6 +4,7 @@ import { useLanguage } from "@/contexts/language-context"
 import { translations } from "@/lib/i18n"
 import { useState } from "react"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+import { Play, Pause, Download } from "lucide-react"
 
 // Documentos de Vida Cristiana
 const vidaCristianaItems = [
@@ -42,42 +43,6 @@ const vidaCristianaItems = [
   },
 ]
 
-// Programa de Radio
-const programaRadioItems = [
-  {
-    es: {
-      title: "Programa Radial Semanal",
-      excerpt: "Reflexiones espirituales y noticias de la comunidad diocesana.",
-    },
-    en: {
-      title: "Weekly Radio Program",
-      excerpt: "Spiritual reflections and news from the diocesan community.",
-    },
-    date: "Todos los domingos / Every Sunday",
-  },
-  {
-    es: {
-      title: "Entrevistas con Sacerdotes",
-      excerpt: "Conversaciones sobre temas de fe y vida cristiana.",
-    },
-    en: {
-      title: "Interviews with Priests",
-      excerpt: "Conversations about faith and Christian life topics.",
-    },
-    date: "Mensuales / Monthly",
-  },
-  {
-    es: {
-      title: "Archivo de Programas",
-      excerpt: "Accede a programas anteriores y contenido especial.",
-    },
-    en: {
-      title: "Program Archive",
-      excerpt: "Access previous programs and special content.",
-    },
-    date: "2024",
-  },
-]
 
 // Revista Imago
 const revistaImagoItems = [
@@ -120,6 +85,104 @@ export function DocumentsSection() {
   const { language } = useLanguage()
   const t = translations[language]
   const [activeTab, setActiveTab] = useState("vida-cristiana")
+  const [playingAudio, setPlayingAudio] = useState<string | null>(null)
+  const [audioElements, setAudioElements] = useState<{ [key: string]: HTMLAudioElement }>({})
+  const [audioProgress, setAudioProgress] = useState<{ [key: string]: number }>({})
+  const [audioDuration, setAudioDuration] = useState<{ [key: string]: number }>({})
+  const [audioLoading, setAudioLoading] = useState<{ [key: string]: boolean }>({})
+  const [audioBuffered, setAudioBuffered] = useState<{ [key: string]: number }>({})
+
+  // ⬇️ AQUÍ AGREGAS MÁS DOCUMENTOS
+  // El 'slug' debe coincidir con el slug en tu tabla public_content de Supabase
+  const storageImages = [
+    { name: 'Imagen 1', slug: 'image-1' },
+    { name: 'Imagen 2', slug: 'image-2' },
+    { name: 'Imagen 3', slug: 'image-3' },
+    // Para agregar más, simplemente añade:
+    // { name: 'Nombre que quieras mostrar', slug: 'el-slug-de-tu-bd' },
+  ]
+
+  const getImageUrl = (slug: string) => {
+    // Esta función construye la URL de la API que buscará el slug en la BD
+    return `/api/storage-image/${slug}`
+  }
+
+  const getAudioUrl = (slug: string) => {
+    // Usa la misma API que las imágenes (sirve para cualquier tipo de archivo)
+    return `/api/storage-image/${slug}`
+  }
+
+  const toggleAudio = (slug: string) => {
+    if (playingAudio === slug) {
+      // Pausar
+      audioElements[slug]?.pause()
+      setPlayingAudio(null)
+    } else {
+      // Pausar cualquier otro audio que esté reproduciendo
+      if (playingAudio && audioElements[playingAudio]) {
+        audioElements[playingAudio].pause()
+      }
+
+      // Reproducir el nuevo audio
+      if (!audioElements[slug]) {
+        const audio = new Audio(getAudioUrl(slug))
+        
+        // Event listeners para tracking
+        audio.addEventListener('loadstart', () => {
+          setAudioLoading({ ...audioLoading, [slug]: true })
+        })
+        
+        audio.addEventListener('loadedmetadata', () => {
+          setAudioDuration({ ...audioDuration, [slug]: audio.duration })
+        })
+        
+        audio.addEventListener('canplay', () => {
+          setAudioLoading({ ...audioLoading, [slug]: false })
+        })
+        
+        audio.addEventListener('timeupdate', () => {
+          setAudioProgress({ ...audioProgress, [slug]: audio.currentTime })
+        })
+        
+        audio.addEventListener('progress', () => {
+          if (audio.buffered.length > 0) {
+            const bufferedEnd = audio.buffered.end(audio.buffered.length - 1)
+            const duration = audio.duration
+            if (duration > 0) {
+              setAudioBuffered({ ...audioBuffered, [slug]: (bufferedEnd / duration) * 100 })
+            }
+          }
+        })
+        
+        audio.addEventListener('ended', () => {
+          setPlayingAudio(null)
+          setAudioProgress({ ...audioProgress, [slug]: 0 })
+        })
+        
+        setAudioElements({ ...audioElements, [slug]: audio })
+        audio.play()
+      } else {
+        audioElements[slug].play()
+      }
+      setPlayingAudio(slug)
+    }
+  }
+
+  const seekAudio = (slug: string, percentage: number) => {
+    const audio = audioElements[slug]
+    if (audio && audioDuration[slug]) {
+      const newTime = (percentage / 100) * audioDuration[slug]
+      audio.currentTime = newTime
+      setAudioProgress({ ...audioProgress, [slug]: newTime })
+    }
+  }
+
+  const formatTime = (seconds: number) => {
+    if (!seconds || isNaN(seconds)) return '0:00'
+    const mins = Math.floor(seconds / 60)
+    const secs = Math.floor(seconds % 60)
+    return `${mins}:${secs.toString().padStart(2, '0')}`
+  }
 
   const renderDocumentCards = (items: typeof vidaCristianaItems) => {
     return (
@@ -205,7 +268,168 @@ export function DocumentsSection() {
           </TabsContent>
 
           <TabsContent value="programa-radio" className="mt-6">
-            {renderDocumentCards(programaRadioItems)}
+            <div className="space-y-8">
+              {/* ⬇️⬇️⬇️ AQUÍ CONFIGURAS LOS PROGRAMAS DE RADIO ⬇️⬇️⬇️ */}
+              {/* Cambia el "audioSlug" por el slug que tienes en tu base de datos Supabase */}
+              {[
+                {
+                  audioSlug: "p1.mp3", // 👈 PON AQUÍ TU SLUG DE LA BD
+                  es: {
+                    title: "En clave de fe - Domingo 15 de Diciembre 2025",
+                    description: "Reflexiones espirituales y noticias de la comunidad diocesana.",
+                  },
+                  en: {
+                    title: "En clave de fe - December 15, 2025",
+                    description: "Spiritual reflections and news from the diocesan community.",
+                  },
+                },
+                {
+                  audioSlug: "entrevista-padre-juan", // 👈 PON AQUÍ TU SLUG DE LA BD
+                  es: {
+                    title: "Entrevista con Padre Juan - Adviento",
+                    description: "Conversación sobre el tiempo de Adviento y preparación para Navidad.",
+                  },
+                  en: {
+                    title: "Interview with Father Juan - Advent",
+                    description: "Conversation about Advent season and Christmas preparation.",
+                  },
+                },
+              ].map((program, index) => {
+                const isPlaying = playingAudio === program.audioSlug
+                return (
+                  <div key={index} className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.01]">
+                    <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
+                    
+                    <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
+                      <div className="absolute inset-0 bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
+                      
+                      <div className="absolute inset-0 opacity-[0.03] mix-blend-overlay pointer-events-none"
+                        style={{
+                          backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=\'0 0 256 256\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noiseFilter\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.9\' numOctaves=\'4\' /%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noiseFilter)\' /%3E%3C/svg%3E")',
+                        }}
+                      />
+
+                      <div className="relative z-10 p-8">
+                        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                          <div className="flex-1">
+                            <h3 className="text-2xl font-bold text-foreground mb-2 tracking-tight">
+                              {program[language].title}
+                            </h3>
+                            <p className="text-muted-foreground leading-relaxed">
+                              {program[language].description}
+                            </p>
+                          </div>
+                          
+                          <div className="flex items-center gap-4">
+                            {/* Botón Play/Pause */}
+                            <button
+                              onClick={() => toggleAudio(program.audioSlug)}
+                              className="group/btn relative overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-110"
+                            >
+                              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary/80 via-primary/60 to-primary/40" />
+                              <div className="relative rounded-full backdrop-blur-2xl bg-primary/90 p-5 shadow-[0_8px_32px_rgba(0,0,0,0.2)]">
+                                {isPlaying ? (
+                                  <Pause className="h-8 w-8 text-primary-foreground" fill="currentColor" />
+                                ) : (
+                                  <Play className="h-8 w-8 text-primary-foreground" fill="currentColor" />
+                                )}
+                              </div>
+                            </button>
+
+                            {/* Botón Descargar */}
+                            <a
+                              href={getAudioUrl(program.audioSlug)}
+                              download={`${program[language].title}.mp3`}
+                              className="group/btn relative overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-110"
+                            >
+                              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/60 via-white/40 to-white/30" />
+                              <div className="relative rounded-full backdrop-blur-2xl bg-white/30 p-4 shadow-[0_8px_32px_rgba(0,0,0,0.1)] border border-white/50">
+                                <Download className="h-6 w-6 text-foreground" />
+                              </div>
+                            </a>
+                          </div>
+                        </div>
+
+                        {/* Barra de progreso y controles */}
+                        <div className="mt-6 space-y-3">
+                          {/* Loading indicator */}
+                          {audioLoading[program.audioSlug] && (
+                            <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
+                              <div className="w-4 h-4 border-2 border-primary border-t-transparent rounded-full animate-spin" />
+                              <span>{language === 'es' ? 'Cargando...' : 'Loading...'}</span>
+                            </div>
+                          )}
+
+                          {/* Barra de progreso */}
+                          {audioDuration[program.audioSlug] && (
+                            <div className="space-y-2">
+                              <div 
+                                className="relative h-2 bg-white/20 rounded-full overflow-hidden cursor-pointer group/progress"
+                                onClick={(e) => {
+                                  const rect = e.currentTarget.getBoundingClientRect()
+                                  const x = e.clientX - rect.left
+                                  const percentage = (x / rect.width) * 100
+                                  seekAudio(program.audioSlug, percentage)
+                                }}
+                              >
+                                {/* Barra de buffering (cuánto se ha cargado) */}
+                                <div 
+                                  className="absolute inset-y-0 left-0 bg-white/30 transition-all duration-300"
+                                  style={{ width: `${audioBuffered[program.audioSlug] || 0}%` }}
+                                />
+                                
+                                {/* Barra de progreso (cuánto se ha reproducido) */}
+                                <div 
+                                  className="absolute inset-y-0 left-0 bg-primary transition-all duration-100"
+                                  style={{ 
+                                    width: `${audioDuration[program.audioSlug] 
+                                      ? ((audioProgress[program.audioSlug] || 0) / audioDuration[program.audioSlug]) * 100 
+                                      : 0}%` 
+                                  }}
+                                />
+                                
+                                {/* Thumb que aparece al hover */}
+                                <div 
+                                  className="absolute top-1/2 -translate-y-1/2 w-4 h-4 bg-primary rounded-full shadow-lg opacity-0 group-hover/progress:opacity-100 transition-opacity"
+                                  style={{ 
+                                    left: `${audioDuration[program.audioSlug] 
+                                      ? ((audioProgress[program.audioSlug] || 0) / audioDuration[program.audioSlug]) * 100 
+                                      : 0}%`,
+                                    transform: 'translate(-50%, -50%)'
+                                  }}
+                                />
+                              </div>
+
+                              {/* Tiempos */}
+                              <div className="flex justify-between text-xs text-muted-foreground">
+                                <span>{formatTime(audioProgress[program.audioSlug] || 0)}</span>
+                                <span>{formatTime(audioDuration[program.audioSlug] || 0)}</span>
+                              </div>
+                            </div>
+                          )}
+                        </div>
+
+                        {/* Visualización de ondas cuando está reproduciendo */}
+                        {isPlaying && !audioLoading[program.audioSlug] && (
+                          <div className="mt-6 flex items-center justify-center gap-1 h-12">
+                            {[...Array(20)].map((_, i) => (
+                              <div
+                                key={i}
+                                className="w-1 bg-primary/60 rounded-full animate-wave"
+                                style={{
+                                  animationDelay: `${i * 0.1}s`,
+                                  height: '100%',
+                                }}
+                              />
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                )
+              })}
+            </div>
           </TabsContent>
 
           <TabsContent value="revista-imago" className="mt-6">
