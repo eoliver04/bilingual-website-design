@@ -122,18 +122,39 @@ const parishDetails = {
     address: "Calle Martí 16 e/ Gonzalo Marín y Pedro Medina",
     phone: "33503634",
     massSchedules: [
-      { day: "Miércoles / Wednesday", time: "06:00 PM" },
-      { day: "Jueves / Thursday", time: "06:00 PM" },
-      { day: "Domingo / Sunday", time: "08:00 AM" },
+      { day: "Lunes / Monday", time: "08:30 AM", description: "📍 Templo - Laudes" },
+      { day: "Lunes / Monday", time: "09:00 AM", description: "📍 Templo - Celebración de la Palabra / Word Celebration" },
+      { day: "Martes / Tuesday", time: "08:30 AM", description: "📍 Templo - Laudes" },
+      { day: "Martes / Tuesday", time: "09:00 AM", description: "📍 Templo - Misa / Mass" },
+      { day: "Martes / Tuesday", time: "Tarde / Afternoon", description: "📍 Pequeñas comunidades de barrio / Small neighborhood communities" },
+      { day: "Miércoles / Wednesday", time: "08:30 AM", description: "📍 Templo - Laudes" },
+      { day: "Miércoles / Wednesday", time: "09:00 AM", description: "📍 Templo - Misa / Mass" },
+      { day: "Jueves / Thursday", time: "09:00 AM", description: "📍 Capilla Madre del Verbo - Misa / Mass" },
+      { day: "Jueves / Thursday", time: "04:00 PM", description: "📍 Templo - Hora Santa con Confesiones / Holy Hour with Confessions" },
+      { day: "Jueves / Thursday", time: "05:00 PM", description: "📍 Templo - Misa / Mass" },
+      { day: "Viernes / Friday", time: "08:30 AM", description: "📍 Templo - Laudes" },
+      { day: "Viernes / Friday", time: "09:00 AM", description: "📍 Templo - Misa / Mass" },
+      { day: "Sábado / Saturday", time: "03:00 PM", description: "📍 Casa Parroquial - Catequesis" },
+      { day: "Domingo / Sunday", time: "08:30 AM", description: "📍 Templo - Rosario" },
+      { day: "Domingo / Sunday", time: "09:00 AM", description: "📍 Templo - Misa / Mass" },
+      { day: "Domingo / Sunday", time: "11:00 AM", description: "📍 Capilla Madre del Verbo - Misa / Mass" },
     ],
     otherServices: [
       {
-        service: "Grupo de Oración / Prayer Group",
-        time: "Martes 7:00 PM / Tuesdays 7:00 PM",
+        service: "Sacramento del Bautismo / Baptism Sacrament",
+        time: "Dos sábados al mes / Two Saturdays per month",
       },
       {
-        service: "Catequesis / Catechism",
-        time: "Sábados 4:00 PM / Saturdays 4:00 PM",
+        service: "Formación Pastoral Juvenil / Youth Pastoral Formation",
+        time: "Segundos y cuarto domingo de cada mes / Second and fourth Sunday of each month",
+      },
+      {
+        service: "Formación Pastoral de Familia / Family Pastoral Formation",
+        time: "Tercer domingo de cada mes / Third Sunday of each month",
+      },
+      {
+        service: "Oficina Parroquial / Parish Office",
+        time: "Martes a Viernes 9:00am - 12:00pm / Tuesday to Friday 9:00am - 12:00pm",
       },
     ],
     communities: [
@@ -694,12 +715,56 @@ const parishDetails = {
     address: "Agramonte # 25 e/ Las Palmas y Jesús Espinosa",
     phone: "53422125",
     massSchedules: [
-      { day: "Domingo / Sunday", time: "09:00 AM" },
+      { day: "Lunes a Jueves / Monday to Thursday", time: "04:00 PM", description: "📍 Chambas" },
+      { day: "Viernes / Friday", time: "03:00 PM", description: "📍 Piedra" },
+      { day: "Sábado / Saturday", time: "09:00 AM", description: "📍 Nelly" },
+      { day: "Sábado / Saturday", time: "03:00 PM", description: "📍 Tamarindo y Florencia" },
+      { day: "Domingo / Sunday", time: "09:00 AM", description: "📍 Chambas y Falla" },
+      { day: "Domingo / Sunday", time: "02:00 PM", description: "📍 Punta Alegre" },
+      { day: "Domingo / Sunday", time: "03:00 PM", description: "📍 El Asiento y Los Perros" },
+      { day: "Domingo / Sunday", time: "03:30 PM", description: "📍 Punta San Juan" },
+      { day: "Otras Comunidades / Other Communities", time: "Visitas programadas / Scheduled visits", description: "📍 El Calvario, Biscucia, Mabuya" },
     ],
     otherServices: [
       {
-        service: "Not Found",
-        time: "Not Found",
+        service: "Sacramento de Reconciliación / Sacrament of Reconciliation",
+        time: "Antes o después de la Eucaristía / Before or after Mass",
+      },
+      {
+        service: "Rezo del Rosario / Rosary Prayer",
+        time: "Chambas: Domingos 8:30am | En comunidades cuando no hay Agentes de Pastoral o sacerdote / In communities when no Pastoral Agents or priest",
+      },
+      {
+        service: "Catequesis de Niños / Children's Catechesis",
+        time: "El Calvario: Mié 3pm | Biscucia: Jue 3pm | Mabuya: Jue 3pm | Piedra: Jue 4pm | Chambas: Sáb 3pm | Florencia y Tamarindo: Sáb 2:30pm | El Asiento: Dom 3pm",
+      },
+      {
+        service: "Catequesis de Adultos y Acompañamiento Prematrimonial / Adult Catechesis and Pre-Marriage Accompaniment",
+        time: "Chambas: Domingos 11:00am | En comunidades: material y reuniones programadas / In communities: materials and scheduled meetings",
+      },
+      {
+        service: "Sacramento del Bautismo / Baptism Sacrament",
+        time: "Chambas: 1 vez al mes, Domingos 9:00am (2 reuniones previas con padre y madre) / Once a month, Sundays 9:00am (2 prior meetings with parents) | Comunidades: Durante la Eucaristía / In communities: During Mass",
+      },
+      {
+        service: "Misas de Difuntos / Masses for the Deceased",
+        time: "Se requiere presencia de quien hace la intención. No se admiten segundos estipendios / Requires presence of person requesting. No second stipends accepted",
+      },
+      {
+        service: "Responsos en el Cementerio / Cemetery Prayers",
+        time: "Chambas: En coordinación con las familias / In coordination with families",
+      },
+      {
+        service: "Oficina Parroquial / Parish Office",
+        time: "Lunes a Viernes 8:30am - 12:00pm / Monday to Friday 8:30am - 12:00pm",
+      },
+      {
+        service: "Atención de Medicamentos / Medicine Distribution",
+        time: "Chambas: Lun-Vie 8:30am-9:30am | En comunidades en coordinación con Chambas (prioridad: casos urgentes, personas acompañadas por agentes de pastoral de la salud) / In communities coordinated with Chambas (priority: urgent cases, people accompanied by health pastoral agents)",
+      },
+      {
+        service: "Comedor Social / Social Dining Hall",
+        time: "Sábados 11:30am (se lleva a ancianos o encamados) / Saturdays 11:30am (delivered to elderly or bedridden)",
       },
     ],
     communities: [
@@ -829,15 +894,15 @@ export default function ParishPage() {
           </div>
         </div>
 
-        <div className="container mx-auto px-4 py-12 relative">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+        <div className="container mx-auto px-4 py-8 relative">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             {/* Contact Info - iOS Material Style */}
-            <div className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]">
+            <div className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02] h-full">
               {/* iOS-style border gradient */}
               <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
               
               {/* Main glass card */}
-              <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 p-8 shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
+              <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 p-6 h-full shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
                 {/* Subtle inner glow */}
                 <div className="absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
                 
@@ -849,45 +914,45 @@ export default function ParishPage() {
                 />
 
                 <div className="relative z-10">
-                  <h2 className="text-2xl font-semibold text-foreground mb-6 tracking-tight">
+                  <h2 className="text-xl font-semibold text-foreground mb-4 tracking-tight">
                     {t.parishes.parishContact}
                   </h2>
-                  <div className="space-y-5">
+                  <div className="space-y-4">
                     <div className="group/item">
-                      <p className="font-medium text-foreground/90 mb-1.5 text-sm tracking-wide uppercase">
+                      <p className="font-medium text-foreground/90 mb-1 text-xs tracking-wide uppercase">
                         {t.parishes.address}
                       </p>
-                      <p className="text-muted-foreground leading-relaxed">{parish.address}</p>
+                      <p className="text-muted-foreground text-sm leading-relaxed">{parish.address}</p>
                     </div>
                     <div className="group/item">
-                      <p className="font-medium text-foreground/90 mb-1.5 text-sm tracking-wide uppercase">
+                      <p className="font-medium text-foreground/90 mb-1 text-xs tracking-wide uppercase">
                         {t.parishes.phone}
                       </p>
-                      <p className="text-muted-foreground">{parish.phone}</p>
+                      <p className="text-muted-foreground text-sm">{parish.phone}</p>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Image Placeholder - iOS Material Style */}
+            {/* Parish Image */}
             <div className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]">
               <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
               
-              <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-primary/25 via-background/50 to-secondary/25 h-64 md:h-auto flex items-center justify-center shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
+              <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
                 <div className="absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
                 
-                <div className="absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none"
-                  style={{
-                    backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
-                  }}
-                />
-                
-                <div className="text-center relative z-10">
-                  <div className="w-24 h-24 rounded-full backdrop-blur-xl bg-background/30 flex items-center justify-center mx-auto mb-4 border border-white/30 shadow-lg group-hover:scale-105 transition-transform duration-300">
-                    <span className="text-4xl">⛪</span>
+                <div className="relative z-10 aspect-[4/3]">
+                  <img
+                    src="/placeholder.jpg"
+                    alt={parish.name}
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                    <p className="text-white font-semibold text-sm">
+                      {language === "es" ? "Iglesia" : "Church"}
+                    </p>
                   </div>
-                  <p className="text-muted-foreground font-medium">Iglesia / Church</p>
                 </div>
               </div>
             </div>

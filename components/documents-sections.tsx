@@ -2,9 +2,10 @@
 
 import { useLanguage } from "@/contexts/language-context"
 import { translations } from "@/lib/i18n"
-import { useState } from "react"
+import { useState, useRef } from "react"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import { Play, Pause, Download } from "lucide-react"
+import { Play, Pause, Download, Clock, FileText } from "lucide-react"
+import { Card } from "@/components/ui/card"
 
 // Documentos de Vida Cristiana
 const vidaCristianaItems = [
@@ -264,7 +265,25 @@ export function DocumentsSection() {
           </TabsList>
 
           <TabsContent value="vida-cristiana" className="mt-6">
-            {renderDocumentCards(vidaCristianaItems)}
+            <div className="flex items-center justify-center py-8">
+              <div className="text-center space-y-3 max-w-md">
+                <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary/10 border border-primary/20 mb-2">
+                  <FileText className="w-7 h-7 text-primary/70" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground">
+                  {language === 'es' ? 'Vida Cristiana' : 'Christian Life'}
+                </h3>
+                <div className="flex items-center justify-center gap-2 text-muted-foreground text-sm">
+                  <Clock className="w-3.5 h-3.5" />
+                  <p>{language === 'es' ? 'Próximamente' : 'Coming Soon'}</p>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  {language === 'es'
+                    ? 'Materiales de formación espiritual y catequesis.'
+                    : 'Spiritual formation and catechesis materials.'}
+                </p>
+              </div>
+            </div>
           </TabsContent>
 
           <TabsContent value="programa-radio" className="mt-6">
@@ -433,7 +452,25 @@ export function DocumentsSection() {
           </TabsContent>
 
           <TabsContent value="revista-imago" className="mt-6">
-            {renderDocumentCards(revistaImagoItems)}
+            <div className="flex items-center justify-center py-8">
+              <div className="text-center space-y-3 max-w-md">
+                <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary/10 border border-primary/20 mb-2">
+                  <FileText className="w-7 h-7 text-primary/70" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground">
+                  {language === 'es' ? 'Revista Imago' : 'Imago Magazine'}
+                </h3>
+                <div className="flex items-center justify-center gap-2 text-muted-foreground text-sm">
+                  <Clock className="w-3.5 h-3.5" />
+                  <p>{language === 'es' ? 'Próximamente' : 'Coming Soon'}</p>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  {language === 'es'
+                    ? 'Ediciones digitales con artículos, reflexiones y testimonios.'
+                    : 'Digital editions with articles, reflections and testimonies.'}
+                </p>
+              </div>
+            </div>
           </TabsContent>
         </Tabs>
       </div>

@@ -1144,26 +1144,102 @@ const parishDetails = {
         phone: "33503634",
         massSchedules: [
             {
+                day: "Lunes / Monday",
+                time: "08:30 AM",
+                description: "📍 Templo - Laudes"
+            },
+            {
+                day: "Lunes / Monday",
+                time: "09:00 AM",
+                description: "📍 Templo - Celebración de la Palabra / Word Celebration"
+            },
+            {
+                day: "Martes / Tuesday",
+                time: "08:30 AM",
+                description: "📍 Templo - Laudes"
+            },
+            {
+                day: "Martes / Tuesday",
+                time: "09:00 AM",
+                description: "📍 Templo - Misa / Mass"
+            },
+            {
+                day: "Martes / Tuesday",
+                time: "Tarde / Afternoon",
+                description: "📍 Pequeñas comunidades de barrio / Small neighborhood communities"
+            },
+            {
                 day: "Miércoles / Wednesday",
-                time: "06:00 PM"
+                time: "08:30 AM",
+                description: "📍 Templo - Laudes"
+            },
+            {
+                day: "Miércoles / Wednesday",
+                time: "09:00 AM",
+                description: "📍 Templo - Misa / Mass"
             },
             {
                 day: "Jueves / Thursday",
-                time: "06:00 PM"
+                time: "09:00 AM",
+                description: "📍 Capilla Madre del Verbo - Misa / Mass"
+            },
+            {
+                day: "Jueves / Thursday",
+                time: "04:00 PM",
+                description: "📍 Templo - Hora Santa con Confesiones / Holy Hour with Confessions"
+            },
+            {
+                day: "Jueves / Thursday",
+                time: "05:00 PM",
+                description: "📍 Templo - Misa / Mass"
+            },
+            {
+                day: "Viernes / Friday",
+                time: "08:30 AM",
+                description: "📍 Templo - Laudes"
+            },
+            {
+                day: "Viernes / Friday",
+                time: "09:00 AM",
+                description: "📍 Templo - Misa / Mass"
+            },
+            {
+                day: "Sábado / Saturday",
+                time: "03:00 PM",
+                description: "📍 Casa Parroquial - Catequesis"
             },
             {
                 day: "Domingo / Sunday",
-                time: "08:00 AM"
+                time: "08:30 AM",
+                description: "📍 Templo - Rosario"
+            },
+            {
+                day: "Domingo / Sunday",
+                time: "09:00 AM",
+                description: "📍 Templo - Misa / Mass"
+            },
+            {
+                day: "Domingo / Sunday",
+                time: "11:00 AM",
+                description: "📍 Capilla Madre del Verbo - Misa / Mass"
             }
         ],
         otherServices: [
             {
-                service: "Grupo de Oración / Prayer Group",
-                time: "Martes 7:00 PM / Tuesdays 7:00 PM"
+                service: "Sacramento del Bautismo / Baptism Sacrament",
+                time: "Dos sábados al mes / Two Saturdays per month"
             },
             {
-                service: "Catequesis / Catechism",
-                time: "Sábados 4:00 PM / Saturdays 4:00 PM"
+                service: "Formación Pastoral Juvenil / Youth Pastoral Formation",
+                time: "Segundos y cuarto domingo de cada mes / Second and fourth Sunday of each month"
+            },
+            {
+                service: "Formación Pastoral de Familia / Family Pastoral Formation",
+                time: "Tercer domingo de cada mes / Third Sunday of each month"
+            },
+            {
+                service: "Oficina Parroquial / Parish Office",
+                time: "Martes a Viernes 9:00am - 12:00pm / Tuesday to Friday 9:00am - 12:00pm"
             }
         ],
         communities: [
@@ -1932,14 +2008,91 @@ const parishDetails = {
         phone: "53422125",
         massSchedules: [
             {
+                day: "Lunes a Jueves / Monday to Thursday",
+                time: "04:00 PM",
+                description: "📍 Chambas"
+            },
+            {
+                day: "Viernes / Friday",
+                time: "03:00 PM",
+                description: "📍 Piedra"
+            },
+            {
+                day: "Sábado / Saturday",
+                time: "09:00 AM",
+                description: "📍 Nelly"
+            },
+            {
+                day: "Sábado / Saturday",
+                time: "03:00 PM",
+                description: "📍 Tamarindo y Florencia"
+            },
+            {
                 day: "Domingo / Sunday",
-                time: "09:00 AM"
+                time: "09:00 AM",
+                description: "📍 Chambas y Falla"
+            },
+            {
+                day: "Domingo / Sunday",
+                time: "02:00 PM",
+                description: "📍 Punta Alegre"
+            },
+            {
+                day: "Domingo / Sunday",
+                time: "03:00 PM",
+                description: "📍 El Asiento y Los Perros"
+            },
+            {
+                day: "Domingo / Sunday",
+                time: "03:30 PM",
+                description: "📍 Punta San Juan"
+            },
+            {
+                day: "Otras Comunidades / Other Communities",
+                time: "Visitas programadas / Scheduled visits",
+                description: "📍 El Calvario, Biscucia, Mabuya"
             }
         ],
         otherServices: [
             {
-                service: "Not Found",
-                time: "Not Found"
+                service: "Sacramento de Reconciliación / Sacrament of Reconciliation",
+                time: "Antes o después de la Eucaristía / Before or after Mass"
+            },
+            {
+                service: "Rezo del Rosario / Rosary Prayer",
+                time: "Chambas: Domingos 8:30am | En comunidades cuando no hay Agentes de Pastoral o sacerdote / In communities when no Pastoral Agents or priest"
+            },
+            {
+                service: "Catequesis de Niños / Children's Catechesis",
+                time: "El Calvario: Mié 3pm | Biscucia: Jue 3pm | Mabuya: Jue 3pm | Piedra: Jue 4pm | Chambas: Sáb 3pm | Florencia y Tamarindo: Sáb 2:30pm | El Asiento: Dom 3pm"
+            },
+            {
+                service: "Catequesis de Adultos y Acompañamiento Prematrimonial / Adult Catechesis and Pre-Marriage Accompaniment",
+                time: "Chambas: Domingos 11:00am | En comunidades: material y reuniones programadas / In communities: materials and scheduled meetings"
+            },
+            {
+                service: "Sacramento del Bautismo / Baptism Sacrament",
+                time: "Chambas: 1 vez al mes, Domingos 9:00am (2 reuniones previas con padre y madre) / Once a month, Sundays 9:00am (2 prior meetings with parents) | Comunidades: Durante la Eucaristía / In communities: During Mass"
+            },
+            {
+                service: "Misas de Difuntos / Masses for the Deceased",
+                time: "Se requiere presencia de quien hace la intención. No se admiten segundos estipendios / Requires presence of person requesting. No second stipends accepted"
+            },
+            {
+                service: "Responsos en el Cementerio / Cemetery Prayers",
+                time: "Chambas: En coordinación con las familias / In coordination with families"
+            },
+            {
+                service: "Oficina Parroquial / Parish Office",
+                time: "Lunes a Viernes 8:30am - 12:00pm / Monday to Friday 8:30am - 12:00pm"
+            },
+            {
+                service: "Atención de Medicamentos / Medicine Distribution",
+                time: "Chambas: Lun-Vie 8:30am-9:30am | En comunidades en coordinación con Chambas (prioridad: casos urgentes, personas acompañadas por agentes de pastoral de la salud) / In communities coordinated with Chambas (priority: urgent cases, people accompanied by health pastoral agents)"
+            },
+            {
+                service: "Comedor Social / Social Dining Hall",
+                time: "Sábados 11:30am (se lleva a ancianos o encamados) / Saturdays 11:30am (delivered to elderly or bedridden)"
             }
         ],
         communities: [
@@ -2031,7 +2184,7 @@ function ParishPage() {
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$header$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Header"], {}, void 0, false, {
                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                    lineNumber: 797,
+                    lineNumber: 862,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -2041,17 +2194,17 @@ function ParishPage() {
                         children: "Parroquia no encontrada / Parish not found"
                     }, void 0, false, {
                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                        lineNumber: 799,
+                        lineNumber: 864,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                    lineNumber: 798,
+                    lineNumber: 863,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$footer$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Footer"], {}, void 0, false, {
                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                    lineNumber: 803,
+                    lineNumber: 868,
                     columnNumber: 9
                 }, this)
             ]
@@ -2061,7 +2214,7 @@ function ParishPage() {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$header$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Header"], {}, void 0, false, {
                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                lineNumber: 810,
+                lineNumber: 875,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -2074,7 +2227,7 @@ function ParishPage() {
                                 className: "absolute top-[-10%] left-[-5%] w-[500px] h-[500px] bg-gradient-to-br from-primary/30 via-primary/20 to-transparent rounded-full blur-[80px] animate-float"
                             }, void 0, false, {
                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                lineNumber: 814,
+                                lineNumber: 879,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2085,7 +2238,7 @@ function ParishPage() {
                                 }
                             }, void 0, false, {
                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                lineNumber: 815,
+                                lineNumber: 880,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2096,13 +2249,13 @@ function ParishPage() {
                                 }
                             }, void 0, false, {
                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                lineNumber: 816,
+                                lineNumber: 881,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                        lineNumber: 813,
+                        lineNumber: 878,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2112,7 +2265,7 @@ function ParishPage() {
                                 className: "absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background/40"
                             }, void 0, false, {
                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                lineNumber: 821,
+                                lineNumber: 886,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2123,7 +2276,7 @@ function ParishPage() {
                                         children: parish.name
                                     }, void 0, false, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 823,
+                                        lineNumber: 888,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2131,45 +2284,45 @@ function ParishPage() {
                                         children: parish[language].description
                                     }, void 0, false, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 826,
+                                        lineNumber: 891,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                lineNumber: 822,
+                                lineNumber: 887,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                        lineNumber: 820,
+                        lineNumber: 885,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "container mx-auto px-4 py-12 relative",
+                        className: "container mx-auto px-4 py-8 relative",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "grid grid-cols-1 md:grid-cols-2 gap-6 mb-8",
+                                className: "grid grid-cols-1 md:grid-cols-2 gap-6 mb-6",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]",
+                                        className: "group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02] h-full",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 837,
+                                                lineNumber: 902,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 p-8 shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40",
+                                                className: "relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 p-6 h-full shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 842,
+                                                        lineNumber: 907,
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2179,95 +2332,95 @@ function ParishPage() {
                                                         }
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 845,
+                                                        lineNumber: 910,
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "relative z-10",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                                                className: "text-2xl font-semibold text-foreground mb-6 tracking-tight",
+                                                                className: "text-xl font-semibold text-foreground mb-4 tracking-tight",
                                                                 children: t.parishes.parishContact
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                lineNumber: 852,
+                                                                lineNumber: 917,
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "space-y-5",
+                                                                className: "space-y-4",
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         className: "group/item",
                                                                         children: [
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                                className: "font-medium text-foreground/90 mb-1.5 text-sm tracking-wide uppercase",
+                                                                                className: "font-medium text-foreground/90 mb-1 text-xs tracking-wide uppercase",
                                                                                 children: t.parishes.address
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                lineNumber: 857,
+                                                                                lineNumber: 922,
                                                                                 columnNumber: 23
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                                className: "text-muted-foreground leading-relaxed",
+                                                                                className: "text-muted-foreground text-sm leading-relaxed",
                                                                                 children: parish.address
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                lineNumber: 860,
+                                                                                lineNumber: 925,
                                                                                 columnNumber: 23
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                        lineNumber: 856,
+                                                                        lineNumber: 921,
                                                                         columnNumber: 21
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         className: "group/item",
                                                                         children: [
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                                className: "font-medium text-foreground/90 mb-1.5 text-sm tracking-wide uppercase",
+                                                                                className: "font-medium text-foreground/90 mb-1 text-xs tracking-wide uppercase",
                                                                                 children: t.parishes.phone
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                lineNumber: 863,
+                                                                                lineNumber: 928,
                                                                                 columnNumber: 23
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                                className: "text-muted-foreground",
+                                                                                className: "text-muted-foreground text-sm",
                                                                                 children: parish.phone
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                lineNumber: 866,
+                                                                                lineNumber: 931,
                                                                                 columnNumber: 23
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                        lineNumber: 862,
+                                                                        lineNumber: 927,
                                                                         columnNumber: 21
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                lineNumber: 855,
+                                                                lineNumber: 920,
                                                                 columnNumber: 19
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 851,
+                                                        lineNumber: 916,
                                                         columnNumber: 17
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 840,
+                                                lineNumber: 905,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 835,
+                                        lineNumber: 900,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2277,77 +2430,68 @@ function ParishPage() {
                                                 className: "absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 875,
+                                                lineNumber: 940,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-primary/25 via-background/50 to-secondary/25 h-64 md:h-auto flex items-center justify-center shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40",
+                                                className: "relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 878,
+                                                        lineNumber: 943,
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "absolute inset-0 rounded-[26px] opacity-[0.03] mix-blend-overlay pointer-events-none",
-                                                        style: {
-                                                            backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`
-                                                        }
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 880,
-                                                        columnNumber: 17
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "text-center relative z-10",
+                                                        className: "relative z-10 aspect-[4/3]",
                                                         children: [
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                                src: "/placeholder.jpg",
+                                                                alt: parish.name,
+                                                                className: "w-full h-full object-cover"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/app/parishes/[id]/page.tsx",
+                                                                lineNumber: 946,
+                                                                columnNumber: 19
+                                                            }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "w-24 h-24 rounded-full backdrop-blur-xl bg-background/30 flex items-center justify-center mx-auto mb-4 border border-white/30 shadow-lg group-hover:scale-105 transition-transform duration-300",
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                    className: "text-4xl",
-                                                                    children: "⛪"
+                                                                className: "absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4",
+                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                                    className: "text-white font-semibold text-sm",
+                                                                    children: language === "es" ? "Iglesia" : "Church"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                    lineNumber: 888,
+                                                                    lineNumber: 952,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                lineNumber: 887,
-                                                                columnNumber: 19
-                                                            }, this),
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "text-muted-foreground font-medium",
-                                                                children: "Iglesia / Church"
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                lineNumber: 890,
+                                                                lineNumber: 951,
                                                                 columnNumber: 19
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 886,
+                                                        lineNumber: 945,
                                                         columnNumber: 17
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 877,
+                                                lineNumber: 942,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 874,
+                                        lineNumber: 939,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                lineNumber: 833,
+                                lineNumber: 898,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2357,7 +2501,7 @@ function ParishPage() {
                                         className: "absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30"
                                     }, void 0, false, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 898,
+                                        lineNumber: 963,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2367,7 +2511,7 @@ function ParishPage() {
                                                 className: "absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 901,
+                                                lineNumber: 966,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2377,7 +2521,7 @@ function ParishPage() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 903,
+                                                lineNumber: 968,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2388,7 +2532,7 @@ function ParishPage() {
                                                         children: t.parishes.massSchedules
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 910,
+                                                        lineNumber: 975,
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2405,7 +2549,7 @@ function ParishPage() {
                                                                                 children: language === "es" ? "Día / Day" : "Day / Día"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                lineNumber: 917,
+                                                                                lineNumber: 982,
                                                                                 columnNumber: 25
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
@@ -2413,7 +2557,7 @@ function ParishPage() {
                                                                                 children: t.parishes.schedule
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                lineNumber: 920,
+                                                                                lineNumber: 985,
                                                                                 columnNumber: 25
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
@@ -2421,18 +2565,18 @@ function ParishPage() {
                                                                                 children: language === "es" ? "Lugar" : "Location"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                lineNumber: 921,
+                                                                                lineNumber: 986,
                                                                                 columnNumber: 25
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                        lineNumber: 916,
+                                                                        lineNumber: 981,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                    lineNumber: 915,
+                                                                    lineNumber: 980,
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -2444,7 +2588,7 @@ function ParishPage() {
                                                                                     children: schedule.day
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                    lineNumber: 932,
+                                                                                    lineNumber: 997,
                                                                                     columnNumber: 27
                                                                                 }, this),
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2452,7 +2596,7 @@ function ParishPage() {
                                                                                     children: schedule.time
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                    lineNumber: 933,
+                                                                                    lineNumber: 998,
                                                                                     columnNumber: 27
                                                                                 }, this),
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2460,47 +2604,47 @@ function ParishPage() {
                                                                                     children: 'description' in schedule ? schedule.description : ""
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                    lineNumber: 934,
+                                                                                    lineNumber: 999,
                                                                                     columnNumber: 27
                                                                                 }, this)
                                                                             ]
                                                                         }, index, true, {
                                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                            lineNumber: 928,
+                                                                            lineNumber: 993,
                                                                             columnNumber: 25
                                                                         }, this))
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                    lineNumber: 926,
+                                                                    lineNumber: 991,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                            lineNumber: 914,
+                                                            lineNumber: 979,
                                                             columnNumber: 19
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 913,
+                                                        lineNumber: 978,
                                                         columnNumber: 17
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 909,
+                                                lineNumber: 974,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 900,
+                                        lineNumber: 965,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                lineNumber: 897,
+                                lineNumber: 962,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2510,7 +2654,7 @@ function ParishPage() {
                                         className: "absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30"
                                     }, void 0, false, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 946,
+                                        lineNumber: 1011,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2520,7 +2664,7 @@ function ParishPage() {
                                                 className: "absolute inset-0 rounded-[26px] bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 949,
+                                                lineNumber: 1014,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2530,7 +2674,7 @@ function ParishPage() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 951,
+                                                lineNumber: 1016,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2541,7 +2685,7 @@ function ParishPage() {
                                                         children: t.parishes.otherServices
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 958,
+                                                        lineNumber: 1023,
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2555,7 +2699,7 @@ function ParishPage() {
                                                                             children: service.service
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                            lineNumber: 968,
+                                                                            lineNumber: 1033,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2563,41 +2707,41 @@ function ParishPage() {
                                                                             children: service.time
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                            lineNumber: 971,
+                                                                            lineNumber: 1036,
                                                                             columnNumber: 25
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                    lineNumber: 967,
+                                                                    lineNumber: 1032,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             }, index, false, {
                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                lineNumber: 963,
+                                                                lineNumber: 1028,
                                                                 columnNumber: 21
                                                             }, this))
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 961,
+                                                        lineNumber: 1026,
                                                         columnNumber: 17
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 957,
+                                                lineNumber: 1022,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 948,
+                                        lineNumber: 1013,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                lineNumber: 945,
+                                lineNumber: 1010,
                                 columnNumber: 11
                             }, this),
                             parish.communities && parish.communities.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2608,7 +2752,7 @@ function ParishPage() {
                                         children: language === "es" ? "Comunidades Parroquiales" : "Parish Communities"
                                     }, void 0, false, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 985,
+                                        lineNumber: 1050,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2616,7 +2760,7 @@ function ParishPage() {
                                         children: language === "es" ? "Descubre las diferentes comunidades que forman parte de nuestra parroquia" : "Discover the different communities that are part of our parish"
                                     }, void 0, false, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 990,
+                                        lineNumber: 1055,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2640,7 +2784,7 @@ function ParishPage() {
                                                                     }
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                    lineNumber: 1010,
+                                                                    lineNumber: 1075,
                                                                     columnNumber: 25
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2651,7 +2795,7 @@ function ParishPage() {
                                                                     }
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                    lineNumber: 1011,
+                                                                    lineNumber: 1076,
                                                                     columnNumber: 25
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2662,7 +2806,7 @@ function ParishPage() {
                                                                     }
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                    lineNumber: 1012,
+                                                                    lineNumber: 1077,
                                                                     columnNumber: 25
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2675,12 +2819,12 @@ function ParishPage() {
                                                                                 children: "🙏"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                lineNumber: 1018,
+                                                                                lineNumber: 1083,
                                                                                 columnNumber: 29
                                                                             }, this)
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                            lineNumber: 1017,
+                                                                            lineNumber: 1082,
                                                                             columnNumber: 27
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -2688,7 +2832,7 @@ function ParishPage() {
                                                                             children: community.name
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                            lineNumber: 1022,
+                                                                            lineNumber: 1087,
                                                                             columnNumber: 27
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2696,7 +2840,7 @@ function ParishPage() {
                                                                             children: community.description
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                            lineNumber: 1027,
+                                                                            lineNumber: 1092,
                                                                             columnNumber: 27
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2707,7 +2851,7 @@ function ParishPage() {
                                                                                     children: "📍"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                    lineNumber: 1033,
+                                                                                    lineNumber: 1098,
                                                                                     columnNumber: 29
                                                                                 }, this),
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2715,13 +2859,13 @@ function ParishPage() {
                                                                                     children: community.location
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                    lineNumber: 1034,
+                                                                                    lineNumber: 1099,
                                                                                     columnNumber: 29
                                                                                 }, this)
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                            lineNumber: 1032,
+                                                                            lineNumber: 1097,
                                                                             columnNumber: 27
                                                                         }, this),
                                                                         community.personInCharge && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2732,7 +2876,7 @@ function ParishPage() {
                                                                                     children: "👨‍💼"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                    lineNumber: 1041,
+                                                                                    lineNumber: 1106,
                                                                                     columnNumber: 31
                                                                                 }, this),
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2740,13 +2884,13 @@ function ParishPage() {
                                                                                     children: community.personInCharge
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                    lineNumber: 1042,
+                                                                                    lineNumber: 1107,
                                                                                     columnNumber: 31
                                                                                 }, this)
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                            lineNumber: 1040,
+                                                                            lineNumber: 1105,
                                                                             columnNumber: 29
                                                                         }, this),
                                                                         community.phone && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2757,7 +2901,7 @@ function ParishPage() {
                                                                                     children: "📞"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                    lineNumber: 1050,
+                                                                                    lineNumber: 1115,
                                                                                     columnNumber: 31
                                                                                 }, this),
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2765,13 +2909,13 @@ function ParishPage() {
                                                                                     children: community.phone
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                    lineNumber: 1051,
+                                                                                    lineNumber: 1116,
                                                                                     columnNumber: 31
                                                                                 }, this)
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                            lineNumber: 1049,
+                                                                            lineNumber: 1114,
                                                                             columnNumber: 29
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2780,34 +2924,34 @@ function ParishPage() {
                                                                                 className: "absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                                lineNumber: 1059,
+                                                                                lineNumber: 1124,
                                                                                 columnNumber: 29
                                                                             }, this)
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                            lineNumber: 1058,
+                                                                            lineNumber: 1123,
                                                                             columnNumber: 27
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                    lineNumber: 1015,
+                                                                    lineNumber: 1080,
                                                                     columnNumber: 25
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                            lineNumber: 1008,
+                                                            lineNumber: 1073,
                                                             columnNumber: 23
                                                         }, this)
                                                     }, index, false, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 1000,
+                                                        lineNumber: 1065,
                                                         columnNumber: 21
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 998,
+                                                lineNumber: 1063,
                                                 columnNumber: 17
                                             }, this),
                                             hasMoreCommunities && !showAllCommunities && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2827,28 +2971,28 @@ function ParishPage() {
                                                                     children: "↓"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                    lineNumber: 1078,
+                                                                    lineNumber: 1143,
                                                                     columnNumber: 27
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                            lineNumber: 1076,
+                                                            lineNumber: 1141,
                                                             columnNumber: 25
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 1071,
+                                                        lineNumber: 1136,
                                                         columnNumber: 23
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                    lineNumber: 1070,
+                                                    lineNumber: 1135,
                                                     columnNumber: 21
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 1069,
+                                                lineNumber: 1134,
                                                 columnNumber: 19
                                             }, this),
                                             showAllCommunities && hasMoreCommunities && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2867,52 +3011,52 @@ function ParishPage() {
                                                                 children: "↑"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                                lineNumber: 1096,
+                                                                lineNumber: 1161,
                                                                 columnNumber: 25
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                        lineNumber: 1094,
+                                                        lineNumber: 1159,
                                                         columnNumber: 23
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                    lineNumber: 1088,
+                                                    lineNumber: 1153,
                                                     columnNumber: 21
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                                lineNumber: 1087,
+                                                lineNumber: 1152,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                                        lineNumber: 996,
+                                        lineNumber: 1061,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                                lineNumber: 984,
+                                lineNumber: 1049,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/parishes/[id]/page.tsx",
-                        lineNumber: 832,
+                        lineNumber: 897,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                lineNumber: 811,
+                lineNumber: 876,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$footer$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Footer"], {}, void 0, false, {
                 fileName: "[project]/app/parishes/[id]/page.tsx",
-                lineNumber: 1106,
+                lineNumber: 1171,
                 columnNumber: 7
             }, this)
         ]

@@ -80,11 +80,29 @@ export default function HistoryPage() {
         biography:
           "San Eugenio de la Palma es el patrono de la ciudad y la diócesis de Ciego de Ávila. La parroquia fue fundada en 1688 y puesta bajo su protección en honor a San Eugenio de Toledo, arzobispo del siglo VII, reconocido por su profunda fe, vida de servicio y sabiduría teológica. Durante más de 300 años, el pueblo avileño ha mantenido viva su devoción, considerándolo parte esencial de su historia espiritual y cultural. Su fiesta se celebra el 15 de noviembre.",
         feast: "15 de noviembre",
-        virtues: [
-          "Fe inquebrantable en tiempos de persecución",
-          "Dedicación al servicio de los más necesitados",
-          "Ejemplo de humildad y caridad cristiana",
-          "Compromiso con la evangelización",
+        prayer: [
+          "Oh Dios, tú solo eres Santo,",
+          "y en tu bondad nos has llamado y elegido",
+          "para que seamos santos como Tú eres Santo.",
+          "",
+          "Mira con benevolencia a tu amada Iglesia",
+          "de esta Diócesis de Ciego de Ávila",
+          "puesta bajo el patrocinio y la protección",
+          "de tu Obispo San Eugenio.",
+          "",
+          "Guarda en la unidad nuestras comunidades",
+          "en torno a su Obispo,",
+          "cuida de nuestros sacerdotes,",
+          "diáconos y religiosas.",
+          "Bendice nuestros hogares,",
+          "nuestros niños y jóvenes.",
+          "Protege nuestras ciudades,",
+          "y acrecienta el fruto de la tierra.",
+          "",
+          "Concédenos,",
+          "por intercesión de nuestro santo Patrón,",
+          "vocaciones al diaconado permanente,",
+          "a la vida sacerdotal y religiosa.",
         ],
       },
     },
@@ -156,11 +174,46 @@ export default function HistoryPage() {
         biography:
           "San Eugenio de la Palma is the patron saint of the city and diocese of Ciego de Ávila. The parish was founded in 1688 and dedicated to Saint Eugene of Toledo, a 7th-century archbishop known for his deep faith, service to the Church, and theological wisdom. For over 300 years, the people of Ciego de Ávila have honored him as a key figure in their spiritual and cultural heritage. His feast day is celebrated on November 15.",
         feast: "November 15th",
-        virtues: [
-          "Unwavering faith in times of persecution",
-          "Dedication to serving those most in need",
-          "Example of humility and Christian charity",
-          "Commitment to evangelization",
+        prayer: [
+          "O God, you alone are Holy,",
+          "",
+          "and in your goodness you have called and chosen us",
+          "",
+          "to be holy as you are Holy.",
+          "",
+          "Look with kindness upon your beloved Church",
+          "",
+          "of this Diocese of Ciego de Ávila,",
+          "",
+          "placed under the patronage and protection",
+          "",
+          "of your Bishop, Saint Eugene.",
+          "",
+          "Keep our communities united",
+          "",
+          "around their Bishop;",
+          "",
+          "care for our priests,",
+          "",
+          "deacons, and religious.",
+          "",
+          "Bless our homes,",
+          "",
+          "our children and young people.",
+          "",
+          "Protect our cities,",
+          "",
+          "and increase the fruits of the earth.",
+          "",
+          "Grant us,",
+          "",
+          "through the intercession of our holy Patron,",
+          "",
+          "vocations to the permanent diaconate,",
+          "",
+          "to the priestly and religious life.",
+          "",
+          "Amen.",
         ],
       },
     },
@@ -679,34 +732,43 @@ export default function HistoryPage() {
                         </div>
                       </div>
 
-                      {/* Virtues Section */}
+                      {/* Prayer Section */}
                       <div>
                         <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-6">
                           {language === "es"
-                            ? "Virtudes y Legado"
-                            : "Virtues and Legacy"}
+                            ? "Oración"
+                            : "Prayer"}
                         </h3>
-                        <div className="grid md:grid-cols-2 gap-4">
-                          {content.patron.virtues.map(
-                            (virtue: string, idx: number) => (
-                              <div
-                                key={idx}
-                                className="relative overflow-hidden rounded-2xl p-[1px]"
-                              >
-                                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/40 to-accent/20" />
-                                <div className="relative rounded-[15px] backdrop-blur-xl bg-background/60 p-5 border border-white/30">
-                                  <div className="flex items-start gap-3">
-                                    <span className="text-accent mt-1 font-bold text-2xl">
-                                      ✨
-                                    </span>
-                                    <span className="text-muted-foreground/90 flex-1 text-base md:text-lg leading-relaxed">
-                                      {virtue}
-                                    </span>
-                                  </div>
-                                </div>
+                        <div className="relative overflow-hidden rounded-2xl p-[1px]">
+                          <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/40 via-accent/30 to-primary/20" />
+                          <div className="relative rounded-[15px] backdrop-blur-xl bg-background/70 p-8 md:p-10 border border-white/40">
+                            <div className="text-center space-y-4">
+                              <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 border border-primary/30 mb-4">
+                                <span className="text-4xl">🙏</span>
                               </div>
-                            )
-                          )}
+                              <div className="max-w-2xl mx-auto space-y-1">
+                                {content.patron.prayer.map(
+                                  (line: string, idx: number) => (
+                                    <p
+                                      key={idx}
+                                      className={`text-muted-foreground/90 leading-relaxed ${
+                                        line === ""
+                                          ? "h-4"
+                                          : "text-base md:text-lg"
+                                      }`}
+                                    >
+                                      {line}
+                                    </p>
+                                  )
+                                )}
+                              </div>
+                              <div className="pt-4">
+                                <p className="text-primary font-semibold italic">
+                                  {language === "es" ? "Amén" : "Amen"}
+                                </p>
+                              </div>
+                            </div>
+                          </div>
                         </div>
                       </div>
                     </div>

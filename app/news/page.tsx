@@ -1,6 +1,6 @@
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { NewsSection } from "@/components/news-section"
+import { ComingSoon } from "@/components/coming-soon"
 import { LanguageProvider } from "@/contexts/language-context"
 
 export default function NewsPage() {
@@ -8,7 +8,7 @@ export default function NewsPage() {
     <LanguageProvider>
       <Header />
       <main className="py-12">
-        <NewsSection />
+        <ComingSoon type="news" />
       </main>
       <Footer />
     </LanguageProvider>

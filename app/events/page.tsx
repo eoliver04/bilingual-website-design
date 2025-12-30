@@ -1,6 +1,6 @@
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { EventsSection } from "@/components/events-section"
+import { ComingSoon } from "@/components/coming-soon"
 import { LanguageProvider } from "@/contexts/language-context"
 
 export default function EventsPage() {
@@ -8,7 +8,7 @@ export default function EventsPage() {
     <LanguageProvider>
       <Header />
       <main className="py-12">
-        <EventsSection />
+        <ComingSoon type="events" />
       </main>
       <Footer />
     </LanguageProvider>
