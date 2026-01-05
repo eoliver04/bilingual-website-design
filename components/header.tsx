@@ -215,13 +215,6 @@ export function Header() {
                     {t.nav.news}
                   </Link>
                   <Link
-                    href="/events"
-                    onClick={() => setMobileMenuOpen(false)}
-                    className="block px-4 py-3 rounded-2xl text-base font-medium hover:bg-white/10 transition-all duration-300 backdrop-blur-sm"
-                  >
-                    {t.nav.events}
-                  </Link>
-                  <Link
                     href="/parishes"
                     onClick={() => setMobileMenuOpen(false)}
                     className="block px-4 py-3 rounded-2xl text-base font-medium hover:bg-white/10 transition-all duration-300 backdrop-blur-sm"

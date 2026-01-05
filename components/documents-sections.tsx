@@ -7,79 +7,49 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Play, Pause, Download, Clock, FileText } from "lucide-react"
 import { Card } from "@/components/ui/card"
 
-// Documentos de Vida Cristiana
+// ⬇️⬇️⬇️ DOCUMENTOS DE VIDA CRISTIANA ⬇️⬇️⬇️
+// Para agregar un documento:
+// 1. Sube el archivo a Supabase Storage
+// 2. Crea un registro en la tabla public_content con el slug
+// 3. Agrega el documento aquí con el mismo slug
 const vidaCristianaItems = [
   {
+    slug: "", // 👈 SLUG de la base de datos
     es: {
-      title: "Catecismo de la Iglesia Católica",
-      excerpt: "Compendio completo de la doctrina católica y enseñanzas fundamentales.",
+      title: "",
+      excerpt: "",
     },
     en: {
-      title: "Catechism of the Catholic Church",
-      excerpt: "Complete compendium of Catholic doctrine and fundamental teachings.",
+      title: "",
+      excerpt: "",
     },
-    date: "2024",
+    date: "",
   },
-  {
-    es: {
-      title: "Carta Pastoral del Obispo",
-      excerpt: "Orientaciones pastorales para el año litúrgico 2024-2025.",
-    },
-    en: {
-      title: "Bishop's Pastoral Letter",
-      excerpt: "Pastoral guidelines for the liturgical year 2024-2025.",
-    },
-    date: "2024",
-  },
-  {
-    es: {
-      title: "Guía de Oración Diaria",
-      excerpt: "Recursos para fortalecer la vida espiritual y la oración cotidiana.",
-    },
-    en: {
-      title: "Daily Prayer Guide",
-      excerpt: "Resources to strengthen spiritual life and daily prayer.",
-    },
-    date: "2024",
-  },
+  //Para agregar más documentos:
+  // {
+  //   slug: "tu-slug-aqui",
+  //   es: { title: "Título en español", excerpt: "Descripción" },
+  //   en: { title: "English title", excerpt: "Description" },
+  //   date: "2024",
+  // },
 ]
 
 
-// Revista Imago
+// ⬇️⬇️⬇️ REVISTA IMAGO ⬇️⬇️⬇️
 const revistaImagoItems = [
   {
+    slug: "LumenAbrilJunio2025.pdf", // 👈 SLUG de la base de datos
     es: {
-      title: "Revista Imago - Edición Diciembre 2024",
-      excerpt: "Artículos sobre Adviento, Navidad y testimonios de fe.",
+      title: "Revista Imago - Edicion Abril Junio 2025",
+      excerpt: "Articulos varios",
     },
     en: {
-      title: "Imago Magazine - December 2024 Edition",
-      excerpt: "Articles about Advent, Christmas and testimonies of faith.",
+      title: "Imago Magazine - April June 2025 Edition",
+      excerpt: "Various articles",
     },
-    date: "Diciembre / December 2024",
+    date: "Abril / April 2025",
   },
-  {
-    es: {
-      title: "Revista Imago - Edición Noviembre 2024",
-      excerpt: "Reflexiones sobre los santos y la comunión de los fieles.",
-    },
-    en: {
-      title: "Imago Magazine - November 2024 Edition",
-      excerpt: "Reflections on the saints and the communion of the faithful.",
-    },
-    date: "Noviembre / November 2024",
-  },
-  {
-    es: {
-      title: "Revista Imago - Edición Octubre 2024",
-      excerpt: "Especial sobre el mes misionero y evangelización.",
-    },
-    en: {
-      title: "Imago Magazine - October 2024 Edition",
-      excerpt: "Special about missionary month and evangelization.",
-    },
-    date: "Octubre / October 2024",
-  },
+  
 ]
 
 export function DocumentsSection() {
@@ -92,6 +62,34 @@ export function DocumentsSection() {
   const [audioDuration, setAudioDuration] = useState<{ [key: string]: number }>({})
   const [audioLoading, setAudioLoading] = useState<{ [key: string]: boolean }>({})
   const [audioBuffered, setAudioBuffered] = useState<{ [key: string]: number }>({})
+
+  // ⬇️⬇️⬇️ PROGRAMAS DE RADIO ⬇️⬇️⬇️
+  const radioPrograms = [
+    {
+      audioSlug: "p1.mp3", // 👈 SLUG de la BD
+      es: {
+        title: "En clave de fe 15 de diciemrbe",
+        description: "Reflexiones espirituales y noticias de la comunidad diocesana.",
+      },
+      en: {
+        title: "En clave de fe",
+        description: "Spiritual reflections and news from the diocesan community.",
+      },
+      date: "15 Dic 2025",
+    },
+    {
+      audioSlug: "entrevista-padre-juan", // 👈 SLUG de la BD
+      es: {
+        title: "Entrevista con Padre Juan",
+        description: "Conversación sobre el tiempo de Adviento y preparación para Navidad.",
+      },
+      en: {
+        title: "Interview with Father Juan",
+        description: "Conversation about Advent season and Christmas preparation.",
+      },
+      date: "10 Dic 2025",
+    },
+  ]
 
   // ⬇️ AQUÍ AGREGAS MÁS DOCUMENTOS
   // El 'slug' debe coincidir con el slug en tu tabla public_content de Supabase
@@ -185,6 +183,113 @@ export function DocumentsSection() {
     return `${mins}:${secs.toString().padStart(2, '0')}`
   }
 
+  const getDocumentUrl = (slug: string) => {
+    // Usa la misma API para obtener documentos desde Supabase
+    return `/api/storage-image/${slug}`
+  }
+
+  const renderRadioCards = () => {
+    return (
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {radioPrograms.map((program, index) => {
+          const isPlaying = playingAudio === program.audioSlug
+          return (
+            <div key={index} className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]">
+              <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
+              
+              <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
+                <div className="absolute inset-0 bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
+                
+                <div className="absolute inset-0 opacity-[0.03] mix-blend-overlay pointer-events-none"
+                  style={{
+                    backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=\'0 0 256 256\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noiseFilter\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.9\' numOctaves=\'4\' /%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noiseFilter)\' /%3E%3C/svg%3E")',
+                  }}
+                />
+
+                <div className="relative z-10">
+                  {/* Header con Play/Pause */}
+                  <div className="h-48 bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center backdrop-blur-sm relative">
+                    <button
+                      onClick={() => toggleAudio(program.audioSlug)}
+                      className="group/btn relative overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-110"
+                    >
+                      <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary/80 via-primary/60 to-primary/40" />
+                      <div className="relative rounded-full backdrop-blur-2xl bg-primary/90 p-6 shadow-[0_8px_32px_rgba(0,0,0,0.2)]">
+                        {isPlaying ? (
+                          <Pause className="h-10 w-10 text-primary-foreground" fill="currentColor" />
+                        ) : (
+                          <Play className="h-10 w-10 text-primary-foreground" fill="currentColor" />
+                        )}
+                      </div>
+                    </button>
+                    
+                    {/* Botón descargar */}
+                    <a
+                      href={getAudioUrl(program.audioSlug)}
+                      download={`${program[language].title}.mp3`}
+                      className="absolute top-4 right-4 group/btn relative overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-110"
+                    >
+                      <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/60 via-white/40 to-white/30" />
+                      <div className="relative rounded-full backdrop-blur-2xl bg-white/30 p-3 shadow-[0_8px_32px_rgba(0,0,0,0.1)] border border-white/50">
+                        <Download className="h-5 w-5 text-foreground" />
+                      </div>
+                    </a>
+                  </div>
+                  
+                  <div className="p-6">
+                    <p className="text-sm text-muted-foreground/80 mb-2 tracking-wide">{program.date}</p>
+                    <h3 className="text-xl font-semibold text-foreground mb-3 tracking-tight">{program[language].title}</h3>
+                    <p className="text-muted-foreground mb-4 line-clamp-2 leading-relaxed text-sm">{program[language].description}</p>
+                    
+                    {/* Barra de progreso */}
+                    {audioDuration[program.audioSlug] && (
+                      <div className="space-y-2">
+                        <div 
+                          className="relative h-2 bg-white/20 rounded-full overflow-hidden cursor-pointer group/progress"
+                          onClick={(e) => {
+                            const rect = e.currentTarget.getBoundingClientRect()
+                            const x = e.clientX - rect.left
+                            const percentage = (x / rect.width) * 100
+                            seekAudio(program.audioSlug, percentage)
+                          }}
+                        >
+                          <div 
+                            className="absolute inset-y-0 left-0 bg-white/30 transition-all duration-300"
+                            style={{ width: `${audioBuffered[program.audioSlug] || 0}%` }}
+                          />
+                          <div 
+                            className="absolute inset-y-0 left-0 bg-primary transition-all duration-100"
+                            style={{ 
+                              width: `${audioDuration[program.audioSlug] 
+                                ? ((audioProgress[program.audioSlug] || 0) / audioDuration[program.audioSlug]) * 100 
+                                : 0}%` 
+                            }}
+                          />
+                        </div>
+                        <div className="flex justify-between text-xs text-muted-foreground">
+                          <span>{formatTime(audioProgress[program.audioSlug] || 0)}</span>
+                          <span>{formatTime(audioDuration[program.audioSlug] || 0)}</span>
+                        </div>
+                      </div>
+                    )}
+                    
+                    {/* Loading indicator */}
+                    {audioLoading[program.audioSlug] && (
+                      <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground mt-4">
+                        <div className="w-4 h-4 border-2 border-primary border-t-transparent rounded-full animate-spin" />
+                        <span>{language === 'es' ? 'Cargando...' : 'Loading...'}</span>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </div>
+          )
+        })}
+      </div>
+    )
+  }
+
   const renderDocumentCards = (items: typeof vidaCristianaItems) => {
     return (
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -213,7 +318,12 @@ export function DocumentsSection() {
                   <p className="text-muted-foreground mb-4 line-clamp-2 leading-relaxed">{item[language].excerpt}</p>
                   <div className="group/btn relative overflow-hidden rounded-2xl p-[1px] transition-all duration-300 hover:scale-[1.02]">
                     <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/60 via-white/40 to-white/30" />
-                    <button className="relative w-full rounded-[15px] backdrop-blur-2xl bg-white/30 px-4 py-3 font-medium transition-all duration-300 hover:bg-white/40 shadow-[0_8px_32px_rgba(0,0,0,0.1)] border border-white/50">
+                    <a 
+                      href={getDocumentUrl(item.slug)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="relative w-full rounded-[15px] backdrop-blur-2xl bg-white/30 px-4 py-3 font-medium transition-all duration-300 hover:bg-white/40 shadow-[0_8px_32px_rgba(0,0,0,0.1)] border border-white/50 block text-center"
+                    >
                       <div className="absolute inset-0 rounded-[15px] bg-gradient-to-br from-white/20 via-transparent to-transparent opacity-60" />
                       <div className="absolute inset-0 rounded-[15px] opacity-[0.02] mix-blend-overlay pointer-events-none"
                         style={{
@@ -223,7 +333,7 @@ export function DocumentsSection() {
                       <span className="relative z-10 text-foreground font-semibold">
                         {language === 'es' ? 'Ver Documento' : 'View Document'}
                       </span>
-                    </button>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -253,224 +363,27 @@ export function DocumentsSection() {
 
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
           <TabsList className="grid w-full md:w-auto md:inline-grid grid-cols-3 mb-8 bg-background/50 backdrop-blur-xl p-1 rounded-2xl border border-white/40">
-            <TabsTrigger value="vida-cristiana" className="rounded-xl data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
-              {t.documents.vida_cristiana}
+            <TabsTrigger value="vida-cristiana" className="rounded-xl text-xs md:text-sm px-2 md:px-4 py-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
+              <span className="line-clamp-1">{t.documents.vida_cristiana}</span>
             </TabsTrigger>
-            <TabsTrigger value="programa-radio" className="rounded-xl data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
-              {t.documents.programa_radio}
+            <TabsTrigger value="programa-radio" className="rounded-xl text-xs md:text-sm px-2 md:px-4 py-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
+              <span className="line-clamp-1">{t.documents.programa_radio}</span>
             </TabsTrigger>
-            <TabsTrigger value="revista-imago" className="rounded-xl data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
-              {t.documents.revista_imago}
+            <TabsTrigger value="revista-imago" className="rounded-xl text-xs md:text-sm px-2 md:px-4 py-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
+              <span className="line-clamp-1">{t.documents.revista_imago}</span>
             </TabsTrigger>
           </TabsList>
 
           <TabsContent value="vida-cristiana" className="mt-6">
-            <div className="flex items-center justify-center py-8">
-              <div className="text-center space-y-3 max-w-md">
-                <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary/10 border border-primary/20 mb-2">
-                  <FileText className="w-7 h-7 text-primary/70" />
-                </div>
-                <h3 className="text-xl font-bold text-foreground">
-                  {language === 'es' ? 'Vida Cristiana' : 'Christian Life'}
-                </h3>
-                <div className="flex items-center justify-center gap-2 text-muted-foreground text-sm">
-                  <Clock className="w-3.5 h-3.5" />
-                  <p>{language === 'es' ? 'Próximamente' : 'Coming Soon'}</p>
-                </div>
-                <p className="text-sm text-muted-foreground">
-                  {language === 'es'
-                    ? 'Materiales de formación espiritual y catequesis.'
-                    : 'Spiritual formation and catechesis materials.'}
-                </p>
-              </div>
-            </div>
+            {renderDocumentCards(vidaCristianaItems)}
           </TabsContent>
 
           <TabsContent value="programa-radio" className="mt-6">
-            <div className="space-y-8">
-              {/* ⬇️⬇️⬇️ AQUÍ CONFIGURAS LOS PROGRAMAS DE RADIO ⬇️⬇️⬇️ */}
-              {/* Cambia el "audioSlug" por el slug que tienes en tu base de datos Supabase */}
-              {[
-                {
-                  audioSlug: "p1.mp3", // 👈 PON AQUÍ TU SLUG DE LA BD
-                  es: {
-                    title: "En clave de fe - Domingo 15 de Diciembre 2025",
-                    description: "Reflexiones espirituales y noticias de la comunidad diocesana.",
-                  },
-                  en: {
-                    title: "En clave de fe - December 15, 2025",
-                    description: "Spiritual reflections and news from the diocesan community.",
-                  },
-                },
-                {
-                  audioSlug: "entrevista-padre-juan", // 👈 PON AQUÍ TU SLUG DE LA BD
-                  es: {
-                    title: "Entrevista con Padre Juan - Adviento",
-                    description: "Conversación sobre el tiempo de Adviento y preparación para Navidad.",
-                  },
-                  en: {
-                    title: "Interview with Father Juan - Advent",
-                    description: "Conversation about Advent season and Christmas preparation.",
-                  },
-                },
-              ].map((program, index) => {
-                const isPlaying = playingAudio === program.audioSlug
-                return (
-                  <div key={index} className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.01]">
-                    <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
-                    
-                    <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
-                      <div className="absolute inset-0 bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
-                      
-                      <div className="absolute inset-0 opacity-[0.03] mix-blend-overlay pointer-events-none"
-                        style={{
-                          backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=\'0 0 256 256\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noiseFilter\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.9\' numOctaves=\'4\' /%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noiseFilter)\' /%3E%3C/svg%3E")',
-                        }}
-                      />
-
-                      <div className="relative z-10 p-8">
-                        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-                          <div className="flex-1">
-                            <h3 className="text-2xl font-bold text-foreground mb-2 tracking-tight">
-                              {program[language].title}
-                            </h3>
-                            <p className="text-muted-foreground leading-relaxed">
-                              {program[language].description}
-                            </p>
-                          </div>
-                          
-                          <div className="flex items-center gap-4">
-                            {/* Botón Play/Pause */}
-                            <button
-                              onClick={() => toggleAudio(program.audioSlug)}
-                              className="group/btn relative overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-110"
-                            >
-                              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary/80 via-primary/60 to-primary/40" />
-                              <div className="relative rounded-full backdrop-blur-2xl bg-primary/90 p-5 shadow-[0_8px_32px_rgba(0,0,0,0.2)]">
-                                {isPlaying ? (
-                                  <Pause className="h-8 w-8 text-primary-foreground" fill="currentColor" />
-                                ) : (
-                                  <Play className="h-8 w-8 text-primary-foreground" fill="currentColor" />
-                                )}
-                              </div>
-                            </button>
-
-                            {/* Botón Descargar */}
-                            <a
-                              href={getAudioUrl(program.audioSlug)}
-                              download={`${program[language].title}.mp3`}
-                              className="group/btn relative overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-110"
-                            >
-                              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/60 via-white/40 to-white/30" />
-                              <div className="relative rounded-full backdrop-blur-2xl bg-white/30 p-4 shadow-[0_8px_32px_rgba(0,0,0,0.1)] border border-white/50">
-                                <Download className="h-6 w-6 text-foreground" />
-                              </div>
-                            </a>
-                          </div>
-                        </div>
-
-                        {/* Barra de progreso y controles */}
-                        <div className="mt-6 space-y-3">
-                          {/* Loading indicator */}
-                          {audioLoading[program.audioSlug] && (
-                            <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
-                              <div className="w-4 h-4 border-2 border-primary border-t-transparent rounded-full animate-spin" />
-                              <span>{language === 'es' ? 'Cargando...' : 'Loading...'}</span>
-                            </div>
-                          )}
-
-                          {/* Barra de progreso */}
-                          {audioDuration[program.audioSlug] && (
-                            <div className="space-y-2">
-                              <div 
-                                className="relative h-2 bg-white/20 rounded-full overflow-hidden cursor-pointer group/progress"
-                                onClick={(e) => {
-                                  const rect = e.currentTarget.getBoundingClientRect()
-                                  const x = e.clientX - rect.left
-                                  const percentage = (x / rect.width) * 100
-                                  seekAudio(program.audioSlug, percentage)
-                                }}
-                              >
-                                {/* Barra de buffering (cuánto se ha cargado) */}
-                                <div 
-                                  className="absolute inset-y-0 left-0 bg-white/30 transition-all duration-300"
-                                  style={{ width: `${audioBuffered[program.audioSlug] || 0}%` }}
-                                />
-                                
-                                {/* Barra de progreso (cuánto se ha reproducido) */}
-                                <div 
-                                  className="absolute inset-y-0 left-0 bg-primary transition-all duration-100"
-                                  style={{ 
-                                    width: `${audioDuration[program.audioSlug] 
-                                      ? ((audioProgress[program.audioSlug] || 0) / audioDuration[program.audioSlug]) * 100 
-                                      : 0}%` 
-                                  }}
-                                />
-                                
-                                {/* Thumb que aparece al hover */}
-                                <div 
-                                  className="absolute top-1/2 -translate-y-1/2 w-4 h-4 bg-primary rounded-full shadow-lg opacity-0 group-hover/progress:opacity-100 transition-opacity"
-                                  style={{ 
-                                    left: `${audioDuration[program.audioSlug] 
-                                      ? ((audioProgress[program.audioSlug] || 0) / audioDuration[program.audioSlug]) * 100 
-                                      : 0}%`,
-                                    transform: 'translate(-50%, -50%)'
-                                  }}
-                                />
-                              </div>
-
-                              {/* Tiempos */}
-                              <div className="flex justify-between text-xs text-muted-foreground">
-                                <span>{formatTime(audioProgress[program.audioSlug] || 0)}</span>
-                                <span>{formatTime(audioDuration[program.audioSlug] || 0)}</span>
-                              </div>
-                            </div>
-                          )}
-                        </div>
-
-                        {/* Visualización de ondas cuando está reproduciendo */}
-                        {isPlaying && !audioLoading[program.audioSlug] && (
-                          <div className="mt-6 flex items-center justify-center gap-1 h-12">
-                            {[...Array(20)].map((_, i) => (
-                              <div
-                                key={i}
-                                className="w-1 bg-primary/60 rounded-full animate-wave"
-                                style={{
-                                  animationDelay: `${i * 0.1}s`,
-                                  height: '100%',
-                                }}
-                              />
-                            ))}
-                          </div>
-                        )}
-                      </div>
-                    </div>
-                  </div>
-                )
-              })}
-            </div>
+            {renderRadioCards()}
           </TabsContent>
 
           <TabsContent value="revista-imago" className="mt-6">
-            <div className="flex items-center justify-center py-8">
-              <div className="text-center space-y-3 max-w-md">
-                <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary/10 border border-primary/20 mb-2">
-                  <FileText className="w-7 h-7 text-primary/70" />
-                </div>
-                <h3 className="text-xl font-bold text-foreground">
-                  {language === 'es' ? 'Revista Imago' : 'Imago Magazine'}
-                </h3>
-                <div className="flex items-center justify-center gap-2 text-muted-foreground text-sm">
-                  <Clock className="w-3.5 h-3.5" />
-                  <p>{language === 'es' ? 'Próximamente' : 'Coming Soon'}</p>
-                </div>
-                <p className="text-sm text-muted-foreground">
-                  {language === 'es'
-                    ? 'Ediciones digitales con artículos, reflexiones y testimonios.'
-                    : 'Digital editions with articles, reflections and testimonies.'}
-                </p>
-              </div>
-            </div>
+            {renderDocumentCards(revistaImagoItems)}
           </TabsContent>
         </Tabs>
       </div>
