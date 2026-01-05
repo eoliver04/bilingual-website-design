@@ -35,16 +35,16 @@ const vidaCristianaItems = [
 ]
 
 
-// ⬇️⬇️⬇️ REVISTA IMAGO ⬇️⬇️⬇️
-const revistaImagoItems = [
+// ⬇️⬇️⬇️ REVISTA LUMEN ⬇️⬇️⬇️
+const revistaLumenItems = [
   {
     slug: "LumenAbrilJunio2025.pdf", // 👈 SLUG de la base de datos
     es: {
-      title: "Revista Imago - Edicion Abril Junio 2025",
+      title: "Revista Lumen - Edicion Abril Junio 2025",
       excerpt: "Articulos varios",
     },
     en: {
-      title: "Imago Magazine - April June 2025 Edition",
+      title: "Lumen Magazine - April June 2025 Edition",
       excerpt: "Various articles",
     },
     date: "Abril / April 2025",
@@ -369,8 +369,8 @@ export function DocumentsSection() {
             <TabsTrigger value="programa-radio" className="rounded-xl text-xs md:text-sm px-2 md:px-4 py-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
               <span className="line-clamp-1">{t.documents.programa_radio}</span>
             </TabsTrigger>
-            <TabsTrigger value="revista-imago" className="rounded-xl text-xs md:text-sm px-2 md:px-4 py-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
-              <span className="line-clamp-1">{t.documents.revista_imago}</span>
+            <TabsTrigger value="revista-lumen" className="rounded-xl text-xs md:text-sm px-2 md:px-4 py-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
+              <span className="line-clamp-1">{t.documents.revista_lumen}</span>
             </TabsTrigger>
           </TabsList>
 
@@ -382,8 +382,8 @@ export function DocumentsSection() {
             {renderRadioCards()}
           </TabsContent>
 
-          <TabsContent value="revista-imago" className="mt-6">
-            {renderDocumentCards(revistaImagoItems)}
+          <TabsContent value="revista-lumen" className="mt-6">
+            {renderDocumentCards(revistaLumenItems)}
           </TabsContent>
         </Tabs>
       </div>

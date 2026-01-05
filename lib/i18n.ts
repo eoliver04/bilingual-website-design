@@ -52,7 +52,7 @@ export const translations = {
       title:"Documentos",
       vida_cristiana: "Vida Cristiana",
       programa_radio: "Programa de Radio",
-      revista_imago: "Revista Imago",
+      revista_lumen: "Revista Lumen",
     },
     footer: {
       copyright: "© 2025 Diócesis de Ciego de Ávila. Todos los derechos reservados.",
@@ -112,7 +112,7 @@ export const translations = {
       title:"Documents",
       vida_cristiana: "Christian Life",
       programa_radio: "Radio Program",
-      revista_imago: "Imago Magazine",
+      revista_lumen: "Lumen Magazine",
     },
     footer: {
       copyright: "© 2025 Diocese of Ciego de Ávila. All rights reserved.",
