@@ -1,11 +1,5 @@
 {
-  "/_not-found/page": "app/_not-found/page.js",
-  "/contact/page": "app/contact/page.js",
+  "/api/storage-image/[slug]/route": "app/api/storage-image/[slug]/route.js",
   "/documents/page": "app/documents/page.js",
-  "/events/page": "app/events/page.js",
-  "/history/page": "app/history/page.js",
-  "/news/page": "app/news/page.js",
-  "/page": "app/page.js",
-  "/parishes/[id]/page": "app/parishes/[id]/page.js",
-  "/parishes/page": "app/parishes/page.js"
+  "/page": "app/page.js"
 }

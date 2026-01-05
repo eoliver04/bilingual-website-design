@@ -92,7 +92,7 @@ export function Header() {
                     {t.nav.news}
                   </span>
                 </Link>
-                <Link
+                {/* <Link
                   href="/events"
                   className="group relative px-4 py-2 text-sm font-medium rounded-2xl transition-all duration-300 hover:scale-[1.03]"
                 >
@@ -107,7 +107,7 @@ export function Header() {
                   <span className="relative z-10 group-hover:text-primary transition-colors font-medium">
                     {t.nav.events}
                   </span>
-                </Link>
+                </Link> */}
                 <Link
                   href="/parishes"
                   className="group relative px-4 py-2 text-sm font-medium rounded-2xl transition-all duration-300 hover:scale-[1.03]"
