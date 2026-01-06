@@ -15,26 +15,10 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full">
-      {/* iOS-style liquid glass background with border */}
-      <div className="relative overflow-hidden">
-        {/* Border gradient wrapper */}
-        <div className="absolute inset-0 bg-gradient-to-r from-white/30 via-white/20 to-white/30" />
-
-        {/* Main glass container */}
-        <div className="relative backdrop-blur-3xl bg-gradient-to-br from-background/60 via-background/40 to-background/50 border-b border-white/40 shadow-[0_12px_48px_rgba(0,0,0,0.18)]">
-          {/* Inner glow layer */}
-          <div className="absolute inset-0 bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-70" />
-
-          {/* Noise texture for realism */}
-          <div
-            className="absolute inset-0 opacity-[0.025] mix-blend-overlay pointer-events-none"
-            style={{
-              backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
-            }}
-          />
-
-          <div className="container mx-auto px-4 py-4 relative z-10">
-            <div className="flex items-center justify-between">
+      {/* Simplified header - optimized for performance */}
+      <div className="relative bg-background/95 border-b border-white/10 shadow-md">
+        <div className="container mx-auto px-4 py-4">
+          <div className="flex items-center justify-between">
               {/* Logo/Title with glass effect */}
               <Link href="/" className="flex items-center gap-3 group">
                 <div className="relative">
@@ -174,10 +158,9 @@ export function Header() {
             </div>
           </div>
         </div>
-      </div>
 
-      {/* Mobile Menu with Liquid Glass */}
-      {mobileMenuOpen && (
+        {/* Mobile Menu with Liquid Glass */}
+        {mobileMenuOpen && (
         <div
           className="md:hidden fixed inset-0 z-40 top-[72px]"
           onClick={() => setMobileMenuOpen(false)}
@@ -245,7 +228,7 @@ export function Header() {
             </div>
           </div>
         </div>
-      )}
-    </header>
-  );
+        )}
+      </header>
+    );
 }
