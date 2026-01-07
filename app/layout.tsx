@@ -3,7 +3,6 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { Providers } from "@/components/providers"
-import Script from "next/script"
 import "./globals.css"
 
 const _geistSans = Geist({ subsets: ["latin"] })
@@ -120,23 +119,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es" suppressHydrationWarning>
-      <head>
-        <Script
-          id="organization-schema"
+      <body className={`font-sans antialiased`}>
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(organizationSchema),
           }}
         />
-        <Script
-          id="website-schema"
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(websiteSchema),
           }}
         />
-      </head>
-      <body className={`font-sans antialiased`}>
         <Providers>
           {children}
           <Analytics />

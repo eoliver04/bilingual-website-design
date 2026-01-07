@@ -112,10 +112,10 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$providers$2e$t
 const metadata = {
     metadataBase: new URL('https://diocesisciego.vercel.app'),
     title: {
-        default: "San Eugenio de la Palma - Diócesis de Ciego de Ávila",
+        default: "Diócesis de Ciego de Ávila",
         template: "%s | Diócesis de Ciego de Ávila"
     },
-    description: "Sitio oficial de la Diócesis de Ciego de Ávila, Cuba. Noticias, eventos, historia y parroquias de nuestra diócesis. Official Diocese of Ciego de Ávila Website - News, events, history and parishes.",
+    description: "Sitio web oficial de la Diócesis de Ciego de Ávila, Cuba. Información sobre parroquias, noticias, eventos, historia diocesana y vida espiritual de nuestra comunidad católica.",
     keywords: [
         "Diócesis Ciego de Ávila",
         "Iglesia Católica Cuba",
@@ -133,14 +133,15 @@ const metadata = {
     ],
     creator: "Diócesis de Ciego de Ávila",
     publisher: "Diócesis de Ciego de Ávila",
+    applicationName: "Diócesis de Ciego de Ávila",
     formatDetection: {
         email: false,
         address: false,
         telephone: false
     },
     openGraph: {
-        title: "San Eugenio de la Palma - Diócesis de Ciego de Ávila",
-        description: "Sitio oficial de la Diócesis de Ciego de Ávila, Cuba. Noticias, eventos, historia y parroquias.",
+        title: "Diócesis de Ciego de Ávila",
+        description: "Sitio web oficial de la Diócesis de Ciego de Ávila, Cuba. Información sobre parroquias, noticias, eventos y vida espiritual.",
         url: "https://diocesisciego.vercel.app",
         siteName: "Diócesis de Ciego de Ávila",
         locale: "es_ES",
@@ -157,23 +158,41 @@ const metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "San Eugenio de la Palma - Diócesis de Ciego de Ávila",
-        description: "Sitio oficial de la Diócesis de Ciego de Ávila, Cuba.",
+        title: "Diócesis de Ciego de Ávila",
+        description: "Sitio web oficial de la Diócesis de Ciego de Ávila, Cuba.",
         images: [
             "/escudo.png"
         ]
     },
-    generator: "v0.app",
     icons: {
         icon: [
             {
+                url: "/favicon.ico",
+                sizes: "any"
+            },
+            {
+                url: "/icon.png",
+                type: "image/png",
+                sizes: "512x512"
+            },
+            {
                 url: "/escudo.png",
+                type: "image/png",
                 sizes: "any"
             }
         ],
-        apple: "/escudo.png",
-        shortcut: "/escudo.png"
+        apple: [
+            {
+                url: "/apple-icon.png",
+                sizes: "180x180",
+                type: "image/png"
+            }
+        ],
+        shortcut: [
+            "/favicon.ico"
+        ]
     },
+    manifest: "/site.webmanifest",
     robots: {
         index: true,
         follow: true,
@@ -189,34 +208,93 @@ const metadata = {
         google: '3mJq7AUiCR8JABSduRPGAZB566K-uKNJemt9FWzX95U'
     }
 };
+const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "ReligiousOrganization",
+    "@id": "https://diocesisciego.vercel.app/#organization",
+    name: "Diócesis de Ciego de Ávila",
+    alternateName: "Diocese of Ciego de Ávila",
+    url: "https://diocesisciego.vercel.app",
+    logo: {
+        "@type": "ImageObject",
+        url: "https://diocesisciego.vercel.app/escudo.png",
+        width: 512,
+        height: 512
+    },
+    image: "https://diocesisciego.vercel.app/escudo.png",
+    description: "Sitio web oficial de la Diócesis de Ciego de Ávila, Cuba. Información sobre parroquias, noticias, eventos y vida espiritual de nuestra comunidad católica.",
+    address: {
+        "@type": "PostalAddress",
+        addressLocality: "Ciego de Ávila",
+        addressCountry: "CU"
+    },
+    sameAs: []
+};
+const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://diocesisciego.vercel.app/#website",
+    url: "https://diocesisciego.vercel.app",
+    name: "Diócesis de Ciego de Ávila",
+    description: "Sitio web oficial de la Diócesis de Ciego de Ávila, Cuba",
+    publisher: {
+        "@id": "https://diocesisciego.vercel.app/#organization"
+    },
+    inLanguage: [
+        "es",
+        "en"
+    ]
+};
 function RootLayout({ children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("html", {
         lang: "es",
         suppressHydrationWarning: true,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("body", {
             className: `font-sans antialiased`,
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$providers$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Providers"], {
-                children: [
-                    children,
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$vercel$2b$analytics$40$1$2e$6$2e$1_nex_5756638e8748006f02bbed78e4c02804$2f$node_modules$2f40$vercel$2f$analytics$2f$dist$2f$next$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Analytics"], {}, void 0, false, {
-                        fileName: "[project]/app/layout.tsx",
-                        lineNumber: 87,
-                        columnNumber: 11
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/app/layout.tsx",
-                lineNumber: 85,
-                columnNumber: 9
-            }, this)
-        }, void 0, false, {
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("script", {
+                    type: "application/ld+json",
+                    dangerouslySetInnerHTML: {
+                        __html: JSON.stringify(organizationSchema)
+                    }
+                }, void 0, false, {
+                    fileName: "[project]/app/layout.tsx",
+                    lineNumber: 123,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("script", {
+                    type: "application/ld+json",
+                    dangerouslySetInnerHTML: {
+                        __html: JSON.stringify(websiteSchema)
+                    }
+                }, void 0, false, {
+                    fileName: "[project]/app/layout.tsx",
+                    lineNumber: 129,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$providers$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Providers"], {
+                    children: [
+                        children,
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f40$vercel$2b$analytics$40$1$2e$6$2e$1_nex_5756638e8748006f02bbed78e4c02804$2f$node_modules$2f40$vercel$2f$analytics$2f$dist$2f$next$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Analytics"], {}, void 0, false, {
+                            fileName: "[project]/app/layout.tsx",
+                            lineNumber: 137,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/app/layout.tsx",
+                    lineNumber: 135,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
             fileName: "[project]/app/layout.tsx",
-            lineNumber: 84,
+            lineNumber: 122,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/app/layout.tsx",
-        lineNumber: 83,
+        lineNumber: 121,
         columnNumber: 5
     }, this);
 }
