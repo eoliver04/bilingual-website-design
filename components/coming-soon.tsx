@@ -39,12 +39,12 @@ export function ComingSoon({ type }: ComingSoonProps) {
     },
     documents: {
       es: {
-        title: "Documentos",
+        title: "Publicaciones",
         subtitle: "Próximamente",
         description: "Estamos organizando nuestra biblioteca de recursos espirituales.",
       },
       en: {
-        title: "Documents",
+        title: "Publications",
         subtitle: "Coming Soon",
         description: "We are organizing our library of spiritual resources.",
       },

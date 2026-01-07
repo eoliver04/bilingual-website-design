@@ -1,14 +1,14 @@
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { DocumentsSection } from "@/components/documents-sections"
+import { PublicationsSection } from "@/components/publications-section"
 import { LanguageProvider } from "@/contexts/language-context"
 
-export default function DocumentsPage() {
+export default function PublicationsPage() {
   return (
     <LanguageProvider>
       <Header />
       <main className="py-12">
-        <DocumentsSection />
+        <PublicationsSection />
       </main>
       <Footer />
     </LanguageProvider>

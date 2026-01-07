@@ -125,7 +125,7 @@ export function Header() {
                   </span>
                 </Link>
                 <Link
-                  href="/documents"
+                  href="/publications"
                   className="group relative px-4 py-2 text-sm font-medium rounded-2xl transition-all duration-300 hover:scale-[1.03]"
                 >
                   <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/60 via-white/40 to-white/20 opacity-0 group-hover:opacity-100 transition-all duration-300 shadow-[0_8px_32px_rgba(255,255,255,0.1)]" />
@@ -212,7 +212,7 @@ export function Header() {
                     {t.nav.contact}
                   </Link>
                   <Link
-                    href="/documents"
+                    href="/publications"
                     onClick={() => setMobileMenuOpen(false)}
                     className="block px-4 py-3 rounded-2xl text-base font-medium hover:bg-white/10 transition-all duration-300 backdrop-blur-sm"
                   >

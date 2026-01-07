@@ -46,7 +46,7 @@ const translations = {
             sunday: "Domingo",
             confessions: "Confesiones",
             rosary: "Rosario",
-            personInCharge: "Responsable"
+            personInCharge: "Encargado"
         },
         contact: {
             title: "Contacto",
@@ -56,7 +56,7 @@ const translations = {
             send: "Enviar"
         },
         documents: {
-            title: "Documentos",
+            title: "Publicaciones",
             vida_cristiana: "Vida Cristiana",
             programa_radio: "Programa de Radio",
             revista_lumen: "Revista Lumen"
@@ -115,7 +115,7 @@ const translations = {
             send: "Send"
         },
         documents: {
-            title: "Documents",
+            title: "Publications",
             vida_cristiana: "Christian Life",
             programa_radio: "Radio Program",
             revista_lumen: "Lumen Magazine"
@@ -554,7 +554,7 @@ function Header() {
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "/documents",
+                                        href: "/publications",
                                         className: "group relative px-4 py-2 text-sm font-medium rounded-2xl transition-all duration-300 hover:scale-[1.03]",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -733,7 +733,7 @@ function Header() {
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                                    href: "/documents",
+                                                    href: "/publications",
                                                     onClick: ()=>setMobileMenuOpen(false),
                                                     className: "block px-4 py-3 rounded-2xl text-base font-medium hover:bg-white/10 transition-all duration-300 backdrop-blur-sm",
                                                     children: t.nav.document
@@ -973,7 +973,7 @@ const parishes = [
         },
         address: "Independencia # 3, (Oeste). Apdo. 5",
         phone: "33222372",
-        personInCharge: "P. Dariusz Józef Chalupczynski"
+        personInCharge: "P. Dariusz Józef Chalupczynski (Cura Encargado / Parish Priest in Charge)"
     },
     {
         id: 2,
@@ -986,7 +986,7 @@ const parishes = [
         },
         address: "Calle Martí 16 e/ Gonzalo Marín y Pedro Medina",
         phone: "33503634",
-        personInCharge: "P. Sylwestre Marek Wydra, SVD."
+        personInCharge: "Fray P. Sylwestre Marek Wydra, SVD."
     },
     {
         id: 3,
@@ -999,7 +999,7 @@ const parishes = [
         },
         address: "Céspedes # 80 e/ Maceo y Cisneros",
         phone: "41883387",
-        personInCharge: "Rvdo. Andrés Ferrer Jiménez"
+        personInCharge: "P. Artur Józef Kozik"
     },
     {
         id: 4,
@@ -1012,7 +1012,7 @@ const parishes = [
         },
         address: "Calle Paseo, No. 44, e/ Segunda y Tercera, Gaspar.",
         phone: "33 435120",
-        personInCharge: "Mons. José Manuel García Sardiñas (Administrador Parroquial)"
+        personInCharge: "José Manuel García Sardiñas (Administrador Parroquial / Parish Administrator)"
     },
     {
         id: 5,
@@ -1051,7 +1051,7 @@ const parishes = [
         },
         address: "Cándido González # 46",
         phone: "63866824",
-        personInCharge: "P. Gerome Molina Tugadi, SVD"
+        personInCharge: "Fray P. Sylwestre Marek Wydra, SVD. (Administrador Parroquial / Parish Administrator)"
     },
     {
         id: 8,
@@ -1064,7 +1064,7 @@ const parishes = [
         },
         address: "Ave. José Martí # 39",
         phone: "33492315 / 5017 2480",
-        personInCharge: "Teresa Moreno Pujalte"
+        personInCharge: "José Manuel García Sardiñas (Administrador Parroquial / Parish Administrator)"
     },
     {
         id: 9,
@@ -1077,7 +1077,7 @@ const parishes = [
         },
         address: "Agramonte # 25 e/ Las Palmas y Jesús Espinosa.",
         phone: "53422125",
-        personInCharge: "Onesio Esteban de León Gutierrez."
+        personInCharge: "Fray José Alberto Escobar Marín, OSA. (Administrador Parroquial / Parish Administrator)"
     }
 ];
 function ParishesSection() {

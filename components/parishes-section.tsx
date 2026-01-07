@@ -14,7 +14,7 @@ const parishes = [
     en: { description: "Metropolitan" },
     address: "Independencia # 3, (Oeste). Apdo. 5",
     phone: "33222372",
-    personInCharge: "P. Dariusz Józef Chalupczynski",
+    personInCharge: "P. Dariusz Józef Chalupczynski (Cura Encargado / Parish Priest in Charge)",
   },
   {
     id: 2,
@@ -23,7 +23,7 @@ const parishes = [
     en: { description: "Parish Church" },
     address: "Calle Martí 16 e/ Gonzalo Marín y Pedro Medina",
     phone: "33503634",
-    personInCharge: "P. Sylwestre Marek Wydra, SVD.",
+    personInCharge: "Fray P. Sylwestre Marek Wydra, SVD.",
   },
   {
     id: 3,
@@ -32,7 +32,7 @@ const parishes = [
     en: { description: "Parish Church" },
     address: "Céspedes # 80 e/ Maceo y Cisneros",
     phone: "41883387",
-    personInCharge: "Rvdo. Andrés Ferrer Jiménez",
+    personInCharge: "P. Artur Józef Kozik",
   },
   {
     id: 4,
@@ -41,7 +41,7 @@ const parishes = [
     en: { description: "Parish Church" },
     address: "Calle Paseo, No. 44, e/ Segunda y Tercera, Gaspar.",
     phone: "33 435120",
-    personInCharge: "Mons. José Manuel García Sardiñas (Administrador Parroquial)",
+    personInCharge: "José Manuel García Sardiñas (Administrador Parroquial / Parish Administrator)",
   },
   {
     id: 5,
@@ -68,7 +68,7 @@ const parishes = [
     en: { description: "Parish Church" },
     address: "Cándido González # 46",
     phone: "63866824",
-    personInCharge: "P. Gerome Molina Tugadi, SVD",
+    personInCharge: "Fray P. Sylwestre Marek Wydra, SVD. (Administrador Parroquial / Parish Administrator)",
   },
   {
     id: 8,
@@ -77,7 +77,7 @@ const parishes = [
     en: { description: "Parish Church" },
     address: "Ave. José Martí # 39",
     phone: "33492315 / 5017 2480",
-    personInCharge: "Teresa Moreno Pujalte",
+    personInCharge: "José Manuel García Sardiñas (Administrador Parroquial / Parish Administrator)",
   },
   {
     id: 9,
@@ -86,7 +86,7 @@ const parishes = [
     en: { description: "Parish Church" },
     address: "Agramonte # 25 e/ Las Palmas y Jesús Espinosa.",
     phone: "53422125",
-    personInCharge: "Onesio Esteban de León Gutierrez.",
+    personInCharge: "Fray José Alberto Escobar Marín, OSA. (Administrador Parroquial / Parish Administrator)",
   }
 ];
 

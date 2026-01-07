@@ -4,6 +4,7 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { HeroSection } from "@/components/hero-section"
 import { ComingSoon } from "@/components/coming-soon"
+import { EventsCalendar } from "@/components/events-calendar"
 import { useLanguage } from "@/contexts/language-context"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
@@ -94,7 +95,9 @@ export default function Home() {
         </section>
 
         <section className="py-16 md:py-24 bg-gradient-to-br from-background via-background to-primary/5">
-          <ComingSoon type="events" />
+          <div className="container mx-auto px-4">
+            <EventsCalendar />
+          </div>
         </section>
         
         {/* Parishes Reference Section */}

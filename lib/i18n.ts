@@ -6,7 +6,7 @@ export const translations = {
       events: "Eventos",
       parishes: "Parroquias",
       contact: "Contacto",
-      document: "Documentos",
+      document: "Publicaciones",
     },
     hero: {
       title: "Diócesis de Ciego de Ávila",
@@ -39,7 +39,7 @@ export const translations = {
       sunday: "Domingo",
       confessions: "Confesiones",
       rosary: "Rosario",
-      personInCharge: "Responsable",
+      personInCharge: "Encargado",
     },
     contact: {
       title: "Contacto",
@@ -49,7 +49,7 @@ export const translations = {
       send: "Enviar",
     },
     documents:{
-      title:"Documentos",
+      title:"Publicaciones",
       vida_cristiana: "Vida Cristiana",
       programa_radio: "Programa de Radio",
       revista_lumen: "Revista Lumen",
@@ -66,7 +66,7 @@ export const translations = {
       events: "Events",
       parishes: "Parishes",
       contact: "Contact",
-      document: "Documents",
+      document: "Publications",
     },
     hero: {
       title: "Diocese of Ciego de Ávila",
@@ -109,7 +109,7 @@ export const translations = {
       send: "Send",
     },
      documents:{
-      title:"Documents",
+      title:"Publications",
       vida_cristiana: "Christian Life",
       programa_radio: "Radio Program",
       revista_lumen: "Lumen Magazine",

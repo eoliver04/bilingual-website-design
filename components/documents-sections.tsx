@@ -331,7 +331,7 @@ export function DocumentsSection() {
                         }}
                       />
                       <span className="relative z-10 text-foreground font-semibold">
-                        {language === 'es' ? 'Ver Documento' : 'View Document'}
+                        {language === 'es' ? 'Ver Publicación' : 'View Publication'}
                       </span>
                     </a>
                   </div>
