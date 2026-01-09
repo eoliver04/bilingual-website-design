@@ -15,18 +15,16 @@ export function HeroSection() {
       <div className="absolute inset-0">
         {/* Cathedral background image */}
         <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-secondary/5 to-background">
-          <Image
-            src="/cathedral.jpg"
+          <img
+            src="/inicioFoto.jpg"
             alt="Catedral San Eugenio"
-           
-            fill
-            className="object-cover opacity-90"
-            priority
+            className="absolute inset-0 w-full h-full object-cover object-center"
+            style={{ objectPosition: 'center 40%' }}
           />
         </div>
         
         {/* Gradient overlay for better text readability */}
-        <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/40 to-background/60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-background/20 to-background/50" />
         
         {/* Decorative pattern overlay */}
         <div className="absolute inset-0 opacity-5">
@@ -41,13 +39,13 @@ export function HeroSection() {
         </div>
       </div>
 
-      <div className="relative container mx-auto px-4 py-32 md:py-48">
-        <div className="max-w-4xl mx-auto text-center">
-          <div className="animate-fadeInUp">
-            <h2 className="text-6xl md:text-8xl font-bold text-white mb-4 text-balance tracking-tight drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)]">
+      <div className="relative container mx-auto px-4 py-20 md:py-32">
+        <div className="max-w-4xl mx-auto text-left md:text-left">
+          <div className="animate-fadeInUp mt-8 md:mt-16">
+            <h2 className="text-5xl md:text-7xl font-bold text-white mb-4 text-balance tracking-tight drop-shadow-[0_4px_16px_rgba(0,0,0,0.7)]">
               {t.hero.title}
             </h2>
-            <p className="text-3xl md:text-4xl text-white font-semibold tracking-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+            <p className="text-2xl md:text-3xl text-white font-semibold tracking-tight drop-shadow-[0_2px_12px_rgba(0,0,0,0.7)]">
               {t.hero.subtitle}
             </p>
           </div>

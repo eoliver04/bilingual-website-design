@@ -10,6 +10,7 @@ const parishes = [
   {
     id: 1,
     name: "Parroquia San Eugenio de la Palma",
+    image: "/cathedral.jpg",
     es: { description: "Catedral" },
     en: { description: "Metropolitan" },
     address: "Independencia # 3, (Oeste). Apdo. 5",
@@ -19,6 +20,7 @@ const parishes = [
   {
     id: 2,
     name: "Parroquia Nuestra Señora de la Candelaria(Morón)",
+    image: "/Moron.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Calle Martí 16 e/ Gonzalo Marín y Pedro Medina",
@@ -28,6 +30,7 @@ const parishes = [
   {
     id: 3,
     name: "Parroquia de San José Obrero (Arroyo Blanco y Jatibonico)",
+    image: "/jatibonico.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Céspedes # 80 e/ Maceo y Cisneros",
@@ -37,6 +40,7 @@ const parishes = [
   {
     id: 4,
     name: "Parroquia Nuestra Señora del Carmen (Gaspar)",
+    image: "/gaspar.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Calle Paseo, No. 44, e/ Segunda y Tercera, Gaspar.",
@@ -46,6 +50,7 @@ const parishes = [
   {
     id: 5,
     name: "Parroquia Nuestra Señora de la Merced (Violeta)",
+    image: "/Violeta.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "",
@@ -55,6 +60,7 @@ const parishes = [
   {
     id: 6,
     name: "Zona Pastoral San José (Majagua)",
+    image: "/placeholder.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Antonio Maceo #64 e/ Paseo Martí y Justo Sánchez.",
@@ -64,6 +70,7 @@ const parishes = [
   {
     id: 7,
     name: "Parroquia Nuestra Señora de la Caridad (Pina)",
+    image: "/Pina.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Cándido González # 46",
@@ -73,6 +80,7 @@ const parishes = [
   {
     id: 8,
     name: "Zona Pastoral Sagrado Corazón (Venezuela)",
+    image: "/placeholder.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Ave. José Martí # 39",
@@ -82,6 +90,7 @@ const parishes = [
   {
     id: 9,
     name: "Parroquia Inmaculada Concepción (Chambas)",
+    image: "/Chambas.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Agramonte # 25 e/ Las Palmas y Jesús Espinosa.",

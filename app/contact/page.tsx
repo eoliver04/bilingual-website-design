@@ -70,9 +70,9 @@ function ContactContent() {
                     {language === "es" ? "Centro Pastoral" : "Pastoral Center"}
                   </h3>
                   <div className="space-y-3 text-muted-foreground/90">
-                    <p>Calle Principal 100</p>
+                    <p>Calle Joaquín de Agüero #52 % Narciso López y Abrham Delgado</p>
                     <p>Ciego de Ávila, Cuba</p>
-                    <p>CP 65100</p>
+                    {/*<p>CP 65100</p>*/}
                   </div>
                 </div>
               </div>
@@ -95,11 +95,11 @@ function ContactContent() {
                   <div className="space-y-3">
                     <div>
                       <p className="text-sm text-muted-foreground/80">Teléfono / Phone</p>
-                      <p className="font-semibold text-foreground">+53 33 20-1234</p>
+                      <p className="font-semibold text-foreground">+33 266373</p>
                     </div>
                     <div>
                       <p className="text-sm text-muted-foreground/80">Email</p>
-                      <p className="font-semibold text-foreground">info@diocesisciegoavila.cu</p>
+                      <p className="font-semibold text-foreground">imago.obiciego@gmail.com</p>
                     </div>
                   </div>
                 </div>

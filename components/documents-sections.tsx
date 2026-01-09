@@ -227,7 +227,7 @@ export function DocumentsSection() {
                     <a
                       href={getAudioUrl(program.audioSlug)}
                       download={`${program[language].title}.mp3`}
-                      className="absolute top-4 right-4 group/btn relative overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-110"
+                      className="absolute top-4 right-4 z-10 group/btn relative overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-110"
                     >
                       <div className="absolute inset-0 rounded-full bg-gradient-to-br from-white/60 via-white/40 to-white/30" />
                       <div className="relative rounded-full backdrop-blur-2xl bg-white/30 p-3 shadow-[0_8px_32px_rgba(0,0,0,0.1)] border border-white/50">

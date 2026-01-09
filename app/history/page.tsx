@@ -20,6 +20,7 @@ export default function HistoryPage() {
         {
           id: 1,
           name: "Mons. Adolfo Casildo de la Caridad Rodríguez Herrera",
+          image: "/M Adolfo.webp",
           role: "Ordinario de Camagüey (Signo de Continuidad)",
           period: "1963 - 1996",
           highlights: [
@@ -34,6 +35,7 @@ export default function HistoryPage() {
         {
           id: 2,
           name: "Mons. Mario Eusebio Mestril Vega",
+          image: "/Mario.JPG",
           role: "Primer Obispo de Ciego de Ávila",
           period: "1996 - 2017",
           birth: "Nacido en Nuevitas (06/03/1940)",
@@ -52,6 +54,7 @@ export default function HistoryPage() {
         {
           id: 3,
           name: "Mons. Juan Gabriel Díaz Ruiz",
+          image: "/Juanin.JPG",
           role: "Segundo Obispo de Ciego de Ávila",
           period: "2017 - 2022",
           birth: "Nacido en Céspedes (14/11/1960)",
@@ -114,6 +117,7 @@ export default function HistoryPage() {
         {
           id: 1,
           name: "Most Rev. Adolfo Casildo de la Caridad Rodríguez Herrera",
+          image: "/M Adolfo.webp",
           role: "Ordinary of Camagüey (Sign of Continuity)",
           period: "1963 - 1996",
           highlights: [
@@ -128,6 +132,7 @@ export default function HistoryPage() {
         {
           id: 2,
           name: "Most Rev. Mario Eusebio Mestril Vega",
+          image: "/Mario.JPG",
           role: "First Bishop of Ciego de Ávila",
           period: "1996 - 2017",
           birth: "Born in Nuevitas (06/03/1940)",
@@ -146,6 +151,7 @@ export default function HistoryPage() {
         {
           id: 3,
           name: "Most Rev. Juan Gabriel Díaz Ruiz",
+          image: "/Juanin.JPG",
           role: "Second Bishop of Ciego de Ávila",
           period: "2017 - 2022",
           birth: "Born in Céspedes (14/11/1960)",
@@ -332,14 +338,22 @@ export default function HistoryPage() {
                         <div className="flex items-start gap-4 md:gap-6">
                           {/* Icon Badge */}
                           <div className="flex-shrink-0">
-                            <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-gradient-to-br from-primary/30 to-secondary/30 flex items-center justify-center backdrop-blur-xl border-2 border-white/50 shadow-xl group-hover:scale-110 transition-transform duration-300">
-                              <span className="text-3xl md:text-4xl">
-                                {bishop.id === 4
-                                  ? "⏳"
-                                  : bishop.id === 1
-                                  ? "⛪"
-                                  : "👤"}
-                              </span>
+                            <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-gradient-to-br from-primary/30 to-secondary/30 flex items-center justify-center backdrop-blur-xl border-2 border-white/50 shadow-xl group-hover:scale-110 transition-transform duration-300 overflow-hidden">
+                              {bishop.image ? (
+                                <img
+                                  src={bishop.image}
+                                  alt={bishop.name}
+                                  className="w-full h-full object-cover"
+                                />
+                              ) : (
+                                <span className="text-3xl md:text-4xl">
+                                  {bishop.id === 4
+                                    ? "⏳"
+                                    : bishop.id === 1
+                                    ? "⛪"
+                                    : "👤"}
+                                </span>
+                              )}
                             </div>
                           </div>
 

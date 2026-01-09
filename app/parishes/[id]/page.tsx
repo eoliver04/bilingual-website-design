@@ -12,6 +12,7 @@ import { useState } from "react"
 const parishDetails = {
   1: {
     name: "San Eugenio de la Palma",
+    image: "/cathedral.jpg",
     es: { description: "Catedral  - Corazón de la diócesis" },
     en: { description: "Metropolitan  - Heart of the diocese" },
     address: "Independencia # 3, (Oeste). Apdo. 5",
@@ -117,6 +118,7 @@ const parishDetails = {
   },
   2: {
     name: "Nuestra Señora de la Candelaria (Morón)",
+    image: "/Moron.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Calle Martí 16 e/ Gonzalo Marín y Pedro Medina",
@@ -224,6 +226,7 @@ const parishDetails = {
   },
   3: {
     name: "Parroquia de San José Obrero (Arroyo Blanco y Jatibonico)",
+    image: "/jatibonico.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Céspedes # 80 e/ Maceo y Cisneros",
@@ -278,6 +281,7 @@ const parishDetails = {
   },
   4: {
     name: "Parroquia Nuestra Señora del Carmen (Gaspar)",
+    image: "/gaspar.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Calle Paseo, No. 44, e/ Segunda y Tercera, Gaspar.",
@@ -345,6 +349,7 @@ const parishDetails = {
   },
   5: {
     name: "Parroquia Nuestra Señora de la Merced (Violeta)",
+    image: "/placeholder.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "",
@@ -537,6 +542,7 @@ const parishDetails = {
   },
   6: {
     name: "Zona Pastoral San José (Majagua)",
+    image: "/placeholder.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Antonio Maceo #64 e/ Paseo Martí y Justo Sánchez",
@@ -590,6 +596,7 @@ const parishDetails = {
   },
   7: {
     name: "Parroquia Nuestra Señora de la Caridad (Pina)",
+    image: "/Pina.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Cándido González # 46",
@@ -646,6 +653,7 @@ const parishDetails = {
   },
   8: {
     name: "Zona Pastoral Sagrado Corazón (Venezuela)",
+    image: "/placeholder.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Ave. José Martí # 39",
@@ -710,6 +718,7 @@ const parishDetails = {
   },
   9: {
     name: "Parroquia Inmaculada Concepción (Chambas)",
+    image: "/Chambas.jpg",
     es: { description: "Iglesia Parroquial" },
     en: { description: "Parish Church" },
     address: "Agramonte # 25 e/ Las Palmas y Jesús Espinosa",
@@ -944,7 +953,7 @@ export default function ParishPage() {
                 
                 <div className="relative z-10 aspect-[4/3]">
                   <img
-                    src="/placeholder.jpg"
+                    src={parish.image || "/placeholder.jpg"}
                     alt={parish.name}
                     className="w-full h-full object-cover"
                   />
