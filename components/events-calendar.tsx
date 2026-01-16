@@ -108,75 +108,53 @@ type Event = {
 }
 
 const EVENTS: Event[] = [
-  // 📌 EJEMPLO 1: Misa Dominical
-  {
-    id: 1,
-    title: { 
-      es: "Misa Dominical", 
-      en: "Sunday Mass" 
-    },
-    community: { 
-      es: "Parroquia San Eugenio de la Palma", 
-      en: "San Eugenio de la Palma Parish" 
-    },
-    date: "2026-01-11",
-    time: "10:00 AM",
-    location: { 
-      es: "Catedral Diocesana", 
-      en: "Diocesan Cathedral" 
-    },
-    description: {
-      es: "Celebración Eucarística presidida por Mons. Arturo González. Todos están invitados a participar en esta celebración comunitaria.",
-      en: "Eucharistic Celebration presided by Mons. Arturo González. Everyone is invited to participate in this community celebration.",
-    },
-    type: "mass",
-  },
-  // 📌 EJEMPLO 2: Reunión de Comunidad
-  {
-    id: 2,
-    title: { 
-      es: "Reunión de Catequistas", 
-      en: "Catechists Meeting" 
-    },
-    community: { 
-      es: "Comunidad Santa María", 
-      en: "Santa María Community" 
-    },
-    date: "2026-01-15",
-    time: "7:00 PM",
-    location: { 
-      es: "Salón Parroquial", 
-      en: "Parish Hall" 
-    },
-    description: {
-      es: "Reunión mensual de catequistas para planificar las actividades del mes. Se tratarán temas de formación y organización de grupos.",
-      en: "Monthly catechists meeting to plan the month's activities. Training topics and group organization will be discussed.",
-    },
-    type: "meeting",
-  },
-  // 📌 EJEMPLO 3: Celebración Especial
-  {
-    id: 3,
-    title: { 
-      es: "Fiesta Patronal", 
-      en: "Patronal Feast" 
-    },
-    community: { 
-      es: "Parroquia Sagrado Corazón", 
-      en: "Sacred Heart Parish" 
-    },
-    date: "2026-01-20",
-    time: "6:00 PM",
-    location: { 
-      es: "Iglesia Parroquial", 
-      en: "Parish Church" 
-    },
-    description: {
-      es: "Celebración de la fiesta del Sagrado Corazón de Jesús con misa solemne, procesión y actividades para toda la familia.",
-      en: "Celebration of the feast of the Sacred Heart of Jesus with solemn mass, procession and activities for the whole family.",
-    },
-    type: "celebration",
-  },
+  // � Eventos temporalmente deshabilitados - Mostrando mensaje "Próximamente"
+  // 👇 Cuando tengas eventos listos, descomenta estos ejemplos y edítalos:
+  
+  // {
+  //   id: 1,
+  //   title: { 
+  //     es: "Misa Dominical", 
+  //     en: "Sunday Mass" 
+  //   },
+  //   community: { 
+  //     es: "Parroquia San Eugenio de la Palma", 
+  //     en: "San Eugenio de la Palma Parish" 
+  //   },
+  //   date: "2026-01-11",
+  //   time: "10:00 AM",
+  //   location: { 
+  //     es: "Catedral Diocesana", 
+  //     en: "Diocesan Cathedral" 
+  //   },
+  //   description: {
+  //     es: "Celebración Eucarística presidida por Mons. Arturo González.",
+  //     en: "Eucharistic Celebration presided by Mons. Arturo González.",
+  //   },
+  //   type: "mass",
+  // },
+  // {
+  //   id: 2,
+  //   title: { 
+  //     es: "Reunión de Catequistas", 
+  //     en: "Catechists Meeting" 
+  //   },
+  //   community: { 
+  //     es: "Comunidad Santa María", 
+  //     en: "Santa María Community" 
+  //   },
+  //   date: "2026-01-15",
+  //   time: "7:00 PM",
+  //   location: { 
+  //     es: "Salón Parroquial", 
+  //     en: "Parish Hall" 
+  //   },
+  //   description: {
+  //     es: "Reunión mensual de catequistas para planificar las actividades del mes.",
+  //     en: "Monthly catechists meeting to plan the month's activities.",
+  //   },
+  //   type: "meeting",
+  // },
   // 🔄 Agrega más eventos aquí siguiendo el mismo formato
 ]
 
@@ -216,14 +194,59 @@ export function EventsCalendar() {
     }
   }
 
+  // Si no hay eventos, mostrar mensaje profesional "Próximamente"
   if (!nextEvent) {
     return (
-      <div className="text-center py-12">
-        <p className="text-xl text-muted-foreground/70">
-          {language === "es" 
-            ? "No hay eventos programados en este momento" 
-            : "No events scheduled at this time"}
-        </p>
+      <div className="relative max-w-5xl mx-auto">
+        <div className="group relative overflow-hidden rounded-[32px] p-[2px] transition-all duration-500">
+          {/* Border gradient */}
+          <div className="absolute inset-0 rounded-[32px] bg-gradient-to-br from-white/70 via-white/50 to-white/40 transition-all duration-500" />
+          
+          <div className="relative rounded-[30px] backdrop-blur-3xl bg-gradient-to-br from-background/80 via-background/70 to-background/60 overflow-hidden shadow-[0_16px_56px_rgba(0,0,0,0.2)] border border-white/40">
+            {/* Glass overlay */}
+            <div className="absolute inset-0 rounded-[30px] bg-gradient-to-br from-white/20 via-white/5 to-transparent opacity-80" />
+            
+            {/* Noise texture */}
+            <div className="absolute inset-0 rounded-[30px] opacity-[0.03] mix-blend-overlay pointer-events-none"
+              style={{
+                backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
+              }}
+            />
+
+            <div className="relative z-10 p-12 md:p-16">
+              <div className="text-center space-y-6">
+                {/* Icon */}
+                <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 border border-primary/20">
+                  <svg className="w-10 h-10 text-primary/70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                </div>
+
+                {/* Title & Subtitle */}
+                <div className="space-y-2">
+                  <h2 className="text-3xl md:text-4xl font-bold text-foreground tracking-tight">
+                    {language === "es" ? "Calendario de Eventos" : "Events Calendar"}
+                  </h2>
+                  <div className="flex items-center justify-center gap-2 text-muted-foreground">
+                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <p className="text-base font-medium">
+                      {language === "es" ? "Próximamente" : "Coming Soon"}
+                    </p>
+                  </div>
+                </div>
+
+                {/* Description */}
+                <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+                  {language === "es"
+                    ? "Estamos preparando el calendario de eventos parroquiales y diocesanos. Pronto podrás consultar todas las actividades de nuestra comunidad."
+                    : "We are preparing the calendar of parish and diocesan events. Soon you will be able to check all the activities of our community."}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     )
   }
