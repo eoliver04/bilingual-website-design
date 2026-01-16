@@ -63,7 +63,7 @@ const translations = {
         },
         footer: {
             copyright: "© 2025 Diócesis de Ciego de Ávila. Todos los derechos reservados.",
-            address: "Dirección: Ciego de Ávila, Cuba"
+            address: "Dirección: Calle Joaquín de Agüero #52 % Narciso López y Abrham Delgado"
         }
     },
     en: {
@@ -122,7 +122,7 @@ const translations = {
         },
         footer: {
             copyright: "© 2025 Diocese of Ciego de Ávila. All rights reserved.",
-            address: "Address: Ciego de Ávila, Cuba"
+            address: "Address: Calle Joaquín de Agüero #52 % Narciso López y Abrham Delgado"
         }
     }
 };
@@ -874,14 +874,14 @@ function Footer() {
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                            children: "Email: info@diocesisciegoavila.cu"
+                                            children: "Email: imago.obiciego@gmail.com"
                                         }, void 0, false, {
                                             fileName: "[project]/components/footer.tsx",
                                             lineNumber: 30,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$10_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                            children: "Tel: +53 33 20-1234"
+                                            children: "Tel: +33 266373"
                                         }, void 0, false, {
                                             fileName: "[project]/components/footer.tsx",
                                             lineNumber: 31,

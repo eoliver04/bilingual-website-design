@@ -56,7 +56,7 @@ export const translations = {
     },
     footer: {
       copyright: "© 2025 Diócesis de Ciego de Ávila. Todos los derechos reservados.",
-      address: "Dirección: Ciego de Ávila, Cuba",
+      address: "Dirección: Calle Joaquín de Agüero #52 % Narciso López y Abrham Delgado",
     },
   },
   en: {
@@ -116,7 +116,7 @@ export const translations = {
     },
     footer: {
       copyright: "© 2025 Diocese of Ciego de Ávila. All rights reserved.",
-      address: "Address: Ciego de Ávila, Cuba",
+      address: "Address: Calle Joaquín de Agüero #52 % Narciso López y Abrham Delgado",
     },
   },
 }

@@ -12,3 +12,9 @@
 [00:00:35.602] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768597098052}
 [00:02:16.733] Server  LOG      ✓ Compiled in 222ms
 [00:03:10.089] Server  LOG      ✓ Compiled in 251ms
+[00:06:11.309] Server  LOG      ✓ Compiled in 125ms
+[00:06:18.314] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/news color: rgb(120, 120, 120) color: inherit {"dp":"/news","o":"http://localhost:3000/news","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768597440606}
+[00:07:18.736] Server  LOG      ✓ Compiled in 121ms
+[00:09:02.960] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/contact color: rgb(120, 120, 120) color: inherit {"dp":"/contact","o":"http://localhost:3000/contact","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768597605369}
+[00:09:30.229] Server  LOG      ✓ Compiled in 123ms
+[00:09:38.604] Server  LOG      ✓ Compiled in 108ms

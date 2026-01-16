@@ -27,8 +27,8 @@ export function Footer() {
             <h4 className="text-lg font-semibold mb-4">{language === "es" ? "Contacto" : "Contact"}</h4>
             <div className="text-sm text-background/80 space-y-2">
               <p>{t.footer.address}</p>
-              <p>Email: info@diocesisciegoavila.cu</p>
-              <p>Tel: +53 33 20-1234</p>
+              <p>Email: imago.obiciego@gmail.com</p>
+              <p>Tel: +33 266373</p>
             </div>
           </div>
         </div>
