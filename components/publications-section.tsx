@@ -38,7 +38,7 @@ const vidaCristianaItems = [
 // ⬇️⬇️⬇️ REVISTA LUMEN ⬇️⬇️⬇️
 const revistaLumenItems = [
   {
-    slug: "LumenAbrilJunio2025.pdf", // 👈 SLUG de la base de datos
+    slug: "LumenAbr_Jun2025.pdf", // 👈 SLUG de la base de datos
     es: {
       title: "Revista Lumen - Edicion Abril Junio 2025",
       excerpt: "Articulos varios",
@@ -66,29 +66,42 @@ export function PublicationsSection() {
   // ⬇️⬇️⬇️ PROGRAMAS DE RADIO ⬇️⬇️⬇️
   const radioPrograms = [
     {
-      audioSlug: "p1.mp3", // 👈 SLUG de la BD
+      audioSlug: "11-1-26.mp3", // 👈 SLUG de la BD
       es: {
-        title: "En clave de fe 15 de diciemrbe",
-        description: "Reflexiones espirituales y noticias de la comunidad diocesana.",
+        title: "En clave de fe 11 de enero",
+        description: "",
       },
       en: {
-        title: "En clave de fe",
-        description: "Spiritual reflections and news from the diocesan community.",
+        title: "En clave de fe January 11",
+        description: "",
       },
-      date: "15 Dic 2025",
+      date: "11 Ene 2026",
     },
     {
-      audioSlug: "entrevista-padre-juan", // 👈 SLUG de la BD
+      audioSlug: "18-1-26.mp3", // 👈 SLUG de la BD
       es: {
-        title: "Entrevista con Padre Juan",
-        description: "Conversación sobre el tiempo de Adviento y preparación para Navidad.",
+        title: "En clave de fe 18 de enero",
+        description: "",
       },
-      en: {
-        title: "Interview with Father Juan",
-        description: "Conversation about Advent season and Christmas preparation.",
+      en:{
+        title: "En clave de fe January 18",
+        description: "",
       },
-      date: "10 Dic 2025",
-    },
+      date: "18 Ene 2026",
+  } ,
+  {
+    audioSlug: "25-1-26.mp3", // 👈 SLUG de la BD
+      es: {
+        title: "En clave de fe 25 de enero",
+        description: "",
+      },
+      en:{
+        title: "En clave de fe January 25",
+        description: "",
+      },
+      date: "25 Ene 2026",
+  }
+    
   ]
 
   // ⬇️ AQUÍ AGREGAS MÁS DOCUMENTOS

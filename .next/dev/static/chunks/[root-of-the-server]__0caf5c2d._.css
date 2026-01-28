@@ -4575,16 +4575,6 @@
     }
   }
 
-  .text-muted-foreground\/70 {
-    color: var(--muted-foreground);
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .text-muted-foreground\/70 {
-      color: color-mix(in oklab, var(--muted-foreground) 70%, transparent);
-    }
-  }
-
   .text-muted-foreground\/80 {
     color: var(--muted-foreground);
   }

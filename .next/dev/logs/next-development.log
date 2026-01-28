@@ -1,20 +1,55 @@
-[00:00:01.680] Server  LOG      ✓ Ready in 1130ms
-[00:00:04.734] Server  LOG      ○ Compiling / ...
-[00:00:05.914] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:06.527] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:06.527] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:00:06.527] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768597068789}
-[00:00:06.527] Browser WARN    Image with src "http://localhost:3000/escudo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:35.307] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:35.601] Browser WARN    Image with src "http://localhost:3000/escudo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:35.602] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:35.602] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:00:35.602] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768597098052}
-[00:02:16.733] Server  LOG      ✓ Compiled in 222ms
-[00:03:10.089] Server  LOG      ✓ Compiled in 251ms
-[00:06:11.309] Server  LOG      ✓ Compiled in 125ms
-[00:06:18.314] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/news color: rgb(120, 120, 120) color: inherit {"dp":"/news","o":"http://localhost:3000/news","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768597440606}
-[00:07:18.736] Server  LOG      ✓ Compiled in 121ms
-[00:09:02.960] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/contact color: rgb(120, 120, 120) color: inherit {"dp":"/contact","o":"http://localhost:3000/contact","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768597605369}
-[00:09:30.229] Server  LOG      ✓ Compiled in 123ms
-[00:09:38.604] Server  LOG      ✓ Compiled in 108ms
+[00:00:04.037] Server  LOG      ✓ Ready in 2.8s
+[00:00:12.373] Server  LOG      ○ Compiling / ...
+[00:00:20.271] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:22.181] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:22.181] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:22.181] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769615733110}
+[00:00:22.181] Browser WARN    Image with src "http://localhost:3000/escudo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:28.467] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/publications color: rgb(120, 120, 120) color: inherit {"dp":"/publications","o":"http://localhost:3000/publications","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769615739854}
+[00:00:35.970] Server  LOG     Fetching from Edge Function: "https://asetvvqjmkeecezqzydn.supabase.co/functions/v1/Conten-Redirect/18-1-26.mp3"
+[00:00:41.889] Server  LOG     Response status: 206
+[00:00:41.891] Server  LOG     Final URL: "https://asetvvqjmkeecezqzydn.supabase.co/storage/v1/object/public/radio/18-1-26.mp3"
+[00:00:41.893] Server  LOG     Content-Type: "audio/mpeg"
+[00:00:41.895] Server  LOG     Streaming: "Yes (Range request)"
+[00:02:49.811] Server  LOG      ✓ Compiled in 488ms
+[00:05:55.640] Server  LOG     Fetching from Edge Function: "https://asetvvqjmkeecezqzydn.supabase.co/functions/v1/Conten-Redirect/25-1-26.mp3"
+[00:05:59.952] Server  LOG     Response status: 404
+[00:05:59.954] Server  LOG     Final URL: "https://asetvvqjmkeecezqzydn.supabase.co/functions/v1/Conten-Redirect/25-1-26.mp3"
+[00:05:59.962] Server  ERROR   Error response: "{\"error\":\"Content not found\",\"slug\":\"25-1-26.mp3\",\"dbError\":\"Cannot coerce the result to a single JSON object\",\"details\":{\"code\":\"PGRST116\",\"details\":\"The result contains 0 rows\",\"hint\":null,\"message\":\"Cannot coerce the result to a single JSON object\"}}"
+[00:06:00.108] Browser ERROR   unhandledRejection: NotSupportedError: Failed to load because no supported source was found.
+[00:06:40.896] Browser ERROR   unhandledRejection: NotSupportedError: The element has no supported sources.
+[00:06:48.148] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:48.990] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:06:48.990] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/publications","route":"/publications"}
+[00:06:48.990] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/publications color: rgb(120, 120, 120) color: inherit {"dp":"/publications","o":"http://localhost:3000/publications","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769616120840}
+[00:06:49.196] Browser WARN    Image with src "http://localhost:3000/escudo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:06:50.982] Server  LOG     Fetching from Edge Function: "https://asetvvqjmkeecezqzydn.supabase.co/functions/v1/Conten-Redirect/25-1-26.mp3"
+[00:06:52.471] Server  LOG     Response status: 404
+[00:06:52.472] Server  LOG     Final URL: "https://asetvvqjmkeecezqzydn.supabase.co/functions/v1/Conten-Redirect/25-1-26.mp3"
+[00:06:52.477] Server  ERROR   Error response: "{\"error\":\"Content not found\",\"slug\":\"25-1-26.mp3\",\"dbError\":\"Cannot coerce the result to a single JSON object\",\"details\":{\"code\":\"PGRST116\",\"details\":\"The result contains 0 rows\",\"hint\":null,\"message\":\"Cannot coerce the result to a single JSON object\"}}"
+[00:06:52.595] Browser ERROR   unhandledRejection: NotSupportedError: Failed to load because no supported source was found.
+[00:07:30.426] Server  LOG     Fetching from Edge Function: "https://asetvvqjmkeecezqzydn.supabase.co/functions/v1/Conten-Redirect/18-1-26.mp3"
+[00:07:33.156] Server  LOG     Response status: 206
+[00:07:33.158] Server  LOG     Final URL: "https://asetvvqjmkeecezqzydn.supabase.co/storage/v1/object/public/radio/18-1-26.mp3"
+[00:07:33.160] Server  LOG     Content-Type: "audio/mpeg"
+[00:07:33.162] Server  LOG     Streaming: "Yes (Range request)"
+[00:07:41.985] Browser ERROR   unhandledRejection: NotSupportedError: The element has no supported sources.
+[00:08:03.658] Server  LOG     Fetching from Edge Function: "https://asetvvqjmkeecezqzydn.supabase.co/functions/v1/Conten-Redirect/25-1-26.mp3"
+[00:08:04.153] Server  LOG     Response status: 404
+[00:08:04.156] Server  LOG     Final URL: "https://asetvvqjmkeecezqzydn.supabase.co/functions/v1/Conten-Redirect/25-1-26.mp3"
+[00:08:04.174] Server  ERROR   Error response: "{\"error\":\"Content not found\",\"slug\":\"25-1-26.mp3\",\"dbError\":\"Cannot coerce the result to a single JSON object\",\"details\":{\"code\":\"PGRST116\",\"details\":\"The result contains 0 rows\",\"hint\":null,\"message\":\"Cannot coerce the result to a single JSON object\"}}"
+[00:09:49.287] Browser WARN    Image with src "http://localhost:3000/escudo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:09:50.030] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:50.030] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/publications","route":"/publications"}
+[00:09:50.030] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/publications color: rgb(120, 120, 120) color: inherit {"dp":"/publications","o":"http://localhost:3000/publications","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769616301880}
+[00:09:56.274] Server  LOG     Fetching from Edge Function: "https://asetvvqjmkeecezqzydn.supabase.co/functions/v1/Conten-Redirect/25-1-26.mp3"
+[00:09:59.372] Server  LOG     Response status: 206
+[00:09:59.374] Server  LOG     Final URL: "https://asetvvqjmkeecezqzydn.supabase.co/storage/v1/object/public/radio/25-1-26.mp3"
+[00:09:59.376] Server  LOG     Content-Type: "audio/mpeg"
+[00:09:59.379] Server  LOG     Streaming: "Yes (Range request)"
+[00:16:43.394] Server  LOG      ✓ Compiled in 303ms
+[00:16:51.696] Server  LOG     Fetching from Edge Function: "https://asetvvqjmkeecezqzydn.supabase.co/functions/v1/Conten-Redirect/LumenAbr_Jun2025.pdf"
+[00:16:56.647] Server  LOG     Response status: 200
+[00:16:56.649] Server  LOG     Final URL: "https://asetvvqjmkeecezqzydn.supabase.co/storage/v1/object/public/magazines/LumenAbr_Jun2025.pdf"
+[00:16:56.650] Server  LOG     Content-Type: "application/pdf"
+[00:16:56.656] Server  LOG     Streaming: "Full file"
