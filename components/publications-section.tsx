@@ -66,7 +66,7 @@ export function PublicationsSection() {
   // ⬇️⬇️⬇️ PROGRAMAS DE RADIO ⬇️⬇️⬇️
   const radioPrograms = [
     {
-      audioSlug: "11-1-26.mp3", // 👈 SLUG de la BD
+      audioSlug: "11-1-26.mp3",
       es: {
         title: "En clave de fe 11 de enero",
         description: "",
@@ -78,30 +78,173 @@ export function PublicationsSection() {
       date: "11 Ene 2026",
     },
     {
-      audioSlug: "18-1-26.mp3", // 👈 SLUG de la BD
+      audioSlug: "18-1-26.mp3",
       es: {
         title: "En clave de fe 18 de enero",
         description: "",
       },
-      en:{
+      en: {
         title: "En clave de fe January 18",
         description: "",
       },
       date: "18 Ene 2026",
-  } ,
-  {
-    audioSlug: "25-1-26.mp3", // 👈 SLUG de la BD
+    },
+    {
+      audioSlug: "25-1-26.mp3",
       es: {
         title: "En clave de fe 25 de enero",
         description: "",
       },
-      en:{
+      en: {
         title: "En clave de fe January 25",
         description: "",
       },
       date: "25 Ene 2026",
-  }
-    
+    },
+    {
+      audioSlug: "1-2-26.mp3",
+      es: {
+        title: "En clave de fe 1 de febrero",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe February 1",
+        description: "",
+      },
+      date: "1 Feb 2026",
+    },
+    {
+      audioSlug: "8-2-26.mp3",
+      es: {
+        title: "En clave de fe 8 de febrero",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe February 8",
+        description: "",
+      },
+      date: "8 Feb 2026",
+    },
+    {
+      audioSlug: "15-2-26.mp3",
+      es: {
+        title: "En clave de fe 15 de febrero",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe February 15",
+        description: "",
+      },
+      date: "15 Feb 2026",
+    },
+    {
+      audioSlug: "22-2-26.mp3",
+      es: {
+        title: "En clave de fe 22 de febrero",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe February 22",
+        description: "",
+      },
+      date: "22 Feb 2026",
+    },
+    {
+      audioSlug: "1-3-26.mp3",
+      es: {
+        title: "En clave de fe 1 de marzo",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe March 1",
+        description: "",
+      },
+      date: "1 Mar 2026",
+    },
+    {
+      audioSlug: "8-3-26.mp3",
+      es: {
+        title: "En clave de fe 8 de marzo",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe March 8",
+        description: "",
+      },
+      date: "8 Mar 2026",
+    },
+    {
+      audioSlug: "15-3-26.mp3",
+      es: {
+        title: "En clave de fe 15 de marzo",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe March 15",
+        description: "",
+      },
+      date: "15 Mar 2026",
+    },
+    {
+      audioSlug: "22-3-26.mp3",
+      es: {
+        title: "En clave de fe 22 de marzo",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe March 22",
+        description: "",
+      },
+      date: "22 Mar 2026",
+    },
+    {
+      audioSlug: "29-3-26.mp3",
+      es: {
+        title: "En clave de fe 29 de marzo",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe March 29",
+        description: "",
+      },
+      date: "29 Mar 2026",
+    },
+    {
+      audioSlug: "5-4-26.mp3",
+      es: {
+        title: "En clave de fe 5 de abril",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe April 5",
+        description: "",
+      },
+      date: "5 Apr 2026",
+    },
+    {
+      audioSlug: "12-4-26.mp3",
+      es: {
+        title: "En clave de fe 12 de abril",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe April 12",
+        description: "",
+      },
+      date: "12 Apr 2026",
+    },
+    {
+      audioSlug: "19-4-26.mp3",
+      es: {
+        title: "En clave de fe 19 de abril",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe April 19",
+        description: "",
+      },
+      date: "19 Apr 2026",
+    },
   ]
 
   // ⬇️ AQUÍ AGREGAS MÁS DOCUMENTOS
