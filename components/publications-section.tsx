@@ -2,55 +2,10 @@
 
 import { useLanguage } from "@/contexts/language-context"
 import { translations } from "@/lib/i18n"
-import { useState, useRef } from "react"
+import { useEffect, useState } from "react"
+import { fileUrl, type DocumentItem, type Publications } from "@/lib/publications"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import { Play, Pause, Download, Clock, FileText } from "lucide-react"
-import { Card } from "@/components/ui/card"
-
-// ⬇️⬇️⬇️ DOCUMENTOS DE VIDA CRISTIANA ⬇️⬇️⬇️
-// Para agregar un documento:
-// 1. Sube el archivo a Supabase Storage
-// 2. Crea un registro en la tabla public_content con el slug
-// 3. Agrega el documento aquí con el mismo slug
-const vidaCristianaItems = [
-  {
-    slug: "", // 👈 SLUG de la base de datos
-    es: {
-      title: "",
-      excerpt: "",
-    },
-    en: {
-      title: "",
-      excerpt: "",
-    },
-    date: "",
-  },
-  //Para agregar más documentos:
-  // {
-  //   slug: "tu-slug-aqui",
-  //   es: { title: "Título en español", excerpt: "Descripción" },
-  //   en: { title: "English title", excerpt: "Description" },
-  //   date: "2024",
-  // },
-]
-
-
-// ⬇️⬇️⬇️ REVISTA LUMEN ⬇️⬇️⬇️
-const revistaLumenItems = [
-  {
-    slug: "LumenAbr_Jun2025.pdf", // 👈 SLUG de la base de datos
-    es: {
-      title: "Revista Lumen - Edicion Abril Junio 2025",
-      excerpt: "Articulos varios",
-    },
-    en: {
-      title: "Lumen Magazine - April June 2025 Edition",
-      excerpt: "Various articles",
-    },
-    date: "Abril / April 2025",
-  },
-  
-]
+import { Play, Pause, Download } from "lucide-react"
 
 export function PublicationsSection() {
   const { language } = useLanguage()
@@ -63,257 +18,33 @@ export function PublicationsSection() {
   const [audioLoading, setAudioLoading] = useState<{ [key: string]: boolean }>({})
   const [audioBuffered, setAudioBuffered] = useState<{ [key: string]: number }>({})
 
-  // ⬇️⬇️⬇️ PROGRAMAS DE RADIO ⬇️⬇️⬇️
-  const radioPrograms = [
-    {
-      audioSlug: "11-1-26.mp3",
-      es: {
-        title: "En clave de fe 11 de enero",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe January 11",
-        description: "",
-      },
-      date: "11 Ene 2026",
-    },
-    {
-      audioSlug: "18-1-26.mp3",
-      es: {
-        title: "En clave de fe 18 de enero",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe January 18",
-        description: "",
-      },
-      date: "18 Ene 2026",
-    },
-    {
-      audioSlug: "25-1-26.mp3",
-      es: {
-        title: "En clave de fe 25 de enero",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe January 25",
-        description: "",
-      },
-      date: "25 Ene 2026",
-    },
-    {
-      audioSlug: "1-2-26.mp3",
-      es: {
-        title: "En clave de fe 1 de febrero",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe February 1",
-        description: "",
-      },
-      date: "1 Feb 2026",
-    },
-    {
-      audioSlug: "8-2-26.mp3",
-      es: {
-        title: "En clave de fe 8 de febrero",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe February 8",
-        description: "",
-      },
-      date: "8 Feb 2026",
-    },
-    {
-      audioSlug: "15-2-26.mp3",
-      es: {
-        title: "En clave de fe 15 de febrero",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe February 15",
-        description: "",
-      },
-      date: "15 Feb 2026",
-    },
-    {
-      audioSlug: "22-2-26.mp3",
-      es: {
-        title: "En clave de fe 22 de febrero",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe February 22",
-        description: "",
-      },
-      date: "22 Feb 2026",
-    },
-    {
-      audioSlug: "1-3-26.mp3",
-      es: {
-        title: "En clave de fe 1 de marzo",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe March 1",
-        description: "",
-      },
-      date: "1 Mar 2026",
-    },
-    {
-      audioSlug: "8-3-26.mp3",
-      es: {
-        title: "En clave de fe 8 de marzo",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe March 8",
-        description: "",
-      },
-      date: "8 Mar 2026",
-    },
-    {
-      audioSlug: "15-3-26.mp3",
-      es: {
-        title: "En clave de fe 15 de marzo",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe March 15",
-        description: "",
-      },
-      date: "15 Mar 2026",
-    },
-    {
-      audioSlug: "22-3-26.mp3",
-      es: {
-        title: "En clave de fe 22 de marzo",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe March 22",
-        description: "",
-      },
-      date: "22 Mar 2026",
-    },
-    {
-      audioSlug: "29-3-26.mp3",
-      es: {
-        title: "En clave de fe 29 de marzo",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe March 29",
-        description: "",
-      },
-      date: "29 Mar 2026",
-    },
-    {
-      audioSlug: "5-4-26.mp3",
-      es: {
-        title: "En clave de fe 5 de abril",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe April 5",
-        description: "",
-      },
-      date: "5 Apr 2026",
-    },
-    {
-      audioSlug: "12-4-26.mp3",
-      es: {
-        title: "En clave de fe 12 de abril",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe April 12",
-        description: "",
-      },
-      date: "12 Apr 2026",
-    },
-    {
-      audioSlug: "19-4-26.mp3",
-      es: {
-        title: "En clave de fe 19 de abril",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe April 19",
-        description: "",
-      },
-      date: "19 Apr 2026",
-    },
-    {
-      audioSlug: "1-11-26.mp3",
-      es: {
-        title: "En clave de fe 1 de noviembre",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe November 1",
-        description: "",
-      },
-      date: "1 Nov 2026",
-    },
-    {
-      audioSlug: "8-11-26.mp3",
-      es: {
-        title: "En clave de fe 8 de noviembre",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe November 8",
-        description: "",
-      },
-      date: "8 Nov 2026",
-    },
-    {
-      audioSlug: "15-11-26.mp3",
-      es: {
-        title: "En clave de fe 15 de noviembre",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe November 15",
-        description: "",
-      },
-      date: "15 Nov 2026",
-    },
-    {
-      audioSlug: "22-11-26.mp3",
-      es: {
-        title: "En clave de fe 22 de noviembre",
-        description: "",
-      },
-      en: {
-        title: "En clave de fe November 22",
-        description: "",
-      },
-      date: "22 Nov 2026",
-    },
-  ]
+  const [publications, setPublications] = useState<Publications | null>(null)
+  const [loadError, setLoadError] = useState(false)
 
-  // ⬇️ AQUÍ AGREGAS MÁS DOCUMENTOS
-  // El 'slug' debe coincidir con el slug en tu tabla public_content de Supabase
-  const storageImages = [
-    { name: 'Imagen 1', slug: 'image-1' },
-    { name: 'Imagen 2', slug: 'image-2' },
-    { name: 'Imagen 3', slug: 'image-3' },
-    // Para agregar más, simplemente añade:
-    // { name: 'Nombre que quieras mostrar', slug: 'el-slug-de-tu-bd' },
-  ]
+  // Las publicaciones se leen de Supabase Storage (ver lib/publications.ts):
+  // subir un archivo al bucket lo publica y borrarlo lo quita, sin tocar este código.
+  useEffect(() => {
+    let cancelled = false
+    fetch("/api/publications")
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`)
+        return response.json()
+      })
+      .then((data: Publications) => {
+        if (!cancelled) setPublications(data)
+      })
+      .catch((error) => {
+        console.error("Error cargando publicaciones:", error)
+        if (!cancelled) setLoadError(true)
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
-  const getImageUrl = (slug: string) => {
-    // Esta función construye la URL de la API que buscará el slug en la BD
-    return `/api/storage-image/${slug}`
-  }
+  const radioPrograms = publications?.radio ?? []
 
-  const getAudioUrl = (slug: string) => {
-    // Usa la misma API que las imágenes (sirve para cualquier tipo de archivo)
-    return `/api/storage-image/${slug}`
-  }
+  const getAudioUrl = (name: string) => fileUrl("radio", name)
 
   const toggleAudio = (slug: string) => {
     if (playingAudio === slug) {
@@ -387,18 +118,29 @@ export function PublicationsSection() {
     return `${mins}:${secs.toString().padStart(2, '0')}`
   }
 
-  const getDocumentUrl = (slug: string) => {
-    // Usa la misma API para obtener documentos desde Supabase
-    return `/api/storage-image/${slug}`
+  // Mensaje mientras carga, si falla o si la sección no tiene archivos
+  const renderStatus = (isEmpty: boolean) => {
+    let message: string | null = null
+    if (loadError) {
+      message = language === 'es' ? 'No se pudieron cargar las publicaciones. Inténtalo de nuevo más tarde.' : 'Publications could not be loaded. Please try again later.'
+    } else if (!publications) {
+      message = language === 'es' ? 'Cargando...' : 'Loading...'
+    } else if (isEmpty) {
+      message = language === 'es' ? 'Próximamente' : 'Coming soon'
+    }
+    if (!message) return null
+    return <p className="py-12 text-center text-muted-foreground">{message}</p>
   }
 
   const renderRadioCards = () => {
+    const status = renderStatus(radioPrograms.length === 0)
+    if (status) return status
     return (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {radioPrograms.map((program, index) => {
-          const isPlaying = playingAudio === program.audioSlug
+        {radioPrograms.map((program) => {
+          const isPlaying = playingAudio === program.name
           return (
-            <div key={index} className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]">
+            <div key={program.name} className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]">
               <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
               
               <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
@@ -413,8 +155,19 @@ export function PublicationsSection() {
                 <div className="relative z-10">
                   {/* Header con Play/Pause */}
                   <div className="h-48 bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center backdrop-blur-sm relative">
+                    {program.imageUrl && (
+                      <>
+                        <img
+                          src={program.imageUrl}
+                          alt={program[language].title}
+                          loading="lazy"
+                          className="absolute inset-0 h-full w-full object-cover"
+                        />
+                        <div className="absolute inset-0 bg-black/20" />
+                      </>
+                    )}
                     <button
-                      onClick={() => toggleAudio(program.audioSlug)}
+                      onClick={() => toggleAudio(program.name)}
                       className="group/btn relative overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-110"
                     >
                       <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary/80 via-primary/60 to-primary/40" />
@@ -429,7 +182,7 @@ export function PublicationsSection() {
                     
                     {/* Botón descargar */}
                     <a
-                      href={getAudioUrl(program.audioSlug)}
+                      href={getAudioUrl(program.name)}
                       download={`${program[language].title}.mp3`}
                       className="absolute top-4 right-4 group/btn relative overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-110"
                     >
@@ -441,12 +194,11 @@ export function PublicationsSection() {
                   </div>
                   
                   <div className="p-6">
-                    <p className="text-sm text-muted-foreground/80 mb-2 tracking-wide">{program.date}</p>
+                    <p className="text-sm text-muted-foreground/80 mb-2 tracking-wide">{program[language].date}</p>
                     <h3 className="text-xl font-semibold text-foreground mb-3 tracking-tight">{program[language].title}</h3>
-                    <p className="text-muted-foreground mb-4 line-clamp-2 leading-relaxed text-sm">{program[language].description}</p>
                     
                     {/* Barra de progreso */}
-                    {audioDuration[program.audioSlug] && (
+                    {audioDuration[program.name] && (
                       <div className="space-y-2">
                         <div 
                           className="relative h-2 bg-white/20 rounded-full overflow-hidden cursor-pointer group/progress"
@@ -454,31 +206,31 @@ export function PublicationsSection() {
                             const rect = e.currentTarget.getBoundingClientRect()
                             const x = e.clientX - rect.left
                             const percentage = (x / rect.width) * 100
-                            seekAudio(program.audioSlug, percentage)
+                            seekAudio(program.name, percentage)
                           }}
                         >
                           <div 
                             className="absolute inset-y-0 left-0 bg-white/30 transition-all duration-300"
-                            style={{ width: `${audioBuffered[program.audioSlug] || 0}%` }}
+                            style={{ width: `${audioBuffered[program.name] || 0}%` }}
                           />
                           <div 
                             className="absolute inset-y-0 left-0 bg-primary transition-all duration-100"
                             style={{ 
-                              width: `${audioDuration[program.audioSlug] 
-                                ? ((audioProgress[program.audioSlug] || 0) / audioDuration[program.audioSlug]) * 100 
+                              width: `${audioDuration[program.name] 
+                                ? ((audioProgress[program.name] || 0) / audioDuration[program.name]) * 100 
                                 : 0}%` 
                             }}
                           />
                         </div>
                         <div className="flex justify-between text-xs text-muted-foreground">
-                          <span>{formatTime(audioProgress[program.audioSlug] || 0)}</span>
-                          <span>{formatTime(audioDuration[program.audioSlug] || 0)}</span>
+                          <span>{formatTime(audioProgress[program.name] || 0)}</span>
+                          <span>{formatTime(audioDuration[program.name] || 0)}</span>
                         </div>
                       </div>
                     )}
                     
                     {/* Loading indicator */}
-                    {audioLoading[program.audioSlug] && (
+                    {audioLoading[program.name] && (
                       <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground mt-4">
                         <div className="w-4 h-4 border-2 border-primary border-t-transparent rounded-full animate-spin" />
                         <span>{language === 'es' ? 'Cargando...' : 'Loading...'}</span>
@@ -494,11 +246,13 @@ export function PublicationsSection() {
     )
   }
 
-  const renderDocumentCards = (items: typeof vidaCristianaItems) => {
+  const renderDocumentCards = (items: DocumentItem[]) => {
+    const status = renderStatus(items.length === 0)
+    if (status) return status
     return (
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {items.map((item, index) => (
-          <div key={index} className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]">
+          <div key={item.name} className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]">
             <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
             
             <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
@@ -517,13 +271,12 @@ export function PublicationsSection() {
                   </div>
                 </div>
                 <div className="p-6">
-                  <p className="text-sm text-muted-foreground/80 mb-2 tracking-wide">{item.date}</p>
+                  <p className="text-sm text-muted-foreground/80 mb-2 tracking-wide">{item[language].date}</p>
                   <h3 className="text-xl font-semibold text-foreground mb-3 tracking-tight">{item[language].title}</h3>
-                  <p className="text-muted-foreground mb-4 line-clamp-2 leading-relaxed">{item[language].excerpt}</p>
                   <div className="group/btn relative overflow-hidden rounded-2xl p-[1px] transition-all duration-300 hover:scale-[1.02]">
                     <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/60 via-white/40 to-white/30" />
                     <a 
-                      href={getDocumentUrl(item.slug)}
+                      href={item.url}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="relative w-full rounded-[15px] backdrop-blur-2xl bg-white/30 px-4 py-3 font-medium transition-all duration-300 hover:bg-white/40 shadow-[0_8px_32px_rgba(0,0,0,0.1)] border border-white/50 block text-center"
@@ -579,7 +332,7 @@ export function PublicationsSection() {
           </TabsList>
 
           <TabsContent value="vida-cristiana" className="mt-6">
-            {renderDocumentCards(vidaCristianaItems)}
+            {renderDocumentCards(publications?.vidaCristiana ?? [])}
           </TabsContent>
 
           <TabsContent value="programa-radio" className="mt-6">
@@ -587,7 +340,7 @@ export function PublicationsSection() {
           </TabsContent>
 
           <TabsContent value="revista-lumen" className="mt-6">
-            {renderDocumentCards(revistaLumenItems)}
+            {renderDocumentCards(publications?.revistaLumen ?? [])}
           </TabsContent>
         </Tabs>
       </div>
