@@ -164,8 +164,16 @@ export function PublicationsSection() {
     return (
       <div className="space-y-10">
         {/* Último programa */}
-        <article className="overflow-hidden rounded-3xl bg-card shadow-[0_8px_40px_rgba(0,0,0,0.08)] ring-1 ring-foreground/5 md:grid md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
-          <div className="relative flex h-48 items-center justify-center overflow-hidden bg-gradient-to-br from-primary via-primary to-accent md:h-full md:min-h-64">
+        <article
+          className={`overflow-hidden rounded-3xl bg-card shadow-[0_8px_40px_rgba(0,0,0,0.08)] ring-1 ring-foreground/5 md:grid md:items-center ${
+            latest.imageUrl ? "md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]" : "md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:items-stretch"
+          }`}
+        >
+          <div
+            className={`relative flex items-center justify-center overflow-hidden bg-gradient-to-br from-primary via-primary to-accent ${
+              latest.imageUrl ? "aspect-video" : "h-48 md:h-full md:min-h-64"
+            }`}
+          >
             {latest.imageUrl ? (
               <img src={latest.imageUrl} alt="" className="absolute inset-0 h-full w-full object-cover" />
             ) : (
@@ -177,7 +185,7 @@ export function PublicationsSection() {
             )}
           </div>
 
-          <div className="flex flex-col justify-center gap-5 p-6 md:p-10">
+          <div className={`flex flex-col justify-center gap-5 p-6 ${latest.imageUrl ? "md:p-8" : "md:p-10"}`}>
             <div>
               <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
                 <span className="h-1.5 w-1.5 rounded-full bg-primary" />
@@ -220,7 +228,7 @@ export function PublicationsSection() {
                   >
                     {renderPlayButton(program, "sm")}
                     {program.imageUrl && (
-                      <img src={program.imageUrl} alt="" loading="lazy" className="hidden h-12 w-12 shrink-0 rounded-xl object-cover sm:block" />
+                      <img src={program.imageUrl} alt="" loading="lazy" className="hidden aspect-video h-12 shrink-0 rounded-lg object-cover sm:block" />
                     )}
                     <div className="min-w-0 flex-1">
                       <p className={`truncate font-medium ${isCurrent ? "text-primary" : "text-foreground"}`}>{program[language].title}</p>
