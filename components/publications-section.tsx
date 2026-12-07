@@ -365,7 +365,7 @@ export function PublicationsSection() {
       {/* Reproductor fijo: sigue sonando al cambiar de pestaña */}
       {current && (
         <div className="fixed inset-x-0 bottom-0 z-40 px-3 pb-3 md:px-6 md:pb-6">
-          <div className="mx-auto flex max-w-3xl items-center gap-3 rounded-2xl bg-card/95 p-3 shadow-[0_12px_48px_rgba(0,0,0,0.25)] ring-1 ring-foreground/10 backdrop-blur-xl md:gap-4 md:p-4">
+          <div className="mx-auto flex max-w-3xl items-center gap-3 rounded-2xl bg-card p-3 shadow-[0_12px_48px_rgba(0,0,0,0.35)] ring-1 ring-foreground/10 md:gap-4 md:p-4">
             {renderPlayButton(current, "sm")}
             <div className="min-w-0 flex-1">
               <div className="flex items-baseline justify-between gap-3">
