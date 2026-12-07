@@ -1,15 +1,23 @@
 import { NextResponse } from 'next/server'
 
+const SLUG_PATTERN = /^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$/
+
 export async function GET(
   request: Request,
   { params }: { params: Promise<{ slug: string }> }
 ) {
   const { slug } = await params
-  
+
+  // Solo slugs simples (letras, números, punto, guion y guion bajo).
+  // Evita que un slug como "../otra-ruta" redirija la petición a otro endpoint.
+  if (!SLUG_PATTERN.test(slug) || slug.includes('..')) {
+    return new NextResponse('Invalid slug', { status: 400 })
+  }
+
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://asetvvqjmkeecezqzydn.supabase.co'
   const serviceKey = process.env.NEXT_PUBLIC_SUPABASE_SERVICE_KEY
   
-  const edgeFunctionUrl = `${supabaseUrl}/functions/v1/Conten-Redirect/${slug}`
+  const edgeFunctionUrl = `${supabaseUrl}/functions/v1/Conten-Redirect/${encodeURIComponent(slug)}`
   
   console.log('Fetching from Edge Function:', edgeFunctionUrl)
   
