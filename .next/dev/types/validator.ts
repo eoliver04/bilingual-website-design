@@ -128,6 +128,24 @@ type RouteHandlerConfig<Route extends AppRouteHandlerRoutes = AppRouteHandlerRou
   type __Unused = __Check
 }
 
+// Validate ../../../app/api/publications/file/[bucket]/[name]/route.ts
+{
+  type __IsExpected<Specific extends RouteHandlerConfig<"/api/publications/file/[bucket]/[name]">> = Specific
+  const handler = {} as typeof import("../../../app/api/publications/file/[bucket]/[name]/route.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../../app/api/publications/route.ts
+{
+  type __IsExpected<Specific extends RouteHandlerConfig<"/api/publications">> = Specific
+  const handler = {} as typeof import("../../../app/api/publications/route.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
 // Validate ../../../app/api/storage-image/[slug]/route.ts
 {
   type __IsExpected<Specific extends RouteHandlerConfig<"/api/storage-image/[slug]">> = Specific

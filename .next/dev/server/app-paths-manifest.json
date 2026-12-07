@@ -1,3 +1,4 @@
 {
-  "/api/storage-image/[slug]/route": "app/api/storage-image/[slug]/route.js"
+  "/api/publications/route": "app/api/publications/route.js",
+  "/publications/page": "app/publications/page.js"
 }
