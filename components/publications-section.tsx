@@ -26,6 +26,7 @@ export function PublicationsSection() {
 
   // Reproductor: un único <audio> para toda la página
   const audioRef = useRef<HTMLAudioElement>(null)
+  const featuredRef = useRef<HTMLElement>(null)
   const [current, setCurrent] = useState<RadioProgram | null>(null)
   const [isPlaying, setIsPlaying] = useState(false)
   const [isBuffering, setIsBuffering] = useState(false)
@@ -65,6 +66,12 @@ export function PublicationsSection() {
       if (audio.paused) audio.play().catch(() => setIsBuffering(false))
       else audio.pause()
       return
+    }
+
+    // El programa elegido pasa a la tarjeta grande: se lleva la vista hasta ella
+    const featuredName = current?.name ?? radioPrograms[0]?.name
+    if (program.name !== featuredName) {
+      requestAnimationFrame(() => featuredRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }))
     }
 
     setCurrent(program)
@@ -159,13 +166,18 @@ export function PublicationsSection() {
     }
     if (radioPrograms.length === 0) return renderEmpty(<Radio className="h-7 w-7" />)
 
-    const [latest, ...previous] = radioPrograms
+    // La tarjeta grande muestra el programa que se está escuchando; si no hay ninguno, el más reciente
+    const newest = radioPrograms[0]
+    const latest = radioPrograms.find((program) => program.name === current?.name) ?? newest
+    const previous = radioPrograms.filter((program) => program.name !== latest.name)
+    const featuredIsNewest = latest.name === newest.name
 
     return (
       <div className="space-y-10">
-        {/* Último programa */}
+        {/* Programa destacado */}
         <article
-          className={`overflow-hidden rounded-3xl bg-card shadow-[0_8px_40px_rgba(0,0,0,0.08)] ring-1 ring-foreground/5 md:grid md:items-center ${
+          ref={featuredRef}
+          className={`scroll-mt-28 overflow-hidden rounded-3xl bg-card shadow-[0_8px_40px_rgba(0,0,0,0.08)] ring-1 ring-foreground/5 md:grid md:items-center ${
             latest.imageUrl ? "md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]" : "md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:items-stretch"
           }`}
         >
@@ -189,7 +201,7 @@ export function PublicationsSection() {
             <div>
               <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
                 <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-                {es ? "Último programa" : "Latest episode"}
+                {featuredIsNewest ? (es ? "Último programa" : "Latest episode") : es ? "Escuchando ahora" : "Now listening"}
               </span>
               <h3 className="mt-4 text-2xl font-bold tracking-tight text-foreground md:text-3xl">{latest[language].title}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{latest[language].date}</p>
@@ -212,11 +224,11 @@ export function PublicationsSection() {
           </div>
         </article>
 
-        {/* Programas anteriores */}
+        {/* Resto de programas */}
         {previous.length > 0 && (
           <div>
             <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-muted-foreground">
-              {es ? "Programas anteriores" : "Previous episodes"}
+              {featuredIsNewest ? (es ? "Programas anteriores" : "Previous episodes") : es ? "Más programas" : "More episodes"}
             </h3>
             <ul className="divide-y divide-foreground/5 overflow-hidden rounded-3xl bg-card shadow-[0_8px_40px_rgba(0,0,0,0.06)] ring-1 ring-foreground/5">
               {previous.map((program) => {
@@ -231,7 +243,14 @@ export function PublicationsSection() {
                       <img src={program.imageUrl} alt="" loading="lazy" className="hidden aspect-video h-12 shrink-0 rounded-lg object-cover sm:block" />
                     )}
                     <div className="min-w-0 flex-1">
-                      <p className={`truncate font-medium ${isCurrent ? "text-primary" : "text-foreground"}`}>{program[language].title}</p>
+                      <p className={`flex items-center gap-2 font-medium ${isCurrent ? "text-primary" : "text-foreground"}`}>
+                        <span className="truncate">{program[language].title}</span>
+                        {program.name === newest.name && (
+                          <span className="shrink-0 rounded-full bg-primary/10 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-primary">
+                            {es ? "Nuevo" : "New"}
+                          </span>
+                        )}
+                      </p>
                       <p className="text-sm text-muted-foreground">{program[language].date}</p>
                     </div>
                     <a
