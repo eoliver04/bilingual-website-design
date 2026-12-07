@@ -245,6 +245,54 @@ export function PublicationsSection() {
       },
       date: "19 Apr 2026",
     },
+    {
+      audioSlug: "1-11-26.mp3",
+      es: {
+        title: "En clave de fe 1 de noviembre",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe November 1",
+        description: "",
+      },
+      date: "1 Nov 2026",
+    },
+    {
+      audioSlug: "8-11-26.mp3",
+      es: {
+        title: "En clave de fe 8 de noviembre",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe November 8",
+        description: "",
+      },
+      date: "8 Nov 2026",
+    },
+    {
+      audioSlug: "15-11-26.mp3",
+      es: {
+        title: "En clave de fe 15 de noviembre",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe November 15",
+        description: "",
+      },
+      date: "15 Nov 2026",
+    },
+    {
+      audioSlug: "22-11-26.mp3",
+      es: {
+        title: "En clave de fe 22 de noviembre",
+        description: "",
+      },
+      en: {
+        title: "En clave de fe November 22",
+        description: "",
+      },
+      date: "22 Nov 2026",
+    },
   ]
 
   // ⬇️ AQUÍ AGREGAS MÁS DOCUMENTOS
