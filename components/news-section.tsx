@@ -1,108 +1,170 @@
 "use client"
 
+import Link from "next/link"
+import { useEffect, useState } from "react"
+import { ArrowRight, Images, Newspaper } from "lucide-react"
 import { useLanguage } from "@/contexts/language-context"
 import { translations } from "@/lib/i18n"
+import { formatNewsDate, type NewsItem } from "@/lib/news"
+import { ComingSoon } from "@/components/coming-soon"
 
+function NewsCover({ item, className }: { item: NewsItem; className: string }) {
+  return (
+    <div className={`relative overflow-hidden bg-gradient-to-br from-primary via-primary to-accent ${className}`}>
+      {item.images[0] ? (
+        <img
+          src={item.images[0]}
+          alt=""
+          loading="lazy"
+          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+        />
+      ) : (
+        <div className="absolute inset-0 flex items-center justify-center">
+          <div className="absolute -right-10 -top-10 h-48 w-48 rounded-full bg-white/10" />
+          <Newspaper className="relative h-14 w-14 text-white/90" strokeWidth={1.25} />
+        </div>
+      )}
+      {item.images.length > 1 && (
+        <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-black/60 px-2.5 py-1 text-xs font-medium text-white">
+          <Images className="h-3.5 w-3.5" />
+          {item.images.length}
+        </span>
+      )}
+    </div>
+  )
+}
 
-const newsItems = [
-  {
-    es: {
-      title: "Nueva Capilla Inaugurada",
-      excerpt: "Se inaugura la nueva capilla en el corazón de la diócesis con una ceremonia solemne.",
-    },
-    en: {
-      title: "New Chapel Inaugurated",
-      excerpt: "The new chapel is inaugurated in the heart of the diocese with a solemn ceremony.",
-    },
-    date: "15 Nov 2024",
-  },
-  {
-    es: {
-      title: "Retiro Espiritual Anual",
-      excerpt: "Invitamos a todos los fieles a nuestro retiro espiritual anual de reflexión y oración.",
-    },
-    en: {
-      title: "Annual Spiritual Retreat",
-      excerpt: "We invite all the faithful to our annual spiritual retreat for reflection and prayer.",
-    },
-    date: "10 Nov 2024",
-  },
-  {
-    es: {
-      title: "Programa de Catequesis",
-      excerpt: "Nuevo programa de catequesis para jóvenes y adultos en toda la diócesis.",
-    },
-    en: {
-      title: "Catechesis Program",
-      excerpt: "New catechesis program for youth and adults throughout the diocese.",
-    },
-    date: "5 Nov 2024",
-  },
-]
+/** Noticia principal: foto grande a un lado y texto al otro */
+function FeaturedNewsCard({ item }: { item: NewsItem }) {
+  const { language } = useLanguage()
+  const es = language === "es"
+  return (
+    <Link
+      href={`/news/${item.slug}`}
+      className="group block overflow-hidden rounded-3xl bg-card shadow-[0_8px_40px_rgba(0,0,0,0.08)] ring-1 ring-foreground/5 transition-shadow duration-300 hover:shadow-[0_16px_50px_rgba(0,0,0,0.14)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary md:grid md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]"
+    >
+      <NewsCover item={item} className="aspect-[16/10] md:aspect-auto md:min-h-80" />
+      <div className="flex flex-col justify-center p-6 md:p-10">
+        <span className="inline-flex w-fit items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
+          <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+          {es ? "Última noticia" : "Latest news"}
+        </span>
+        <h3 className="mt-4 text-2xl font-bold tracking-tight text-foreground text-balance md:text-3xl">{item[language].title}</h3>
+        <p className="mt-2 text-sm text-muted-foreground">{formatNewsDate(item.publishedAt, language)}</p>
+        <p className="mt-4 line-clamp-4 leading-relaxed text-muted-foreground">{item[language].excerpt}</p>
+        <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+          {es ? "Leer la noticia" : "Read the story"}
+          <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+        </span>
+      </div>
+    </Link>
+  )
+}
 
-export function NewsSection() {
+function NewsCard({ item }: { item: NewsItem }) {
+  const { language } = useLanguage()
+  return (
+    <Link
+      href={`/news/${item.slug}`}
+      className="group flex flex-col overflow-hidden rounded-3xl bg-card shadow-[0_8px_30px_rgba(0,0,0,0.06)] ring-1 ring-foreground/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(0,0,0,0.12)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+    >
+      <NewsCover item={item} className="aspect-[16/10]" />
+      <div className="flex flex-1 flex-col p-5">
+        <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">{formatNewsDate(item.publishedAt, language)}</p>
+        <h3 className="mt-2 line-clamp-3 text-lg font-semibold leading-snug tracking-tight text-foreground group-hover:text-primary">
+          {item[language].title}
+        </h3>
+        <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted-foreground">{item[language].excerpt}</p>
+      </div>
+    </Link>
+  )
+}
+
+interface NewsSectionProps {
+  news: NewsItem[]
+  /** Máximo de noticias a mostrar (vista previa de inicio) */
+  limit?: number
+  /** Muestra el enlace "Ver todas" junto al título */
+  showAllLink?: boolean
+}
+
+export function NewsSection({ news, limit, showAllLink = false }: NewsSectionProps) {
   const { language } = useLanguage()
   const t = translations[language]
+  const es = language === "es"
+
+  const visible = limit ? news.slice(0, limit) : news
+  const [latest, ...rest] = visible
 
   return (
-    <section className="py-16 md:py-24 relative overflow-hidden bg-gradient-to-br from-background via-background to-primary/5">
-      {/* iOS-style background mesh */}
-      <div className="absolute inset-0 -z-10 opacity-30">
-        <div className="absolute top-[20%] right-[10%] w-[400px] h-[400px] bg-gradient-to-br from-primary/25 to-transparent rounded-full blur-[90px] animate-float" />
-        <div className="absolute bottom-[10%] left-[15%] w-[500px] h-[500px] bg-gradient-to-tr from-secondary/20 to-transparent rounded-full blur-[100px] animate-float" style={{ animationDelay: '2s', animationDuration: '9s' }} />
-      </div>
-
-      <div className="container mx-auto px-4 relative">
-        <div className="mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-3 tracking-tight">{t.news.title}</h2>
-          <p className="text-lg text-muted-foreground/90">Últimas noticias de la diócesis / Latest diocesan news</p>
+    <div className="container mx-auto max-w-5xl px-4">
+      <header className="mb-8 flex flex-wrap items-end justify-between gap-4 md:mb-10">
+        <div>
+          <h2 className="text-4xl font-bold tracking-tight text-foreground md:text-5xl">{t.news.title}</h2>
+          <p className="mt-3 text-lg text-muted-foreground">
+            {es ? "La vida de nuestra diócesis, al día" : "The life of our diocese, up to date"}
+          </p>
         </div>
+        {showAllLink && (
+          <Link
+            href="/news"
+            className="group inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-primary ring-1 ring-primary/20 transition-colors hover:bg-primary/5"
+          >
+            {es ? "Ver todas las noticias" : "View all news"}
+            <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+          </Link>
+        )}
+      </header>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {newsItems.map((item, index) => (
-            <div key={index} className="group relative overflow-hidden rounded-[28px] p-[2px] transition-all duration-500 hover:scale-[1.02]">
-              {/* iOS-style border gradient */}
-              <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-white/70 via-white/50 to-white/30" />
-              
-              {/* Main glass card */}
-              <div className="relative rounded-[26px] backdrop-blur-3xl bg-gradient-to-br from-background/70 via-background/50 to-background/30 overflow-hidden shadow-[0_12px_48px_rgba(0,0,0,0.18)] border border-white/40">
-                {/* Subtle inner glow */}
-                <div className="absolute inset-0 bg-gradient-to-br from-white/15 via-white/5 to-transparent opacity-80" />
-                
-                {/* Noise texture */}
-                <div className="absolute inset-0 opacity-[0.03] mix-blend-overlay pointer-events-none"
-                  style={{
-                    backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`,
-                  }}
-                />
-
-                <div className="relative z-10">
-                  <div className="h-48 bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center backdrop-blur-sm">
-                    <div className="w-16 h-16 rounded-full backdrop-blur-xl bg-background/30 flex items-center justify-center border border-white/30 shadow-lg">
-                      <span className="text-2xl font-bold text-primary">{index + 1}</span>
-                    </div>
-                  </div>
-                  <div className="p-6">
-                    <p className="text-sm text-muted-foreground/80 mb-2 tracking-wide">{item.date}</p>
-                    <h3 className="text-xl font-semibold text-foreground mb-3 tracking-tight">{item[language].title}</h3>
-                    <p className="text-muted-foreground mb-4 line-clamp-2 leading-relaxed">{item[language].excerpt}</p>
-                    <div className="group/btn relative overflow-hidden rounded-2xl p-[1px] transition-all duration-300 hover:scale-[1.02]">
-                      <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/60 via-white/40 to-white/30" />
-                      <button className="relative w-full rounded-[15px] backdrop-blur-2xl bg-white/30 px-4 py-3 font-medium transition-all duration-300 hover:bg-white/40 shadow-[0_8px_32px_rgba(0,0,0,0.1)] border border-white/50">
-                        <div className="absolute inset-0 rounded-[15px] bg-gradient-to-br from-white/20 via-transparent to-transparent opacity-60" />
-                        <div className="absolute inset-0 rounded-[15px] opacity-[0.02] mix-blend-overlay pointer-events-none"
-                          style={{backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`}}
-                        />
-                        <span className="relative z-10 text-foreground font-semibold">{t.news.readMore}</span>
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
+      <div className="space-y-8">
+        <FeaturedNewsCard item={latest} />
+        {rest.length > 0 && (
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {rest.map((item) => (
+              <NewsCard key={item.slug} item={item} />
+            ))}
+          </div>
+        )}
       </div>
-    </section>
+    </div>
   )
+}
+
+/** Vista previa para la página de inicio: las últimas noticias, o "Próximamente" si aún no hay ninguna */
+export function NewsPreview() {
+  const [news, setNews] = useState<NewsItem[] | null>(null)
+  const [failed, setFailed] = useState(false)
+
+  useEffect(() => {
+    let cancelled = false
+    fetch("/api/news")
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`)
+        return response.json()
+      })
+      .then((data: NewsItem[]) => {
+        if (!cancelled) setNews(data)
+      })
+      .catch((error) => {
+        console.error("Error cargando noticias:", error)
+        if (!cancelled) setFailed(true)
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [])
+
+  if (failed || (news && news.length === 0)) return <ComingSoon type="news" />
+
+  if (!news) {
+    return (
+      <div className="container mx-auto max-w-5xl px-4" aria-busy="true">
+        <div className="mb-10 h-12 w-56 animate-pulse rounded-xl bg-foreground/10" />
+        <div className="h-80 animate-pulse rounded-3xl bg-foreground/10" />
+      </div>
+    )
+  }
+
+  // Inicio: la última noticia en grande y hasta tres más
+  return <NewsSection news={news} limit={4} showAllLink />
 }
